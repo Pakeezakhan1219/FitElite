@@ -1,6 +1,8 @@
 <?php
 
 use App\Http\Controllers\Admin\AdminDashboardController;
+use App\Http\Controllers\ProductController;
+use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 
@@ -21,6 +23,9 @@ Route::middleware('auth')->group(function () {
 
 route::middleware(['auth' , 'admin'])->group(function(){
     route::get('/admin/dashboard' , [AdminDashboardController::class , 'index'])->name('admin.dashboard');
+    Route::resource('admin/categories', CategoryController::class);
+    Route::resource('admin/products', ProductController::class);
+
 });
 
 require __DIR__.'/auth.php';
