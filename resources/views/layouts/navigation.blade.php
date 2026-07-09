@@ -1,3 +1,6 @@
+@php
+use Darryldecode\Cart\Facades\CartFacade as Cart;
+@endphp
 <nav x-data="{ open: false }" class="bg-white border-b border-gray-100">
     <!-- Primary Navigation Menu -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -17,6 +20,16 @@
                     </x-nav-link>
                 </div>
             </div>
+
+             <a href="{{ route('cart.index') }}" class="relative">
+
+    🛒 Cart
+
+    @if(Cart::getTotalQuantity() > 0)
+        <span class="absolute -top-2 -right-4 bg-red-600 align-right text-white text-xs rounded-full px-2 py-1">
+            {{ Cart::getTotalQuantity() }}
+        </span>
+    @endif
 
             <!-- Settings Dropdown -->
             <div class="hidden sm:flex sm:items-center sm:ms-6">

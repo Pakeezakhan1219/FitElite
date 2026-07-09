@@ -23,7 +23,6 @@
 
 @endif
 
-<br><br>
 
 <a href="{{ route('products.index') }}">
     Back
