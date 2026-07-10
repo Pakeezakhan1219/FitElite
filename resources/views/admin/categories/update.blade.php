@@ -7,7 +7,7 @@
 
 <h1>Categories</h1>
 
-<a href="{{ route('categories.create') }}">
+<a href="{{ route('admin.categories.create') }}">
     Add Category
 </a>
 
@@ -36,19 +36,19 @@
 
     <td>
 
-        <a href="{{ route('categories.show', $category->id) }}">
+        <a href="{{ route('admin.categories.show', $category->id) }}">
             Show
         </a>
 
         |
 
-        <a href="{{ route('categories.edit', $category->id) }}">
+        <a href="{{ route('admin.categories.edit', $category->id) }}">
             Edit
         </a>
 
         |
 
-        <form action="{{ route('categories.destroy', $category->id) }}"
+        <form action="{{ route('admin.categories.destroy', $category->id) }}"
               method="POST"
               style="display:inline;">
 

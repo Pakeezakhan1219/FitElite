@@ -6,6 +6,8 @@ use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\CartController;
+use App\Http\Controllers\Customer\OrderController as CustomerOrderController;
+use App\Http\Controllers\Admin\OrderController;
 
 
 Route::get('/', function () {
@@ -23,16 +25,39 @@ Route::delete('/cart/remove/{id}', [CartController::class, 'remove'])->name('car
 Route::delete('/cart/clear', [CartController::class, 'clear'])->name('cart.clear');
 
 Route::middleware('auth')->group(function () {
+    //profile
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
+
+   //orders and checkout
+   Route::get('/orders', [CustomerOrderController::class, 'index'])
+        ->name('orders.index');
+   Route::get('/orders/{order}', [CustomerOrderController::class, 'show'])
+        ->name('orders.show');
+   Route::get('/checkout', [CustomerOrderController::class, 'checkout'])
+        ->name('checkout.index');
+   Route::post('/checkout', [CustomerOrderController::class, 'store'])
+        ->name('checkout.store');
+
+    Route::get('/checkout/success', [CustomerOrderController::class, 'success'])
+        ->name('checkout.success');
 });
 
-route::middleware(['auth' , 'admin'])->group(function(){
-    route::get('/admin/dashboard' , [AdminDashboardController::class , 'index'])->name('admin.dashboard');
-    Route::resource('admin/categories', CategoryController::class);
-    Route::resource('admin/products', ProductController::class);
+Route::prefix('admin')
+    ->name('admin.')
+    ->middleware(['auth', 'admin'])
+    ->group(function () {
 
-});
+        Route::get('/dashboard', [AdminDashboardController::class, 'index'])
+            ->name('dashboard');
 
+        Route::resource('categories', CategoryController::class);
+
+        Route::resource('products', ProductController::class);
+
+        Route::resource('orders', OrderController::class)
+            ->only(['index', 'show', 'update']);
+
+    });
 require __DIR__.'/auth.php';
