@@ -7,7 +7,7 @@
 @section('page-actions')
     <a href="{{ route('admin.products.create') }}"
        class="flex items-center gap-2 px-4 h-11 rounded-xl bg-[var(--fe-emerald)] text-white font-heading text-sm hover:bg-[var(--fe-emerald-dk)] transition">
-        <svg class="w-4.5 h-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <svg class="w-[18px] h-[18px]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
         </svg>
         New Product
@@ -22,7 +22,7 @@
 
         {{-- ================= TOOLBAR ================= --}}
         <div class="flex items-center gap-2 bg-white border border-[var(--fe-line)] rounded-xl px-4 h-11 focus-within:ring-2 focus-within:ring-[var(--fe-emerald)] transition max-w-md mb-6">
-            <svg class="w-4.5 h-4.5 text-[var(--fe-ink)]/40 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <svg class="w-[18px] h-[18px] text-[var(--fe-ink)]/40 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z" />
             </svg>
             <input type="text" x-model="search" placeholder="Search products…" class="bg-transparent outline-none text-sm w-full">
@@ -96,7 +96,7 @@
                             <tr>
                                 <td colspan="5" class="px-6 py-16 text-center">
                                     <p class="text-[var(--fe-ink)]/50 font-heading mb-4">No products yet — add your first one.</p>
-                                    <a href="{{ route('admin.products.create') }}" class="inline-flex items-center gap-2 px-4 h-10 rounded-xl bg-[var(--fe-emerald)] text-white font-heading text-sm hover:bg-[var(--fe-emerald-dk)] transition">
+                                    <a href="{{ route('admmin.products.create') }}" class="inline-flex items-center gap-2 px-4 h-10 rounded-xl bg-[var(--fe-emerald)] text-white font-heading text-sm hover:bg-[var(--fe-emerald-dk)] transition">
                                         New Product
                                     </a>
                                 </td>

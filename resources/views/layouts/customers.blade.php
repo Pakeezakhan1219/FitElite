@@ -102,7 +102,7 @@
 
                     {{-- Search (desktop) --}}
                     <div class="hidden md:flex items-center bg-white border border-[var(--fe-line)] rounded-xl px-3 h-11 w-56 focus-within:ring-2 focus-within:ring-[var(--fe-emerald)] transition">
-                        <svg class="w-4.5 h-4.5 text-[var(--fe-ink)]/40 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                        <svg class="w-5 h-5 text-[var(--fe-ink)]/40 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z" />
                         </svg>
                         <input type="text" placeholder="Search gear…" class="bg-transparent outline-none text-sm px-2 w-full">
@@ -115,20 +115,26 @@
                         </svg>
                     </button>
 
-                    {{-- Wishlist --}}
+                    {{-- Wishlist — future route: customer.wishlist.index (not yet implemented) --}}
                     <a href="#" class="relative hidden sm:flex p-2.5 rounded-xl hover:bg-black/5">
-                        <svg class="w-5.5 h-5.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 010-6.364m0 6.364L12 14l7.682-7.682a4.5 4.5 0 10-6.364-6.364L12 1.272l-1.318-1.318a4.5 4.5 0 00-6.364 6.364z" />
                         </svg>
+                        {{-- @if(($wishlistCount ?? 0) > 0) --}}
+                        <span class="absolute -top-0.5 -right-0.5 w-[18px] h-[18px] flex items-center justify-center text-[10px] font-bold rounded-full bg-[var(--fe-emerald)] text-white">
+                            {{-- {{ $wishlistCount }} --}}
+                            0
+                        </span>
+                        {{-- @endif --}}
                     </a>
 
                     {{-- Cart --}}
                     <a href="{{ route('cart.index') }}" class="relative p-2.5 rounded-xl hover:bg-black/5">
-                        <svg class="w-5.5 h-5.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
                         </svg>
                         {{-- @if(Cart::getContent()->count() > 0) --}}
-                        <span class="absolute -top-0.5 -right-0.5 w-4.5 h-4.5 flex items-center justify-center text-[10px] font-bold rounded-full bg-[var(--fe-emerald)] text-white">
+                        <span class="absolute -top-0.5 -right-0.5 w-5 h-5 flex items-center justify-center text-[10px] font-bold rounded-full bg-[var(--fe-emerald)] text-white">
                             {{-- {{ Cart::getContent()->count() }} --}}
                             0
                         </span>
@@ -167,10 +173,10 @@
 
                     {{-- Mobile menu toggle --}}
                     <button @click="mobileMenu = !mobileMenu" class="lg:hidden p-2.5 rounded-xl hover:bg-black/5">
-                        <svg x-show="!mobileMenu" class="w-5.5 h-5.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                        <svg x-show="!mobileMenu" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
                         </svg>
-                        <svg x-show="mobileMenu" x-cloak class="w-5.5 h-5.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                        <svg x-show="mobileMenu" x-cloak class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
                         </svg>
                     </button>
@@ -180,7 +186,7 @@
             {{-- Mobile search bar --}}
             <div x-show="mobileSearch" x-cloak x-transition class="md:hidden pb-4">
                 <div class="flex items-center bg-white border border-[var(--fe-line)] rounded-xl px-3 h-11">
-                    <svg class="w-4.5 h-4.5 text-[var(--fe-ink)]/40 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <svg class="w-5 h-5 text-[var(--fe-ink)]/40 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z" />
                     </svg>
                     <input type="text" placeholder="Search gear…" class="bg-transparent outline-none text-sm px-2 w-full">
@@ -322,6 +328,87 @@
             </div>
         </div>
     </footer>
+
+    {{-- ================= FLOATING AI ASSISTANT (UI PLACEHOLDER) =================
+         Future route/endpoint: not yet implemented. This panel is presentation-only —
+         it does not call any AI service. Submitting a message just echoes it locally
+         and shows a static "coming soon" reply so the UI reads naturally in a demo. --}}
+    <div x-data="{
+            open: false,
+            messages: [
+                { from: 'bot', text: 'Hey! I\'m the FitElite Assistant — coming soon. Ask me about products, orders, or your fitness goals.' }
+            ],
+            draft: '',
+            send() {
+                if (!this.draft.trim()) return;
+                this.messages.push({ from: 'user', text: this.draft });
+                this.draft = '';
+                this.$nextTick(() => {
+                    this.messages.push({ from: 'bot', text: 'This assistant is under development — full AI responses are coming soon.' });
+                });
+            }
+         }"
+         class="fixed bottom-5 right-5 z-50">
+
+        {{-- Launcher button --}}
+        <button @click="open = !open"
+                class="w-14 h-14 rounded-full bg-[var(--fe-emerald)] text-white shadow-xl shadow-emerald-900/20 flex items-center justify-center hover:bg-[var(--fe-emerald-dk)] transition">
+            <svg x-show="!open" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.86 9.86 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+            </svg>
+            <svg x-show="open" x-cloak class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        {{-- Chat panel --}}
+        <div x-show="open" x-cloak x-transition
+             class="absolute bottom-16 right-0 w-80 sm:w-96 bg-white rounded-2xl border border-[var(--fe-line)] shadow-2xl overflow-hidden flex flex-col">
+
+            <div class="flex items-center gap-3 px-4 py-3.5 bg-[var(--fe-ink)] text-white">
+                <div class="w-8 h-8 rounded-full bg-[var(--fe-emerald)] flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+                <div class="min-w-0">
+                    <p class="font-heading text-sm font-semibold leading-none">FitElite Assistant</p>
+                    <p class="text-[11px] text-white/50 mt-1">Coming soon</p>
+                </div>
+            </div>
+
+            {{-- Message area --}}
+            <div class="flex-1 max-h-80 overflow-y-auto px-4 py-4 space-y-3 bg-[var(--fe-cloud)]">
+                <template x-for="(message, i) in messages" :key="i">
+                    <div :class="message.from === 'user' ? 'flex justify-end' : 'flex justify-start'">
+                        <p :class="message.from === 'user'
+                                ? 'bg-[var(--fe-emerald)] text-white rounded-2xl rounded-br-sm'
+                                : 'bg-white border border-[var(--fe-line)] text-[var(--fe-ink)] rounded-2xl rounded-bl-sm'"
+                           class="max-w-[80%] px-3.5 py-2.5 text-sm leading-relaxed" x-text="message.text"></p>
+                    </div>
+                </template>
+            </div>
+
+            {{-- Suggested questions --}}
+            <div class="px-4 pt-3 flex flex-wrap gap-2 bg-white border-t border-[var(--fe-line)]">
+                <button type="button" @click="draft = 'What should I buy for strength training?'; send()"
+                        class="px-3 py-1.5 rounded-full border border-[var(--fe-line)] text-xs font-heading hover:bg-[var(--fe-cloud)] transition">Strength training gear?</button>
+                <button type="button" @click="draft = 'Where is my order?'; send()"
+                        class="px-3 py-1.5 rounded-full border border-[var(--fe-line)] text-xs font-heading hover:bg-[var(--fe-cloud)] transition">Where's my order?</button>
+            </div>
+
+            {{-- Input --}}
+            <form @submit.prevent="send()" class="flex items-center gap-2 p-3 bg-white">
+                <input type="text" x-model="draft" placeholder="Type a message…"
+                       class="flex-1 h-11 px-4 rounded-xl border border-[var(--fe-line)] outline-none focus:ring-2 focus:ring-[var(--fe-emerald)] transition text-sm">
+                <button type="submit" class="w-11 h-11 shrink-0 rounded-xl bg-[var(--fe-emerald)] text-white flex items-center justify-center hover:bg-[var(--fe-emerald-dk)] transition">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
 
     @stack('scripts')
 </body>

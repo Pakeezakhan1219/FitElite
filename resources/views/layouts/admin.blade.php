@@ -195,13 +195,28 @@
                     </button>
 
                     {{-- Search --}}
-                    <div class="hidden sm:flex flex-1 max-w-md items-center gap-2 bg-white/10 rounded-xl px-4 h-11 focus-within:ring-2 focus-within:ring-[var(--fe-emerald)] transition">
-                        <svg class="w-4.5 h-4.5 text-white/50 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z" />
-                        </svg>
-                        <input type="text" placeholder="Search products, orders, categories…"
-                               class="bg-transparent outline-none text-sm placeholder-white/40 w-full">
-                    </div>
+                  {{-- Search --}}
+<div class="hidden sm:flex flex-1 max-w-md items-center gap-2 bg-white/10 rounded-xl px-4 h-11 focus-within:ring-2 focus-within:ring-[var(--fe-emerald)] transition">
+    <svg
+        style="width: 18px; height: 18px; min-width: 18px; max-width: 18px;"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+        stroke-width="1.8"
+    >
+        <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z"
+        />
+    </svg>
+
+    <input
+        type="text"
+        placeholder="Search products, orders, categories…"
+        class="bg-transparent outline-none text-sm placeholder-white/40 w-full"
+    >
+</div>
 
                     <div class="flex-1 sm:hidden"></div>
 
