@@ -55,7 +55,7 @@
         </div>
         <h2 class="font-heading text-xl font-semibold mb-2">Your wishlist is empty</h2>
         <p class="text-sm text-[var(--fe-ink)]/50 mb-6 max-w-sm">Tap the heart icon on any product to save it here for later.</p>
-        <a href="{{ route('customer.products.index') }}"
+        <a href="{{ route('products.index') }}"
            class="inline-flex items-center gap-2 px-6 h-12 rounded-xl bg-[var(--fe-emerald)] text-white font-heading text-sm hover:bg-[var(--fe-emerald-dk)] transition">
             Browse Products
         </a>

@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Http\Controllers\Customer;
+namespace App\Http\Controllers;
 
 use App\Http\Controllers\Controller;
 use App\Models\Category;
@@ -13,15 +13,16 @@ class ProductController extends Controller
      public function index()
     {
         $products = Product::with('category')->latest()->paginate(10);
+       
 
-        return view('admin.products.index', compact('products'));
+        return view('products.index', compact('products'));
     }
 
     public function create()
     {
         $categories = Category::orderBy('name')->get();
 
-        return view('admin.products.create', compact('categories'));
+        return view('products.create', compact('categories'));
     }
 
     public function store(Request $request)
@@ -43,7 +44,7 @@ class ProductController extends Controller
         Product::create($validated);
 
         return redirect()
-            ->route('admin.products.index')
+            ->route('products.index')
             ->with('success', 'Product created successfully.');
     }
 
@@ -51,14 +52,14 @@ class ProductController extends Controller
     {
         $product->load('category');
 
-        return view('admin.products.show', compact('product'));
+        return view('products.show', compact('product'));
     }
 
     public function edit(Product $product)
     {
         $categories = Category::orderBy('name')->get();
 
-        return view('admin.products.edit', compact('product', 'categories'));
+        return view('products.edit', compact('product', 'categories'));
     }
 
     public function update(Request $request, Product $product)
@@ -84,7 +85,7 @@ class ProductController extends Controller
         $product->update($validated);
 
         return redirect()
-            ->route('admin.products.index')
+            ->route('products.index')
             ->with('success', 'Product updated successfully.');
     }
 
@@ -97,7 +98,7 @@ class ProductController extends Controller
         $product->delete();
 
         return redirect()
-            ->route('admin.products.index')
+            ->route('products.index')
             ->with('success', 'Product deleted successfully.');
     }
 }

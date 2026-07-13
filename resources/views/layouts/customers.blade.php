@@ -89,10 +89,10 @@
                 {{-- Primary nav (desktop) --}}
                 <nav class="hidden lg:flex items-center gap-1 font-heading text-sm">
                     <a href="{{ route('home') }}" class="px-4 py-2 rounded-lg {{ request()->routeIs('home') ? 'text-[var(--fe-emerald)]' : 'hover:text-[var(--fe-emerald)]' }} transition">Home</a>
-                    <a href="{{ route('customer.products.index') }}" class="px-4 py-2 rounded-lg {{ request()->routeIs('customer.products.*') ? 'text-[var(--fe-emerald)]' : 'hover:text-[var(--fe-emerald)]' }} transition">Products</a>
+                    <a href="{{ route('products.index') }}" class="px-4 py-2 rounded-lg {{ request()->routeIs('customer.products.*') ? 'text-[var(--fe-emerald)]' : 'hover:text-[var(--fe-emerald)]' }} transition">Products</a>
                     <a href="{{ route('home') }}#categories" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">Categories</a>
                     <a href="#" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">Wishlist</a>
-                    <a href="{{ route('customer.orders.index') }}" class="px-4 py-2 rounded-lg {{ request()->routeIs('customer.orders.*') ? 'text-[var(--fe-emerald)]' : 'hover:text-[var(--fe-emerald)]' }} transition">My Orders</a>
+                    <a href="{{ route('orders.index') }}" class="px-4 py-2 rounded-lg {{ request()->routeIs('customer.orders.*') ? 'text-[var(--fe-emerald)]' : 'hover:text-[var(--fe-emerald)]' }} transition">My Orders</a>
                     <a href="{{ route('home') }}#about" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">About</a>
                     <a href="{{ route('home') }}#contact" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">Contact</a>
                 </nav>
@@ -160,7 +160,7 @@
                             <div x-show="open" x-cloak @click.outside="open=false" x-transition
                                  class="absolute right-0 mt-2 w-56 bg-white rounded-2xl shadow-2xl border border-[var(--fe-line)] overflow-hidden py-2">
                                 <a href="#" class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">My Profile</a>
-                                <a href="{{ route('customer.orders.index') }}" class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">My Orders</a>
+                                <a href="{{ route('orders.index') }}" class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">My Orders</a>
                                 <a href="#" class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">Wishlist</a>
                                 <div class="my-1 border-t border-[var(--fe-line)]"></div>
                                 <form method="POST" action="{{ route('logout') }}">
@@ -198,10 +198,10 @@
         <div x-show="mobileMenu" x-cloak x-transition class="lg:hidden border-t border-[var(--fe-line)] bg-white">
             <nav class="flex flex-col px-4 py-3 font-heading text-sm divide-y divide-[var(--fe-line)]">
                 <a href="{{ route('home') }}" class="py-3">Home</a>
-                <a href="{{ route('customer.products.index') }}" class="py-3">Products</a>
+                <a href="{{ route('products.index') }}" class="py-3">Products</a>
                 <a href="{{ route('home') }}#categories" class="py-3">Categories</a>
                 <a href="#" class="py-3">Wishlist</a>
-                <a href="{{ route('customer.orders.index') }}" class="py-3">My Orders</a>
+                <a href="{{ route('orders.index') }}" class="py-3">My Orders</a>
                 <a href="{{ route('home') }}#about" class="py-3">About</a>
                 <a href="{{ route('home') }}#contact" class="py-3">Contact</a>
                 @guest
@@ -276,7 +276,7 @@
             <div>
                 <p class="font-heading text-sm font-semibold mb-4">Shop</p>
                 <ul class="space-y-3 text-sm text-white/50">
-                    <li><a href="{{ route('customer.products.index') }}" class="hover:text-white transition">All Products</a></li>
+                    <li><a href="{{ route('products.index') }}" class="hover:text-white transition">All Products</a></li>
                     <li><a href="{{ route('home') }}#categories" class="hover:text-white transition">Categories</a></li>
                     <li><a href="#" class="hover:text-white transition">Wishlist</a></li>
                     <li><a href="{{ route('cart.index') }}" class="hover:text-white transition">Cart</a></li>
@@ -286,7 +286,7 @@
             <div>
                 <p class="font-heading text-sm font-semibold mb-4">Account</p>
                 <ul class="space-y-3 text-sm text-white/50">
-                    <li><a href="{{ route('customer.orders.index') }}" class="hover:text-white transition">My Orders</a></li>
+                    <li><a href="{{ route('orders.index') }}" class="hover:text-white transition">My Orders</a></li>
                     <li><a href="#" class="hover:text-white transition">Profile Settings</a></li>
                     {{-- Reserved for upcoming AI + wellness tools --}}
                     <li><a href="#" class="hover:text-white transition">BMI Calculator <span class="text-[10px] text-[var(--fe-emerald)]">Soon</span></a></li>

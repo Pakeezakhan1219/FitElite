@@ -6,8 +6,12 @@ use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\CartController;
-use App\Http\Controllers\Customer\OrderController as CustomerOrderController;
+use App\Http\Controllers\OrderController as CustomerOrderController;
 use App\Http\Controllers\Admin\OrderController;
+use App\Http\Controllers\Customer\CustomerDashboardController;
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\ProductController as CustomerProductController;
+
 
 
 Route::get('/', function () {
@@ -17,6 +21,14 @@ Route::get('/', function () {
 Route::get('/dashboard', function () {
     return view('dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');
+
+Route::get('/', [HomeController::class, 'index'])->name('home');
+
+Route::get('/products', [CustomerProductController::class, 'index'])
+    ->name('products.index');
+
+Route::get('/products/{product}', [CustomerProductController::class, 'show'])
+    ->name('products.show');
 
 Route::get('/cart', [CartController::class, 'index'])->name('cart.index');
 Route::post('/cart/add/{product}', [CartController::class, 'add'])->name('cart.add');
@@ -30,6 +42,7 @@ Route::middleware('auth')->group(function () {
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 
+    Route::get('/dashboard', [CustomerDashboardController::class , 'index'])->name('customers.dashboard');
    //orders and checkout
    Route::get('/orders', [CustomerOrderController::class, 'index'])
         ->name('orders.index');
