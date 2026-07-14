@@ -104,7 +104,7 @@
                         <span class="font-display text-3xl">Rs. {{ number_format($total, 2) }}</span>
                     </div>
 
-                    <a href="{{ route('customer.orders.checkout') }}"
+                    <a href="{{ route('checkout.index') }}"
                        class="mt-6 flex items-center justify-center gap-2 w-full h-12 rounded-xl bg-[var(--fe-emerald)] text-white font-heading text-sm hover:bg-[var(--fe-emerald-dk)] transition">
                         Proceed to Checkout
                         <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>

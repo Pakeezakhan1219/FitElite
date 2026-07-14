@@ -6,15 +6,19 @@ use Illuminate\Database\Eloquent\Model;
 
 class Order extends Model
 {
-    protected $fillable = [
-        'user_id',
-        'total_amount',
-        'status',
-        'payment_method',
-        'payment_status',
-        'shipping_address',
-    ];
-
+   protected $fillable = [
+    'user_id',
+    'full_name',
+    'email',
+    'phone',
+    'shipping_address',
+    'city',
+    'postal_code',
+    'total_amount',
+    'status',
+    'payment_method',
+    'payment_status',
+];
     public function user()
     {
         return $this->belongsTo(User::class);

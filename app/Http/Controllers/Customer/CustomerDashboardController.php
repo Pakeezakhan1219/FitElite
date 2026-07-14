@@ -23,7 +23,7 @@ class CustomerDashboardController extends Controller
 
         $totalSpent = Order::where('user_id', Auth::id())
             ->where('status', 'Delivered')
-            ->sum('total');
+            ->sum('total_amount');
 
         return view('customers.dashboard', compact(
             'recentOrders',

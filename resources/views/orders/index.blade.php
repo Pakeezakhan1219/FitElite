@@ -43,7 +43,7 @@
                                     <span class="w-1.5 h-1.5 rounded-full bg-current"></span> {{ $order->status }}
                                 </span>
                             </td>
-                            <td class="px-6 py-4 text-right font-heading font-semibold">Rs. {{ number_format($order->total ?? 0, 2) }}</td>
+                            <td class="px-6 py-4 text-right font-heading font-semibold">Rs. {{ number_format($order->total_amount ?? 0, 2) }}</td>
                             <td class="px-6 py-4 text-right">
                                 <a href="{{ route('orders.show', $order) }}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[var(--fe-line)] text-xs font-heading font-medium hover:bg-[var(--fe-cloud)] transition">
                                     View Details

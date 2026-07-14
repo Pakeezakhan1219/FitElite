@@ -14,7 +14,7 @@
     {{-- ================= HEADER ================= --}}
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
         <div>
-            <a href="{{ route('customer.orders.index') }}" class="inline-flex items-center gap-1.5 text-sm text-[var(--fe-ink)]/50 hover:text-[var(--fe-ink)] transition mb-2">
+            <a href="{{ route('orders.index') }}" class="inline-flex items-center gap-1.5 text-sm text-[var(--fe-ink)]/50 hover:text-[var(--fe-ink)] transition mb-2">
                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
                 Back to Orders
             </a>
@@ -105,7 +105,7 @@
                 <div class="space-y-3 text-sm">
                     <div class="flex justify-between">
                         <span class="text-[var(--fe-ink)]/60">Subtotal</span>
-                        <span class="font-medium">Rs. {{ number_format($order->total ?? 0, 2) }}</span>
+                        <span class="font-medium">Rs. {{ number_format($order->total_amount ?? 0, 2) }}</span>
                     </div>
                     <div class="flex justify-between">
                         <span class="text-[var(--fe-ink)]/60">Payment Status</span>
@@ -116,7 +116,7 @@
                 </div>
                 <div class="flex justify-between items-center pt-4 mt-4 border-t border-[var(--fe-line)]">
                     <span class="font-heading font-semibold">Total</span>
-                    <span class="font-display text-2xl">Rs. {{ number_format($order->total ?? 0, 2) }}</span>
+                    <span class="font-display text-2xl">Rs. {{ number_format($order->total_amount ?? 0, 2) }}</span>
                 </div>
             </div>
 
