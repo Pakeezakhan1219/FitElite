@@ -5,6 +5,9 @@ namespace App\Http\Controllers\Admin;
 use Illuminate\Http\Request;
 use App\Models\Category;
 use App\Http\Controllers\Controller;
+use Illuminate\Support\Facades\Storage;
+
+
 
 class CategoryController extends Controller
 {
@@ -33,10 +36,20 @@ class CategoryController extends Controller
     {
         $request->validate([
             'name'=> 'required|max:255',
+            'image' => 'nullable|image|mimes:jpg,jpeg,png,webp|max:2048',
             'description'=> 'nullable|max:255',
         ]);
+
+        $image = null;
+
+if ($request->hasFile('image')) {
+    $image = $request->file('image')->store('categories', 'public');
+}
+
+
         Category::create([
             'name'=> $request->name,
+            'image' =>$image,
             'description'=> $request->description,
         ]);
 
@@ -67,13 +80,24 @@ class CategoryController extends Controller
     {
           $request->validate([
         'name' => 'required|max:255',
+        'image' => 'nullable|image|mimes:jpg,jpeg,png,webp|max:2048',
         'description' => 'required',
+        
     ]);
 
-    $category->update([
-        'name' => $request->name,
-        'description' => $request->description,
-    ]);
+      $data = $request->only('name', 'description');
+
+if ($request->hasFile('image')) {
+
+    if ($category->image && Storage::disk('public')->exists($category->image)) {
+        Storage::disk('public')->delete($category->image);
+    }
+
+    $data['image'] = $request->file('image')->store('categories', 'public');
+}
+
+$category->update($data);
+
 
     return redirect()->route('admin.categories.index')
             ->with('success', 'Category updated successfully.');

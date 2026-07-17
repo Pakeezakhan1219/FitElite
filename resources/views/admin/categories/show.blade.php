@@ -23,36 +23,94 @@
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
 
         {{-- ================= CATEGORY DETAILS ================= --}}
-        <div class="lg:col-span-1 bg-white rounded-2xl border border-[var(--fe-line)] shadow-sm p-6 h-fit">
-            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[var(--fe-emerald-100)] to-[var(--fe-blue-100)] flex items-center justify-center mb-4">
-                <svg class="w-7 h-7 text-[var(--fe-emerald-dk)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h7" />
-                </svg>
-            </div>
-            <p class="font-heading text-[11px] uppercase tracking-widest text-[var(--fe-ink)]/40 mb-1">Name</p>
-            <h2 class="font-heading font-semibold text-lg mb-4">{{ $category->name }}</h2>
+      {{-- ================= CATEGORY DETAILS ================= --}}
+<div class="lg:col-span-1 bg-white rounded-2xl border border-[var(--fe-line)] shadow-sm overflow-hidden h-fit">
 
-            <p class="font-heading text-[11px] uppercase tracking-widest text-[var(--fe-ink)]/40 mb-1">Description</p>
-            <p class="text-sm text-[var(--fe-ink)]/70 leading-relaxed mb-4">{{ $category->description ?? 'No description added.' }}</p>
-
-            <div class="grid grid-cols-2 gap-3 pt-4 border-t border-[var(--fe-line)]">
-                <div>
-                    <p class="font-heading text-[11px] uppercase tracking-widest text-[var(--fe-ink)]/40 mb-1">Created</p>
-                    <p class="text-sm font-medium">{{ $category->created_at?->format('M d, Y') ?? '—' }}</p>
-                </div>
-                <div>
-                    <p class="font-heading text-[11px] uppercase tracking-widest text-[var(--fe-ink)]/40 mb-1">Updated</p>
-                    <p class="text-sm font-medium">{{ $category->updated_at?->format('M d, Y') ?? '—' }}</p>
-                </div>
-            </div>
-
-            <button type="button"
-                    x-data
-                    @click="$dispatch('open-delete-modal', { id: {{ $category->id }}, name: @js($category->name) })"
-                    class="w-full mt-6 px-4 py-2.5 rounded-xl border border-red-200 text-[var(--fe-red)] font-heading text-sm hover:bg-red-50 transition">
-                Delete Category
-            </button>
+    {{-- Category Image --}}
+    @if($category->image)
+        <img
+            src="{{ asset('storage/' . $category->image) }}"
+            alt="{{ $category->name }}"
+            class="w-full h-60 object-cover"
+        >
+    @else
+        <div class="w-full h-60 bg-[var(--fe-cloud)] flex items-center justify-center">
+            <svg class="w-16 h-16 text-gray-300"
+                 fill="none"
+                 viewBox="0 0 24 24"
+                 stroke="currentColor">
+                <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.8"
+                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14M14 8h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
+                />
+            </svg>
         </div>
+    @endif
+
+    <div class="p-6">
+
+        <p class="font-heading text-[11px] uppercase tracking-widest text-[var(--fe-ink)]/40 mb-1">
+            Category Name
+        </p>
+
+        <h2 class="font-heading font-bold text-2xl text-[var(--fe-ink)] mb-5">
+            {{ $category->name }}
+        </h2>
+
+        <p class="font-heading text-[11px] uppercase tracking-widest text-[var(--fe-ink)]/40 mb-2">
+            Description
+        </p>
+
+        <p class="text-sm leading-7 text-[var(--fe-ink)]/70 mb-6">
+            {{ $category->description ?? 'No description added.' }}
+        </p>
+
+        <div class="grid grid-cols-2 gap-4 border-t border-[var(--fe-line)] pt-5">
+
+            <div>
+                <p class="font-heading text-[11px] uppercase tracking-widest text-[var(--fe-ink)]/40">
+                    Created
+                </p>
+
+                <p class="font-medium mt-1">
+                    {{ $category->created_at?->format('M d, Y') }}
+                </p>
+            </div>
+
+            <div>
+                <p class="font-heading text-[11px] uppercase tracking-widest text-[var(--fe-ink)]/40">
+                    Updated
+                </p>
+
+                <p class="font-medium mt-1">
+                    {{ $category->updated_at?->format('M d, Y') }}
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mt-6 flex items-center justify-between">
+
+            <span class="px-3 py-1 rounded-full bg-[var(--fe-emerald-100)] text-[var(--fe-emerald-dk)] text-xs font-heading">
+                {{ $category->products->count() }} Products
+            </span>
+
+        </div>
+
+        <button
+            type="button"
+            x-data
+            @click="$dispatch('open-delete-modal', { id: {{ $category->id }}, name: @js($category->name) })"
+            class="w-full mt-6 px-4 py-3 rounded-xl bg-red-50 border border-red-200 text-[var(--fe-red)] font-heading hover:bg-red-100 transition"
+        >
+            Delete Category
+        </button>
+
+    </div>
+
+</div>
 
         {{-- ================= PRODUCTS IN THIS CATEGORY ================= --}}
         <div class="lg:col-span-2 bg-white rounded-2xl border border-[var(--fe-line)] shadow-sm overflow-hidden">

@@ -76,45 +76,88 @@
     </section>
 
     {{-- ================= FEATURED CATEGORIES ================= --}}
-    <section id="categories" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        <div class="flex items-end justify-between mb-10">
-            <div>
-                <p class="font-heading text-xs uppercase tracking-[0.2em] text-[var(--fe-emerald-dk)] mb-2">Browse</p>
-                <h2 class="font-display text-4xl sm:text-5xl">Shop by Category</h2>
-            </div>
-            <a href="{{ route('products.index') }}" class="hidden sm:flex items-center gap-1.5 font-heading text-sm text-[var(--fe-emerald-dk)] hover:underline">
-                View all <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
-            </a>
+{{-- ================= FEATURED CATEGORIES ================= --}}
+<section id="categories" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+
+    <div class="flex items-end justify-between mb-10">
+        <div>
+            <p class="font-heading text-xs uppercase tracking-[0.2em] text-[var(--fe-emerald-dk)] mb-2">
+                Browse
+            </p>
+            <h2 class="font-display text-4xl sm:text-5xl">
+                Shop by Category
+            </h2>
         </div>
 
-        @php
-            /** @var \Illuminate\Support\Collection<int,\App\Models\Category> $categories */
-            $categories = $categories ?? collect();
-        @endphp
+        <a href="{{ route('products.index') }}"
+           class="hidden sm:flex items-center gap-1.5 font-heading text-sm text-[var(--fe-emerald-dk)] hover:underline">
+            View All
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+        </a>
+    </div>
+
+    @php
+        $categories = $categories ?? collect();
+    @endphp
+
+    @if($categories->count())
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
-            @forelse ($categories as $category)
+            @foreach ($categories as $category)
                 <a href="{{ route('products.index', ['category' => $category->id]) }}"
-                   class="group relative h-56 rounded-2xl overflow-hidden bg-gradient-to-br from-[var(--fe-charcoal)] to-[var(--fe-ink)] flex items-end p-5">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"></div>
-                    <div class="relative">
-                        <h3 class="font-heading font-semibold text-white text-lg">{{ $category->name }}</h3>
-                        <p class="text-xs text-white/50 mt-1 group-hover:text-[var(--fe-emerald)] transition">Shop now →</p>
+                   class="group relative h-64 rounded-2xl overflow-hidden shadow-lg">
+
+                    @if($category->image)
+                        <img
+                            src="{{ asset('storage/' . $category->image) }}"
+                            alt="{{ $category->name }}"
+                            class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-500"
+                        >
+                    @else
+                        <div class="absolute inset-0 bg-gradient-to-br from-[var(--fe-charcoal)] to-[var(--fe-ink)]"></div>
+                    @endif
+
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+
+                    <div class="relative h-full flex flex-col justify-end p-6">
+
+                        @if(isset($category->products_count))
+                            <span class="inline-flex w-fit px-3 py-1 rounded-full bg-white/20 backdrop-blur text-white text-xs font-heading mb-3">
+                                {{ $category->products_count }} {{ Str::plural('product', $category->products_count) }}
+                            </span>
+                        @endif
+
+                        <h3 class="font-heading font-bold text-white text-xl mb-2">
+                            {{ $category->name }}
+                        </h3>
+
+                        @if($category->description)
+                            <p class="text-white/70 text-sm line-clamp-2 mb-3">
+                                {{ $category->description }}
+                            </p>
+                        @endif
+
+                        <span class="inline-flex items-center gap-2 text-[var(--fe-emerald)] text-sm font-heading group-hover:gap-4 transition-all">
+                            Shop Now
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </span>
+
                     </div>
                 </a>
-            @empty
-                {{-- Sample placeholder cards — for layout preview until $categories is passed from a controller --}}
-                @foreach (['Strength Training', 'Cardio', 'Yoga & Recovery', 'Apparel'] as $name)
-                    <div class="relative h-56 rounded-2xl overflow-hidden bg-gradient-to-br from-[var(--fe-charcoal)] to-[var(--fe-ink)] flex items-end p-5">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"></div>
-                        <div class="relative">
-                            <h3 class="font-heading font-semibold text-white text-lg">{{ $name }}</h3>
-                            <p class="text-xs text-white/40 mt-1">Sample category</p>
-                        </div>
-                    </div>
-                @endforeach
-            @endforelse
+            @endforeach
         </div>
-    </section>
+    @else
+        <div class="text-center py-16 bg-white rounded-2xl border border-[var(--fe-line)]">
+            <p class="text-[var(--fe-ink)]/50 font-heading text-sm">
+                No categories available yet.
+            </p>
+        </div>
+    @endif
+
+</section>
 
     {{-- ================= PROMO BANNER ================= --}}
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">

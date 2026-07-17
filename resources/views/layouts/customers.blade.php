@@ -90,7 +90,7 @@
                 <nav class="hidden lg:flex items-center gap-1 font-heading text-sm">
                     <a href="{{ route('home') }}" class="px-4 py-2 rounded-lg {{ request()->routeIs('home') ? 'text-[var(--fe-emerald)]' : 'hover:text-[var(--fe-emerald)]' }} transition">Home</a>
                     <a href="{{ route('products.index') }}" class="px-4 py-2 rounded-lg {{ request()->routeIs('customer.products.*') ? 'text-[var(--fe-emerald)]' : 'hover:text-[var(--fe-emerald)]' }} transition">Products</a>
-                    <a href="{{ route('home') }}#categories" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">Categories</a>
+                    <a href="{{ route('categories.index') }}#categories" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">Categories</a>
                     <a href="#" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">Wishlist</a>
                     <a href="{{ route('orders.index') }}" class="px-4 py-2 rounded-lg {{ request()->routeIs('customer.orders.*') ? 'text-[var(--fe-emerald)]' : 'hover:text-[var(--fe-emerald)]' }} transition">My Orders</a>
                     <a href="{{ route('home') }}#about" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">About</a>

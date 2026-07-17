@@ -34,18 +34,45 @@
                      class="bg-white rounded-2xl border border-[var(--fe-line)] shadow-sm overflow-hidden group flex flex-col">
 
                     {{-- No image field on Category — use an icon tile as the visual anchor instead --}}
-                    <div class="relative h-28 bg-gradient-to-br from-[var(--fe-emerald-100)] to-[var(--fe-blue-100)] flex items-center justify-center">
-                        <div class="w-12 h-12 rounded-xl bg-white/80 backdrop-blur flex items-center justify-center shadow-sm">
-                            <svg class="w-6 h-6 text-[var(--fe-emerald-dk)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h7" />
-                            </svg>
-                        </div>
-                        @if(method_exists($category, 'products'))
-                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-xs font-heading font-medium bg-white/90">
-                                {{ $category->products()->count() }} products
-                            </span>
-                        @endif
-                    </div>
+                  <div class="relative h-48 overflow-hidden">
+
+    @if($category->image)
+
+        <img
+            src="{{ asset('storage/' . $category->image) }}"
+            alt="{{ $category->name }}"
+            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+        >
+
+    @else
+
+        <div class="w-full h-full bg-gradient-to-br from-[var(--fe-emerald-100)] to-[var(--fe-blue-100)] flex items-center justify-center">
+
+            <svg class="w-12 h-12 text-[var(--fe-emerald-dk)]"
+                 fill="none"
+                 viewBox="0 0 24 24"
+                 stroke="currentColor"
+                 stroke-width="1.8">
+                <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M4 6h16M4 12h16M4 18h7"
+                />
+            </svg>
+
+        </div>
+
+    @endif
+
+    <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+
+    @if(method_exists($category, 'products'))
+        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/90 backdrop-blur text-xs font-heading font-medium shadow">
+            {{ $category->products()->count() }} Products
+        </span>
+    @endif
+
+</div>
 
                     <div class="p-5 flex flex-col flex-1">
                         <h3 class="font-heading font-semibold text-base mb-1">{{ $category->name }}</h3>

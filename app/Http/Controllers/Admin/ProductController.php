@@ -106,7 +106,7 @@ class ProductController extends Controller
         'image' => $imageName,
     ]);
 
-    return redirect()->route('products.index')
+    return redirect()->route('admin.products.index')
             ->with('success', 'Product updated successfully.');
 }
 

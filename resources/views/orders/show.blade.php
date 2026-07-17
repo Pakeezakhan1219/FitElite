@@ -1,9 +1,4 @@
-{{--
-    Note: OrderController@show does $order->load('items.products') — the relation on
-    OrderItem is named 'products' (plural) rather than the more conventional 'product'.
-    I'm following that naming exactly below ($item->products). If that's a typo in the
-    model relation and it's actually singular, swap every $item->products for $item->product.
---}}
+
 @extends('layouts.customers')
 
 @section('title', 'Order #FE-' . str_pad($order->id, 5, '0', STR_PAD_LEFT))

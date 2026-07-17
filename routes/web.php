@@ -2,7 +2,7 @@
 
 use App\Http\Controllers\Admin\AdminDashboardController;
 use App\Http\Controllers\Admin\ProductController;
-use App\Http\Controllers\Admin\CategoryController;
+use App\Http\Controllers\Admin\CategoryController as AdminCategoryController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\CartController;
@@ -11,6 +11,7 @@ use App\Http\Controllers\Admin\OrderController;
 use App\Http\Controllers\Customer\CustomerDashboardController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ProductController as CustomerProductController;
+use App\Http\Controllers\CategoryController;
 
 
 
@@ -26,6 +27,9 @@ Route::post('/cart/add/{product}', [CartController::class, 'add'])->name('cart.a
 Route::patch('/cart/update/{id}', [CartController::class, 'update'])->name('cart.update');
 Route::delete('/cart/remove/{id}', [CartController::class, 'remove'])->name('cart.remove');
 Route::delete('/cart/clear', [CartController::class, 'clear'])->name('cart.clear');
+
+Route::get('/categories/index' , [CategoryController::class , 'index'])->name('categories.index');
+Route::get('/categories/{category}' , [CategoryController::class , 'show'])->name('categories.show');
 
 
 
@@ -57,7 +61,7 @@ Route::prefix('admin')
     ->group(function () {
 
         Route::get('/dashboard', [AdminDashboardController::class, 'index'])->name('dashboard');
-        Route::resource('categories', CategoryController::class);
+        Route::resource('categories', AdminCategoryController::class);
         Route::resource('products', ProductController::class);
         Route::resource('orders', OrderController::class)
             ->only(['index', 'show', 'update']);
