@@ -97,14 +97,18 @@
                     <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
                     Add to Cart
                 </button>
+            </form>
 
-                {{-- Wishlist heart — future feature, backend not wired yet --}}
-                <button type="button" class="w-12 h-12 shrink-0 rounded-xl border border-[var(--fe-line)] flex items-center justify-center hover:bg-[var(--fe-cloud)] transition">
+            {{-- Wishlist heart --}}
+              <form action="{{ route('wishlist.store' , $product) }}" method="POST">
+                    @csrf
+                <button type="submit" class="w-12 h-12 shrink-0 rounded-xl border border-[var(--fe-line)] flex items-center justify-center hover:bg-[var(--fe-cloud)] transition">
                     <svg class="w-5 h-5 text-[var(--fe-ink)]/50" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 010-6.364m0 6.364L12 14l7.682-7.682a4.5 4.5 0 10-6.364-6.364L12 1.272l-1.318-1.318a4.5 4.5 0 00-6.364 6.364z" />
                     </svg>
                 </button>
-            </form>
+                </form>
+               
             <p class="text-xs text-[var(--fe-ink)]/40 mb-8">Free shipping on orders over Rs. 5,000.</p>
 
             {{-- Specifications --}}

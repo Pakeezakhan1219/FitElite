@@ -91,7 +91,7 @@
                     <a href="{{ route('home') }}" class="px-4 py-2 rounded-lg {{ request()->routeIs('home') ? 'text-[var(--fe-emerald)]' : 'hover:text-[var(--fe-emerald)]' }} transition">Home</a>
                     <a href="{{ route('products.index') }}" class="px-4 py-2 rounded-lg {{ request()->routeIs('customer.products.*') ? 'text-[var(--fe-emerald)]' : 'hover:text-[var(--fe-emerald)]' }} transition">Products</a>
                     <a href="{{ route('categories.index') }}#categories" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">Categories</a>
-                    <a href="#" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">Wishlist</a>
+                    
                     <a href="{{ route('orders.index') }}" class="px-4 py-2 rounded-lg {{ request()->routeIs('customer.orders.*') ? 'text-[var(--fe-emerald)]' : 'hover:text-[var(--fe-emerald)]' }} transition">My Orders</a>
                     <a href="{{ route('home') }}#about" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">About</a>
                     <a href="{{ route('home') }}#contact" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">Contact</a>
@@ -116,11 +116,12 @@
                     </button>
 
                     {{-- Wishlist — future route: customer.wishlist.index (not yet implemented) --}}
-                    <a href="#" class="relative hidden sm:flex p-2.5 rounded-xl hover:bg-black/5">
+                    <a href="{{ route('wishlist.index') }}" class="relative hidden sm:flex p-2.5 rounded-xl hover:bg-black/5">
                         <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 010-6.364m0 6.364L12 14l7.682-7.682a4.5 4.5 0 10-6.364-6.364L12 1.272l-1.318-1.318a4.5 4.5 0 00-6.364 6.364z" />
                         </svg>
                         {{-- @if(($wishlistCount ?? 0) > 0) --}}
+                       
                         <span class="absolute -top-0.5 -right-0.5 w-[18px] h-[18px] flex items-center justify-center text-[10px] font-bold rounded-full bg-[var(--fe-emerald)] text-white">
                             {{-- {{ $wishlistCount }} --}}
                             0

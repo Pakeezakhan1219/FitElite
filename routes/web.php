@@ -12,8 +12,7 @@ use App\Http\Controllers\Customer\CustomerDashboardController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ProductController as CustomerProductController;
 use App\Http\Controllers\CategoryController;
-
-
+use App\Http\Controllers\Customer\WishlistController;
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
@@ -53,6 +52,14 @@ Route::middleware('auth')->group(function () {
         ->name('checkout.store');
     Route::get('/checkout/success', [CustomerOrderController::class, 'success'])
         ->name('checkout.success');
+
+        //wishlist
+        Route::get('/wishlist' , [WishlistController::class , 'index'])
+        ->name('wishlist.index');
+         Route::post('/wishlist/{product}', [WishlistController::class, 'store'])
+        ->name('wishlist.store');
+        Route::delete('/wishlist/{product}', [WishlistController::class, 'destroy'])
+        ->name('wishlist.destroy');
 });
 
 Route::prefix('admin')

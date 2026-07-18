@@ -27,4 +27,7 @@ public function orderItems()
     return $this->hasMany(OrderItem::class);
 }
 
+public function wishlists(){
+    return $this->hasMany(Wishlist::class);
+}
 }
