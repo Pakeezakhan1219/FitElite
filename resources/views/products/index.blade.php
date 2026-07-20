@@ -115,11 +115,22 @@
                                 @endif
 
                                 {{-- Wishlist heart — future feature, backend not wired yet --}}
-                                <button type="button" onclick="event.preventDefault()" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 backdrop-blur flex items-center justify-center hover:bg-white transition">
-                                    <svg class="w-5 h-5 text-[var(--fe-ink)]/40" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 010-6.364m0 6.364L12 14l7.682-7.682a4.5 4.5 0 10-6.364-6.364L12 1.272l-1.318-1.318a4.5 4.5 0 00-6.364 6.364z" />
-                                    </svg>
-                                </button>
+                               <form action="{{ route('wishlist.store' , $product) }}" method="POST" class="absolute top-3 right-3 z-10">
+    @csrf
+
+    <input type="hidden" name="product_id" value="{{ $product->id }}">
+
+    <button
+        type="submit"
+        class="w-10 h-10 rounded-full bg-white/90 backdrop-blur flex items-center justify-center shadow-lg hover:bg-white hover:scale-110 transition duration-200">
+
+        <svg class="w-5 h-5 text-[var(--fe-red)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M4.318 6.318a4.5 4.5 0 010-6.364C5.808-1.536 8.108-.836 9.598.964L12 3.272l2.402-2.308c1.49-1.8 3.79-2.5 5.28-1.01a4.5 4.5 0 010 6.364L12 21 4.318 6.318z"/>
+        </svg>
+
+    </button>
+</form>
 
                                 {{-- Quick view --}}
                                 <span class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition">

@@ -12,6 +12,7 @@ use App\Http\Controllers\Customer\CustomerDashboardController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ProductController as CustomerProductController;
 use App\Http\Controllers\CategoryController;
+use App\Http\Controllers\ContactPageController;
 use App\Http\Controllers\Customer\WishlistController;
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
@@ -29,6 +30,7 @@ Route::delete('/cart/clear', [CartController::class, 'clear'])->name('cart.clear
 
 Route::get('/categories/index' , [CategoryController::class , 'index'])->name('categories.index');
 Route::get('/categories/{category}' , [CategoryController::class , 'show'])->name('categories.show');
+Route::get('/contact' , [ContactPageController::class, "index"])->name('contact.index');
 
 
 

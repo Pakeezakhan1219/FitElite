@@ -1,10 +1,4 @@
-{{--
-    Expects (all optional — page degrades gracefully if any are missing):
-      $categories        — Category collection, for the "Shop by Category" grid
-      $featuredProducts   — Product collection (with('category')), for "Featured Products"
-    No HomeController was provided, so these aren't guaranteed to be passed yet.
-    Wrap every use in ?? so the page never breaks before that controller exists.
---}}
+
 @extends('layouts.customers')
 
 @section('title', 'FitElite — Premium Fitness & Sports Gear')
@@ -186,11 +180,11 @@
         </div>
 
         @php
-            /** @var \Illuminate\Support\Collection<int,\App\Models\Product> $featuredProducts */
-            $featuredProducts = $featuredProducts ?? collect();
+            /** @var \Illuminate\Support\Collection<int,\App\Models\Product> $Products */
+            $products = $products ?? collect();
         @endphp
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
-            @forelse ($featuredProducts as $product)
+            @forelse ($products as $product)
                 <div class="bg-white rounded-2xl border border-[var(--fe-line)] shadow-sm overflow-hidden group">
                     <a href="{{ route('products.show', $product) }}" class="block relative aspect-square bg-[var(--fe-cloud)] overflow-hidden">
                         <img src="{{ $product->image ? asset('storage/'.$product->image) : asset('images/products/placeholder.jpg') }}"

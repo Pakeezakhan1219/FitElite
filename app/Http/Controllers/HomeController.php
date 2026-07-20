@@ -16,6 +16,8 @@ class HomeController extends Controller
         ->latest()
         ->take(8)
         ->get();
+
+        
     return view('home' , compact('products' , 'categories'));
    }
 }

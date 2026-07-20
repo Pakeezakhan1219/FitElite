@@ -1,3 +1,6 @@
+@php
+   use Darryldecode\Cart\Facades\CartFacade as Cart;
+@endphp
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
@@ -93,8 +96,8 @@
                     <a href="{{ route('categories.index') }}#categories" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">Categories</a>
                     
                     <a href="{{ route('orders.index') }}" class="px-4 py-2 rounded-lg {{ request()->routeIs('customer.orders.*') ? 'text-[var(--fe-emerald)]' : 'hover:text-[var(--fe-emerald)]' }} transition">My Orders</a>
-                    <a href="{{ route('home') }}#about" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">About</a>
-                    <a href="{{ route('home') }}#contact" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">Contact</a>
+                    <a href="{{ route('contact.index') }}#about" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">About</a>
+                    <a href="{{ route('contact.index') }}#contact" class="px-4 py-2 rounded-lg hover:text-[var(--fe-emerald)] transition">Contact</a>
                 </nav>
 
                 {{-- Right cluster --}}
@@ -120,13 +123,13 @@
                         <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 010-6.364m0 6.364L12 14l7.682-7.682a4.5 4.5 0 10-6.364-6.364L12 1.272l-1.318-1.318a4.5 4.5 0 00-6.364 6.364z" />
                         </svg>
-                        {{-- @if(($wishlistCount ?? 0) > 0) --}}
+                        @if(($wishlistCount ?? 0) > 0)
                        
                         <span class="absolute -top-0.5 -right-0.5 w-[18px] h-[18px] flex items-center justify-center text-[10px] font-bold rounded-full bg-[var(--fe-emerald)] text-white">
-                            {{-- {{ $wishlistCount }} --}}
+                            {{ $wishlistCount }}
                             0
                         </span>
-                        {{-- @endif --}}
+                        @endif
                     </a>
 
                     {{-- Cart --}}
@@ -134,12 +137,12 @@
                         <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
                         </svg>
-                        {{-- @if(Cart::getContent()->count() > 0) --}}
+                        @if(Cart::getContent()->count() > 0)
                         <span class="absolute -top-0.5 -right-0.5 w-5 h-5 flex items-center justify-center text-[10px] font-bold rounded-full bg-[var(--fe-emerald)] text-white">
-                            {{-- {{ Cart::getContent()->count() }} --}}
+                            {{ Cart::getContent()->count() }}
                             0
                         </span>
-                        {{-- @endif --}}
+                        @endif
                     </a>
 
                     {{-- Auth: guest --}}
@@ -201,10 +204,10 @@
                 <a href="{{ route('home') }}" class="py-3">Home</a>
                 <a href="{{ route('products.index') }}" class="py-3">Products</a>
                 <a href="{{ route('home') }}#categories" class="py-3">Categories</a>
-                <a href="#" class="py-3">Wishlist</a>
+                <a href="{{ route('wishlist.index') }}" class="py-3">Wishlist</a>
                 <a href="{{ route('orders.index') }}" class="py-3">My Orders</a>
-                <a href="{{ route('home') }}#about" class="py-3">About</a>
-                <a href="{{ route('home') }}#contact" class="py-3">Contact</a>
+                <a href="{{ route('contact.index') }}#about" class="py-3">About</a>
+                <a href="{{ route('contact.index') }}#contact" class="py-3">Contact</a>
                 @guest
                     <div class="flex gap-2 py-3">
                         <a href="{{ route('login') }}" class="flex-1 text-center px-4 py-2.5 rounded-xl border border-[var(--fe-line)]">Login</a>
@@ -279,7 +282,7 @@
                 <ul class="space-y-3 text-sm text-white/50">
                     <li><a href="{{ route('products.index') }}" class="hover:text-white transition">All Products</a></li>
                     <li><a href="{{ route('home') }}#categories" class="hover:text-white transition">Categories</a></li>
-                    <li><a href="#" class="hover:text-white transition">Wishlist</a></li>
+                    <li><a href="{{ route('wishlist.index') }}" class="hover:text-white transition">Wishlist</a></li>
                     <li><a href="{{ route('cart.index') }}" class="hover:text-white transition">Cart</a></li>
                 </ul>
             </div>
@@ -298,8 +301,8 @@
             <div>
                 <p class="font-heading text-sm font-semibold mb-4">Company</p>
                 <ul class="space-y-3 text-sm text-white/50">
-                    <li><a href="{{ route('home') }}#about" class="hover:text-white transition">About Us</a></li>
-                    <li><a href="{{ route('home') }}#contact" class="hover:text-white transition">Contact</a></li>
+                    <li><a href="{{ route('contact.index') }}#about" class="hover:text-white transition">About Us</a></li>
+                    <li><a href="{{ route('contact.index') }}#contact" class="hover:text-white transition">Contact</a></li>
                     <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
                     <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
                 </ul>
