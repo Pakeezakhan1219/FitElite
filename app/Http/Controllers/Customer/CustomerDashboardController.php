@@ -12,9 +12,10 @@ use Illuminate\Support\Facades\Auth;
 
 class CustomerDashboardController extends Controller
 {
-    public function index(){
+    public function index()
+    {
 
-     $recentOrders = Order::where('user_id', Auth::id())
+        $recentOrders = Order::where('user_id', Auth::id())
             ->latest()
             ->take(5)
             ->get();

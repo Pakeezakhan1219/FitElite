@@ -9,17 +9,17 @@ use Illuminate\Http\Request;
 
 class OrderController extends Controller
 {
-     // Display all orders
+    // Display all orders
     public function index()
     {
         $orders = Order::with('user')->latest()->get();
-         return view('admin.orders.index', compact('orders'));
+        return view('admin.orders.index', compact('orders'));
     }
 
     // Show a specific order
     public function show(Order $order)
     {
-        return view('admin.orders.show' , compact('order'));
+        return view('admin.orders.show', compact('order'));
     }
 
     // Update order status
@@ -30,9 +30,9 @@ class OrderController extends Controller
         ]);
 
         $order->update([
-            'status'=>$request->status,
+            'status' => $request->status,
         ]);
-         return redirect()
+        return redirect()
             ->route('admin.orders.index')
             ->with('success', 'Order status updated successfully.');
     }

@@ -9,15 +9,16 @@ use Illuminate\Http\Request;
 
 class HomeController extends Controller
 {
-   public function index(){
-    $products = Product::latest()->take(8)->get();
+    public function index()
+    {
+        $products = Product::latest()->take(8)->get();
 
-    $categories = Category::withCount('products')
-        ->latest()
-        ->take(8)
-        ->get();
+        $categories = Category::withCount('products')
+            ->latest()
+            ->take(8)
+            ->get();
 
-        
-    return view('home' , compact('products' , 'categories'));
-   }
+
+        return view('home', compact('products', 'categories'));
+    }
 }

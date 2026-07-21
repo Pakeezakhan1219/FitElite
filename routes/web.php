@@ -14,6 +14,7 @@ use App\Http\Controllers\ProductController as CustomerProductController;
 use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\ContactPageController;
 use App\Http\Controllers\Customer\WishlistController;
+use App\Http\Controllers\BMIController;
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
@@ -28,9 +29,9 @@ Route::patch('/cart/update/{id}', [CartController::class, 'update'])->name('cart
 Route::delete('/cart/remove/{id}', [CartController::class, 'remove'])->name('cart.remove');
 Route::delete('/cart/clear', [CartController::class, 'clear'])->name('cart.clear');
 
-Route::get('/categories/index' , [CategoryController::class , 'index'])->name('categories.index');
-Route::get('/categories/{category}' , [CategoryController::class , 'show'])->name('categories.show');
-Route::get('/contact' , [ContactPageController::class, "index"])->name('contact.index');
+Route::get('/categories/index', [CategoryController::class, 'index'])->name('categories.index');
+Route::get('/categories/{category}', [CategoryController::class, 'show'])->name('categories.show');
+Route::get('/contact', [ContactPageController::class, "index"])->name('contact.index');
 
 
 
@@ -40,28 +41,30 @@ Route::middleware('auth')->group(function () {
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
-     //customer dashboard
-    Route::get('/dashboard', [CustomerDashboardController::class , 'index'])->name('customers.dashboard');
-   //orders 
-   Route::get('/orders', [CustomerOrderController::class, 'index'])
+    //customer dashboard
+    Route::get('/dashboard', [CustomerDashboardController::class, 'index'])->name('customers.dashboard');
+    //orders 
+    Route::get('/orders', [CustomerOrderController::class, 'index'])
         ->name('orders.index');
-   Route::get('/orders/{order}', [CustomerOrderController::class, 'show'])
+    Route::get('/orders/{order}', [CustomerOrderController::class, 'show'])
         ->name('orders.show');
     //checkout
-   Route::get('/checkout', [CustomerOrderController::class, 'checkout'])
+    Route::get('/checkout', [CustomerOrderController::class, 'checkout'])
         ->name('checkout.index');
-   Route::post('/checkout', [CustomerOrderController::class, 'store'])
+    Route::post('/checkout', [CustomerOrderController::class, 'store'])
         ->name('checkout.store');
     Route::get('/checkout/success', [CustomerOrderController::class, 'success'])
         ->name('checkout.success');
 
-        //wishlist
-        Route::get('/wishlist' , [WishlistController::class , 'index'])
+    //wishlist
+    Route::get('/wishlist', [WishlistController::class, 'index'])
         ->name('wishlist.index');
-         Route::post('/wishlist/{product}', [WishlistController::class, 'store'])
+    Route::post('/wishlist/{product}', [WishlistController::class, 'store'])
         ->name('wishlist.store');
-        Route::delete('/wishlist/{product}', [WishlistController::class, 'destroy'])
+    Route::delete('/wishlist/{product}', [WishlistController::class, 'destroy'])
         ->name('wishlist.destroy');
+    //BMI calculator
+    Route::get('/bmi', [BMIController::class, 'index'])->name('bmi.index');
 });
 
 Route::prefix('admin')
@@ -74,6 +77,5 @@ Route::prefix('admin')
         Route::resource('products', ProductController::class);
         Route::resource('orders', OrderController::class)
             ->only(['index', 'show', 'update']);
-
     });
-require __DIR__.'/auth.php';
+require __DIR__ . '/auth.php';

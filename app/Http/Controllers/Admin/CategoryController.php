@@ -16,9 +16,8 @@ class CategoryController extends Controller
      */
     public function index()
     {
-         $categories = Category::latest()->get();
-         return view('admin.categories.index', compact('categories'));
-
+        $categories = Category::latest()->get();
+        return view('admin.categories.index', compact('categories'));
     }
 
     /**
@@ -26,7 +25,7 @@ class CategoryController extends Controller
      */
     public function create()
     {
-       return view('admin.categories.create');
+        return view('admin.categories.create');
     }
 
     /**
@@ -35,26 +34,26 @@ class CategoryController extends Controller
     public function store(Request $request)
     {
         $request->validate([
-            'name'=> 'required|max:255',
+            'name' => 'required|max:255',
             'image' => 'nullable|image|mimes:jpg,jpeg,png,webp|max:2048',
-            'description'=> 'nullable|max:255',
+            'description' => 'nullable|max:255',
         ]);
 
         $image = null;
 
-if ($request->hasFile('image')) {
-    $image = $request->file('image')->store('categories', 'public');
-}
+        if ($request->hasFile('image')) {
+            $image = $request->file('image')->store('categories', 'public');
+        }
 
 
         Category::create([
-            'name'=> $request->name,
-            'image' =>$image,
-            'description'=> $request->description,
+            'name' => $request->name,
+            'image' => $image,
+            'description' => $request->description,
         ]);
 
-            return redirect()->route('admin.categories.index')
-        ->with('success', 'Category created successfully.');
+        return redirect()->route('admin.categories.index')
+            ->with('success', 'Category created successfully.');
     }
 
     /**
@@ -62,7 +61,7 @@ if ($request->hasFile('image')) {
      */
     public function show(Category $category)
     {
-          return view('admin.categories.show', compact('category'));
+        return view('admin.categories.show', compact('category'));
     }
 
     /**
@@ -70,7 +69,7 @@ if ($request->hasFile('image')) {
      */
     public function edit(Category $category)
     {
-         return view('admin.categories.edit', compact('category'));
+        return view('admin.categories.edit', compact('category'));
     }
 
     /**
@@ -78,39 +77,39 @@ if ($request->hasFile('image')) {
      */
     public function update(Request $request, category $category)
     {
-          $request->validate([
-        'name' => 'required|max:255',
-        'image' => 'nullable|image|mimes:jpg,jpeg,png,webp|max:2048',
-        'description' => 'required',
-        
-    ]);
+        $request->validate([
+            'name' => 'required|max:255',
+            'image' => 'nullable|image|mimes:jpg,jpeg,png,webp|max:2048',
+            'description' => 'required',
 
-      $data = $request->only('name', 'description');
+        ]);
 
-if ($request->hasFile('image')) {
+        $data = $request->only('name', 'description');
 
-    if ($category->image && Storage::disk('public')->exists($category->image)) {
-        Storage::disk('public')->delete($category->image);
-    }
+        if ($request->hasFile('image')) {
 
-    $data['image'] = $request->file('image')->store('categories', 'public');
-}
+            if ($category->image && Storage::disk('public')->exists($category->image)) {
+                Storage::disk('public')->delete($category->image);
+            }
 
-$category->update($data);
+            $data['image'] = $request->file('image')->store('categories', 'public');
+        }
+
+        $category->update($data);
 
 
-    return redirect()->route('admin.categories.index')
+        return redirect()->route('admin.categories.index')
             ->with('success', 'Category updated successfully.');
     }
 
     /**
      * Remove the specified resource from storage.
      */
-   public function destroy(Category $category)
-{
-    $category->delete();
+    public function destroy(Category $category)
+    {
+        $category->delete();
 
-    return redirect()->route('admin.categories.index')
+        return redirect()->route('admin.categories.index')
             ->with('success', 'Category deleted successfully.');
-}
+    }
 }

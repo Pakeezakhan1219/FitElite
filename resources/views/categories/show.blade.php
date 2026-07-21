@@ -1,17 +1,11 @@
 <div class="relative overflow-hidden h-[420px]">
 
-    @if($category->image)
-        <img
-            src="{{ asset('storage/' . $category->image) }}"
-            alt="{{ $category->name }}"
-            class="absolute inset-0 w-full h-full object-cover"
-        >
+    @if ($category->image)
+        <img src="{{ asset('storage/' . $category->image) }}" alt="{{ $category->name }}"
+            class="absolute inset-0 w-full h-full object-cover">
     @endif
 
-    <div
-        class="absolute inset-0"
-        style="background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.55));"
-    ></div>
+    <div class="absolute inset-0" style="background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.55));"></div>
 
     <div class="relative max-w-6xl mx-auto px-4 sm:px-6 h-full flex flex-col justify-center">
 
@@ -27,7 +21,7 @@
             {{ strtoupper($category->name) }}
         </h1>
 
-        @if($category->description)
+        @if ($category->description)
             <p class="text-white/80 max-w-2xl">
                 {{ $category->description }}
             </p>
@@ -40,9 +34,8 @@
 
     </div>
 
-    <div
-        class="absolute bottom-0 left-0 h-1.5 w-full"
-        style="background: linear-gradient(90deg, var(--fe-emerald), var(--fe-blue)); clip-path: polygon(0 0,100% 0,97% 100%,0 100%);"
-    ></div>
+    <div class="absolute bottom-0 left-0 h-1.5 w-full"
+        style="background: linear-gradient(90deg, var(--fe-emerald), var(--fe-blue)); clip-path: polygon(0 0,100% 0,97% 100%,0 100%);">
+    </div>
 
 </div>
