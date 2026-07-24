@@ -154,7 +154,7 @@
                         <span class="font-heading text-xs font-medium">My Cart</span>
                     </a>
                     {{-- Wishlist — backend not built yet --}}
-                    <a href="#"
+                    <a href="{{ route('wishlist.index') }}"
                         class="flex flex-col gap-2 p-4 rounded-xl bg-[var(--fe-cloud)] hover:bg-[var(--fe-emerald-100)] transition">
                         <svg class="w-5 h-5 text-[var(--fe-emerald-dk)]" fill="none" viewBox="0 0 24 24"
                             stroke="currentColor" stroke-width="1.8">
@@ -173,7 +173,7 @@
                         <span class="font-heading text-xs font-medium">My Orders</span>
                     </a>
                     {{-- BMI Calculator — page exists (customers/bmi/index.blade.php), route not confirmed yet --}}
-                    <a href="#"
+                    <a href="{{ route('bmi.index') }}"
                         class="flex flex-col gap-2 p-4 rounded-xl bg-[var(--fe-cloud)] hover:bg-[var(--fe-emerald-100)] transition">
                         <svg class="w-5 h-5 text-[var(--fe-emerald-dk)]" fill="none" viewBox="0 0 24 24"
                             stroke="currentColor" stroke-width="1.8">
@@ -205,7 +205,7 @@
                         </svg>
                         <span class="font-heading text-xs font-medium">AI Assistant</span>
                     </a>
-                    <a href="#"
+                    <a href="{{ route('profile.edit') }}"
                         class="col-span-2 flex items-center justify-center gap-2 p-3.5 rounded-xl border border-[var(--fe-line)] hover:bg-[var(--fe-cloud)] transition">
                         <svg class="w-4 h-4 text-[var(--fe-ink)]/60" fill="none" viewBox="0 0 24 24"
                             stroke="currentColor" stroke-width="1.8">

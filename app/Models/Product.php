@@ -30,4 +30,8 @@ public function orderItems()
 public function wishlists(){
     return $this->hasMany(Wishlist::class);
 }
+
+public function reviews(){
+    return $this->hasMany(Review::class);
+}
 }

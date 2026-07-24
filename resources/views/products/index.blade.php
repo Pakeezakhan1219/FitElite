@@ -135,7 +135,7 @@
                                             Stock</span>
                                     @endif
 
-                                    {{-- Wishlist heart — future feature, backend not wired yet --}}
+                                    {{-- Wishlist heart --}}
                                     <form action="{{ route('wishlist.store', $product) }}" method="POST"
                                         class="absolute top-3 right-3 z-10">
                                         @csrf
@@ -170,17 +170,33 @@
                                             class="font-heading font-semibold text-sm mb-1.5 truncate hover:text-[var(--fe-emerald-dk)] transition">
                                             {{ $product->name }}</h3>
                                     </a>
+                                    
+                                    {{-- reviews --}}
+                                    @php
+                                        $avgRating = round($product->reviews->avg('rating') ?? 0);
+                                    @endphp
 
-                                    {{-- Rating stars — placeholder, reviews not implemented yet --}}
                                     <div class="flex items-center gap-0.5 mb-2">
-                                        @for ($i = 0; $i < 5; $i++)
-                                            <svg class="w-3 h-3 text-[var(--fe-line)]" fill="currentColor"
-                                                viewBox="0 0 20 20">
+
+                                        @for ($i = 1; $i <= 5; $i++)
+                                            <svg class="w-3 h-3 {{ $i <= $avgRating ? 'text-yellow-400' : 'text-[var(--fe-line)]' }}"
+                                                fill="currentColor" viewBox="0 0 20 20">
                                                 <path
                                                     d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
                                             </svg>
                                         @endfor
-                                        <span class="text-[10px] text-[var(--fe-ink)]/30 ml-1">No reviews</span>
+
+                                        <span class="text-[10px] text-[var(--fe-ink)]/50 ml-1">
+
+                                            @if ($product->reviews->count())
+                                                {{ number_format($product->reviews->avg('rating'), 1) }}
+                                                ({{ $product->reviews->count() }})
+                                            @else
+                                                No reviews
+                                            @endif
+
+                                        </span>
+
                                     </div>
 
                                     <div class="flex items-center justify-between">

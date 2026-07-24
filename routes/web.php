@@ -15,6 +15,8 @@ use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\ContactPageController;
 use App\Http\Controllers\Customer\WishlistController;
 use App\Http\Controllers\BMIController;
+use App\Http\Controllers\ReviewController;
+
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
@@ -65,6 +67,11 @@ Route::middleware('auth')->group(function () {
         ->name('wishlist.destroy');
     //BMI calculator
     Route::get('/bmi', [BMIController::class, 'index'])->name('bmi.index');
+    //reviews
+    Route::post('/products/{product}/review', [ReviewController::class, 'store'])
+        ->name('reviews.store');
+    Route::delete('/reviews/{review}', [ReviewController::class, 'destroy'])
+        ->name('reviews.destroy');
 });
 
 Route::prefix('admin')

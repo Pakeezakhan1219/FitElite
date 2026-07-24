@@ -319,7 +319,7 @@
                             </button>
                             <div x-show="open" x-cloak @click.outside="open=false" x-transition
                                 class="absolute right-0 mt-2 w-56 bg-white text-[var(--fe-ink)] rounded-2xl shadow-2xl overflow-hidden py-2">
-                                <a href="#" class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">My
+                                <a href="{{ route('profile.edit') }}" class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">My
                                     Profile</a>
                                 <a href="#" class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">Account
                                     Settings</a>
