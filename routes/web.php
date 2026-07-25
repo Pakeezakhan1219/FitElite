@@ -16,6 +16,8 @@ use App\Http\Controllers\ContactPageController;
 use App\Http\Controllers\Customer\WishlistController;
 use App\Http\Controllers\BMIController;
 use App\Http\Controllers\ReviewController;
+use App\Http\Controllers\Customer\StripeController;
+
 
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
@@ -72,6 +74,18 @@ Route::middleware('auth')->group(function () {
         ->name('reviews.store');
     Route::delete('/reviews/{review}', [ReviewController::class, 'destroy'])
         ->name('reviews.destroy');
+
+    //stripe checkout
+
+
+    Route::post('/stripe/checkout', [StripeController::class, 'checkout'])
+        ->name('stripe.checkout');
+
+    Route::get('/stripe/success', [StripeController::class, 'success'])
+        ->name('stripe.success');
+
+    Route::get('/stripe/cancel', [StripeController::class, 'cancel'])
+        ->name('stripe.cancel');
 });
 
 Route::prefix('admin')

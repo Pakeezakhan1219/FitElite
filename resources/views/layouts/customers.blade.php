@@ -219,6 +219,8 @@
                                     class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">My Orders</a>
                                 <a href="{{ route('bmi.index') }}"
                                     class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">Calculate BMI</a>
+                                     <a href="{{ route('customers.dashboard') }}"
+                                    class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">My Dashboard</a>
                                 <a href="{{ route('wishlist.index') }}"
                                     class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">Wishlist</a>
                                 <div class="my-1 border-t border-[var(--fe-line)]"></div>

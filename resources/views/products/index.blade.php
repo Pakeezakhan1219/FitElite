@@ -1,14 +1,4 @@
-{{--
-    ================================================================
-    App\Http\Controllers\Customer\ProductController is currently an empty stub
-    (no index() method exists yet). This view expects, once that's built:
-      $products    — paginated Product::with('category')->paginate(12) (or similar,
-                      filtered/sorted per request('search'), request('category'), request('sort'))
-      $categories  — Category::all(), for the filter sidebar
-    Until then this page will throw an undefined-variable error if rendered directly —
-    it needs a controller passing at least an empty paginator to avoid that.
-    ================================================================
---}}
+
 @extends('layouts.customers')
 
 @section('title', 'Shop All Products')
