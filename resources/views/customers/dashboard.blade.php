@@ -109,7 +109,7 @@
                                     <span class="w-1.5 h-1.5 rounded-full bg-current"></span> {{ $order->status }}
                                 </span>
                                 <p class="font-heading font-semibold text-sm w-24 text-right">Rs.
-                                    {{ number_format($order->total ?? 0, 2) }}</p>
+                                    {{ number_format($order->total_amount ?? 0, 2) }}</p>
                                 <a href="{{ route('orders.show', $order) }}"
                                     class="p-2 rounded-lg border border-[var(--fe-line)] hover:bg-[var(--fe-cloud)] transition shrink-0">
                                     <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"

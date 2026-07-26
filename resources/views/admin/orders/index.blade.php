@@ -63,10 +63,12 @@
                                     </span>
                                 </td>
                                 <td class="px-6 py-4 text-[var(--fe-ink)]/70">{{ $order->payment_status ?? '—' }}</td>
+                                 
                                 <td class="px-6 py-4 text-[var(--fe-ink)]/50">
                                     {{ $order->created_at?->format('M d, Y') ?? '—' }}</td>
-                                <td class="px-6 py-4 text-right font-heading font-semibold">Rs.
-                                    {{ number_format($order->total ?? 0, 2) }}</td>
+                                <td class="px-6 py-4 text-right font-heading font-semibold">
+                                    Rs. {{ number_format($order->total_amount, 2) }}
+                                </td>
                                 <td class="px-6 py-4">
                                     <div class="flex items-center justify-end gap-2">
                                         {{-- Inline status update — auto-submits on change --}}

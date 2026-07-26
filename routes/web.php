@@ -20,6 +20,7 @@ use App\Http\Controllers\Customer\StripeController;
 
 
 
+
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
 //guest access

@@ -16,6 +16,7 @@ class Order extends Model
     'postal_code',
     'total_amount',
     'status',
+    'tranaction_id',
     'payment_method',
     'payment_status',
 ];

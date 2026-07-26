@@ -65,7 +65,7 @@
                         ?
                         '{{ route('stripe.checkout') }}' :
                         '{{ route('checkout.store') }}'"
-                    class="grid lg:grid-cols-3 gap-8"></form>
+                    class="grid lg:grid-cols-3 gap-8">
                 @csrf
 
                 {{-- Left: shipping + payment --}}
