@@ -157,201 +157,177 @@
         </div>
 
         {{-- ================= REVIEWS (PLACEHOLDER — no reviews table/relation yet) ================= --}}
-       {{-- ================= REVIEWS ================= --}}
-<div x-data="{ showReviewForm: false }">
+        {{-- ================= REVIEWS ================= --}}
+        <div x-data="{ showReviewForm: false }">
 
-    <section class="mb-16">
+            <section class="mb-16">
 
-        <div class="flex items-center justify-between mb-6">
-
-            <div>
-                <h2 class="font-heading text-xl font-semibold">
-                    Customer Reviews
-                </h2>
-
-                <p class="text-sm text-gray-500 mt-1">
-                    {{ number_format($product->reviews->avg('rating') ?? 0, 1) }}
-                    ★
-                    ({{ $product->reviews->count() }} Reviews)
-                </p>
-            </div>
-
-            @auth
-                <button
-                    type="button"
-                    @click="showReviewForm = !showReviewForm"
-                    class="px-4 h-10 inline-flex items-center rounded-xl border border-[var(--fe-line)] font-heading text-sm hover:bg-[var(--fe-cloud)] transition">
-
-                    <span x-text="showReviewForm ? 'Cancel' : 'Write a Review'"></span>
-
-                </button>
-            @endauth
-
-        </div>
-
-        @forelse($product->reviews as $review)
-
-            <div class="bg-white rounded-2xl border border-[var(--fe-line)] p-6 mb-5">
-
-                <div class="flex justify-between items-start">
+                <div class="flex items-center justify-between mb-6">
 
                     <div>
+                        <h2 class="font-heading text-xl font-semibold">
+                            Customer Reviews
+                        </h2>
 
-                        <h4 class="font-heading font-semibold">
-                            {{ $review->user->name }}
-                        </h4>
+                        <p class="text-sm text-gray-500 mt-1">
+                            {{ number_format($product->reviews->avg('rating') ?? 0, 1) }}
+                            ★
+                            ({{ $product->reviews->count() }} Reviews)
+                        </p>
+                    </div>
 
-                        <p class="text-xs text-gray-500">
-                            {{ $review->created_at->diffForHumans() }}
+                    @auth
+                        <button type="button" @click="showReviewForm = !showReviewForm"
+                            class="px-4 h-10 inline-flex items-center rounded-xl border border-[var(--fe-line)] font-heading text-sm hover:bg-[var(--fe-cloud)] transition">
+
+                            <span x-text="showReviewForm ? 'Cancel' : 'Write a Review'"></span>
+
+                        </button>
+                    @endauth
+
+                </div>
+
+                @forelse($product->reviews as $review)
+
+                    <div class="bg-white rounded-2xl border border-[var(--fe-line)] p-6 mb-5">
+
+                        <div class="flex justify-between items-start">
+
+                            <div>
+
+                                <h4 class="font-heading font-semibold">
+                                    {{ $review->user->name }}
+                                </h4>
+
+                                <p class="text-xs text-gray-500">
+                                    {{ $review->created_at->diffForHumans() }}
+                                </p>
+
+                            </div>
+
+                            <div class="flex items-center gap-4">
+
+                                <div class="text-yellow-500 text-lg">
+                                    @for ($i = 1; $i <= 5; $i++)
+                                        @if ($i <= $review->rating)
+                                            ★
+                                        @else
+                                            ☆
+                                        @endif
+                                    @endfor
+                                </div>
+
+                                @auth
+                                    @if (auth()->id() == $review->user_id)
+                                        <form action="{{ route('reviews.destroy', $review) }}" method="POST"
+                                            onsubmit="return confirm('Delete this review?')">
+
+                                            @csrf
+                                            @method('DELETE')
+
+                                            <button type="submit" class="text-red-600 hover:text-red-700">
+
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none"
+                                                    viewBox="0 0 24 24" stroke="currentColor">
+
+                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                        d="M19 7H5M10 11v6M14 11v6M6 7l1 13a2 2 0 002 2h6a2 2 0 002-2l1-13M9 7V4a1 1 0 011-1h4a1 1 0 011 1v3" />
+
+                                                </svg>
+
+                                            </button>
+
+                                        </form>
+                                    @endif
+                                @endauth
+
+                            </div>
+
+                        </div>
+
+                        <p class="mt-4 text-gray-600 leading-relaxed">
+                            {{ $review->review }}
                         </p>
 
                     </div>
 
-                    <div class="flex items-center gap-4">
+                @empty
 
-                        <div class="text-yellow-500 text-lg">
-                            @for($i = 1; $i <= 5; $i++)
-                                @if($i <= $review->rating)
-                                    ★
-                                @else
-                                    ☆
-                                @endif
-                            @endfor
+                    <div class="bg-white rounded-2xl border border-[var(--fe-line)] p-8 text-center">
+
+                        <div class="text-5xl mb-3">
+                            ⭐⭐⭐⭐⭐
                         </div>
 
-                        @auth
-                            @if(auth()->id() == $review->user_id)
-
-                                <form action="{{ route('reviews.destroy', $review) }}"
-                                      method="POST"
-                                      onsubmit="return confirm('Delete this review?')">
-
-                                    @csrf
-                                    @method('DELETE')
-
-                                    <button
-                                        type="submit"
-                                        class="text-red-600 hover:text-red-700">
-
-                                        <svg xmlns="http://www.w3.org/2000/svg"
-                                             class="w-5 h-5"
-                                             fill="none"
-                                             viewBox="0 0 24 24"
-                                             stroke="currentColor">
-
-                                            <path stroke-linecap="round"
-                                                  stroke-linejoin="round"
-                                                  stroke-width="2"
-                                                  d="M19 7H5M10 11v6M14 11v6M6 7l1 13a2 2 0 002 2h6a2 2 0 002-2l1-13M9 7V4a1 1 0 011-1h4a1 1 0 011 1v3"/>
-
-                                        </svg>
-
-                                    </button>
-
-                                </form>
-
-                            @endif
-                        @endauth
+                        <p class="text-gray-500">
+                            No reviews yet — be the first to review this product.
+                        </p>
 
                     </div>
 
-                </div>
+                @endforelse
 
-                <p class="mt-4 text-gray-600 leading-relaxed">
-                    {{ $review->review }}
-                </p>
+            </section>
 
-            </div>
+            @auth
 
-        @empty
+                <section id="review-form" x-show="showReviewForm" x-transition style="display:none;" class="mb-16">
 
-            <div class="bg-white rounded-2xl border border-[var(--fe-line)] p-8 text-center">
+                    <div class="bg-white rounded-2xl border border-[var(--fe-line)] p-8">
 
-                <div class="text-5xl mb-3">
-                    ⭐⭐⭐⭐⭐
-                </div>
+                        <h2 class="font-heading text-xl font-semibold mb-6">
+                            Write a Review
+                        </h2>
 
-                <p class="text-gray-500">
-                    No reviews yet — be the first to review this product.
-                </p>
+                        <form action="{{ route('reviews.store', $product) }}" method="POST">
 
-            </div>
+                            @csrf
 
-        @endforelse
+                            <div class="mb-5">
 
-    </section>
+                                <label class="block mb-2 font-medium">
+                                    Rating
+                                </label>
 
-    @auth
+                                <select name="rating" class="w-full rounded-xl border border-gray-300 px-4 py-3">
 
-        <section
-            id="review-form"
-            x-show="showReviewForm"
-            x-transition
-            style="display:none;"
-            class="mb-16">
+                                    @for ($i = 5; $i >= 1; $i--)
+                                        <option value="{{ $i }}">
+                                            {{ $i }} Star{{ $i > 1 ? 's' : '' }}
+                                        </option>
+                                    @endfor
 
-            <div class="bg-white rounded-2xl border border-[var(--fe-line)] p-8">
+                                </select>
 
-                <h2 class="font-heading text-xl font-semibold mb-6">
-                    Write a Review
-                </h2>
+                            </div>
 
-                <form action="{{ route('reviews.store', $product) }}" method="POST">
+                            <div class="mb-5">
 
-                    @csrf
+                                <label class="block mb-2 font-medium">
+                                    Review
+                                </label>
 
-                    <div class="mb-5">
+                                <textarea name="review" rows="5" class="w-full rounded-xl border border-gray-300 px-4 py-3"
+                                    placeholder="Tell us about your experience..." required></textarea>
 
-                        <label class="block mb-2 font-medium">
-                            Rating
-                        </label>
+                            </div>
 
-                        <select
-                            name="rating"
-                            class="w-full rounded-xl border border-gray-300 px-4 py-3">
+                            <button type="submit"
+                                class="px-6 py-3 rounded-xl bg-[var(--fe-emerald)] text-white hover:bg-[var(--fe-emerald-dk)] transition">
 
-                            @for($i = 5; $i >= 1; $i--)
-                                <option value="{{ $i }}">
-                                    {{ $i }} Star{{ $i > 1 ? 's' : '' }}
-                                </option>
-                            @endfor
+                                Submit Review
 
-                        </select>
+                            </button>
+
+                        </form>
 
                     </div>
 
-                    <div class="mb-5">
+                </section>
 
-                        <label class="block mb-2 font-medium">
-                            Review
-                        </label>
+            @endauth
 
-                        <textarea
-                            name="review"
-                            rows="5"
-                            class="w-full rounded-xl border border-gray-300 px-4 py-3"
-                            placeholder="Tell us about your experience..."
-                            required></textarea>
-
-                    </div>
-
-                    <button
-                        type="submit"
-                        class="px-6 py-3 rounded-xl bg-[var(--fe-emerald)] text-white hover:bg-[var(--fe-emerald-dk)] transition">
-
-                        Submit Review
-
-                    </button>
-
-                </form>
-
-            </div>
-
-        </section>
-
-    @endauth
-
-</div>
+        </div>
 
         {{-- ================= RELATED PRODUCTS ================= --}}
         @php
@@ -364,7 +340,7 @@
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-5">
                     @foreach ($related as $item)
                         <div class="bg-white rounded-2xl border border-[var(--fe-line)] shadow-sm overflow-hidden group">
-                            <a href="{{ route('customer.products.show', $item) }}"
+                            <a href="{{ route('products.show', $item) }}"
                                 class="block relative aspect-square bg-[var(--fe-cloud)] overflow-hidden">
                                 <img src="{{ $item->image ? asset('storage/' . $item->image) : asset('images/products/placeholder.jpg') }}"
                                     class="w-full h-full object-cover group-hover:scale-105 transition duration-300"

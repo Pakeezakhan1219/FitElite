@@ -9,6 +9,8 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 use Darryldecode\Cart\Facades\CartFacade as Cart;
 use App\Models\OrderItem;
+use Illuminate\Support\Facades\Mail;
+use App\Mail\OrderPlacedMail;
 
 class OrderController extends Controller
 {
@@ -89,6 +91,12 @@ class OrderController extends Controller
                     'subtotal' => $item->price * $item->quantity,
                 ]);
             }
+
+            // Load products for the email
+            $order->load('items.product');
+
+            // Send confirmation email
+            Mail::to($order->email)->send(new OrderPlacedMail($order));
 
             Cart::clear();
 

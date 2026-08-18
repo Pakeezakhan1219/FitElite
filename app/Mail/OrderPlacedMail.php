@@ -9,17 +9,19 @@ use Illuminate\Mail\Mailables\Attachment;
 use Illuminate\Mail\Mailables\Content;
 use Illuminate\Mail\Mailables\Envelope;
 use Illuminate\Queue\SerializesModels;
+use App\Models\Order;
 
 class OrderPlacedMail extends Mailable
 {
     use Queueable, SerializesModels;
 
+    public Order $order;
     /**
      * Create a new message instance.
      */
-    public function __construct()
+    public function __construct(Order $order)
     {
-        //
+       $this->order= $order;
     }
 
     /**
@@ -28,7 +30,7 @@ class OrderPlacedMail extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Order Placed Mail',
+            subject: 'Your FitElite Order Confirmation',
         );
     }
 
@@ -38,7 +40,7 @@ class OrderPlacedMail extends Mailable
     public function content(): Content
     {
         return new Content(
-            view: 'view.name',
+            view: 'emails.orderplacedmail',
         );
     }
 

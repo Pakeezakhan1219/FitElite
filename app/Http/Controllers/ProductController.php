@@ -10,11 +10,20 @@ use Illuminate\Support\Facades\Storage;
 
 class ProductController extends Controller
 {
-    public function index()
-    {
-        $products = Product::with(['category' , 'reviews'])->latest()->paginate(10);
-        return view('products.index', compact('products'));
+   public function index(Request $request)
+{
+    $categories = Category::orderBy('name')->get();
+
+    $query = Product::with(['category', 'reviews']);
+
+    if ($request->filled('category')) {
+        $query->where('category_id', $request->category);
     }
+
+    $products = $query->latest()->paginate(10)->withQueryString();
+
+    return view('products.index', compact('products', 'categories'));
+}
 
     public function create()
     {
