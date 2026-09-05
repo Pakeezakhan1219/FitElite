@@ -92,6 +92,67 @@ class AdminDashboardController extends Controller
             ? (($thisMonthCustomers - $lastMonthCustomers) / $lastMonthCustomers) * 100
             : 0;
 
+        // ================= SALES COMPARISON CHART =================
+
+        // This Month - daily sales
+        $thisMonthDailySales = Order::whereBetween('created_at', [
+            $thisMonthStart,
+            $thisMonthEnd
+        ])
+            ->selectRaw('DATE(created_at) as date')
+            ->selectRaw('SUM(total_amount) as revenue')
+            ->groupBy('date')
+            ->orderBy('date')
+            ->get()
+            ->keyBy('date');
+
+        // Last Month - daily sales
+        $lastMonthDailySales = Order::whereBetween('created_at', [
+            $lastMonthStart,
+            $lastMonthEnd
+        ])
+            ->selectRaw('DATE(created_at) as date')
+            ->selectRaw('SUM(total_amount) as revenue')
+            ->groupBy('date')
+            ->orderBy('date')
+            ->get()
+            ->keyBy('date');
+
+        $thisMonthChartLabels = [];
+        $thisMonthChartRevenue = [];
+
+        $lastMonthChartLabels = [];
+        $lastMonthChartRevenue = [];
+
+        // This month
+        $daysThisMonth = Carbon::now()->daysInMonth;
+
+        for ($day = 1; $day <= $daysThisMonth; $day++) {
+
+            $date = Carbon::now()->startOfMonth()->addDays($day - 1);
+            $dateKey = $date->format('Y-m-d');
+
+            $thisMonthChartLabels[] = $date->format('d');
+
+            $thisMonthChartRevenue[] = (float) (
+                $thisMonthDailySales[$dateKey]->revenue ?? 0
+            );
+        }
+
+        // Last month
+        $daysLastMonth = Carbon::now()->subMonth()->daysInMonth;
+
+        for ($day = 1; $day <= $daysLastMonth; $day++) {
+
+            $date = Carbon::now()->subMonth()->startOfMonth()->addDays($day - 1);
+            $dateKey = $date->format('Y-m-d');
+
+            $lastMonthChartLabels[] = $date->format('d');
+
+            $lastMonthChartRevenue[] = (float) (
+                $lastMonthDailySales[$dateKey]->revenue ?? 0
+            );
+        }
 
         return view('admin.dashboard', compact(
             'recentOrders',
@@ -107,6 +168,12 @@ class AdminDashboardController extends Controller
             'revenueChange',
             'orderChange',
 
+            //chart
+            'thisMonthChartLabels',
+            'thisMonthChartRevenue',
+            'lastMonthChartLabels',
+            'lastMonthChartRevenue',
+            
             // FR-5
             'thisMonthCustomers',
             'lastMonthCustomers',

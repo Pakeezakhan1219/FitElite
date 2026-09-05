@@ -20,6 +20,7 @@
         href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
     {{-- Tailwind build — swap for @vite(['resources/css/app.css','resources/js/app.js']) once your pipeline is wired up --}}
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -319,7 +320,8 @@
                             </button>
                             <div x-show="open" x-cloak @click.outside="open=false" x-transition
                                 class="absolute right-0 mt-2 w-56 bg-white text-[var(--fe-ink)] rounded-2xl shadow-2xl overflow-hidden py-2">
-                                <a href="{{ route('profile.edit') }}" class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">My
+                                <a href="{{ route('profile.edit') }}"
+                                    class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">My
                                     Profile</a>
                                 <a href="#" class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">Account
                                     Settings</a>
