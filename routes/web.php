@@ -17,6 +17,7 @@ use App\Http\Controllers\Customer\WishlistController;
 use App\Http\Controllers\BMIController;
 use App\Http\Controllers\ReviewController;
 use App\Http\Controllers\Customer\StripeController;
+use App\Http\Controllers\AIController;
 
 
 
@@ -87,6 +88,12 @@ Route::middleware('auth')->group(function () {
 
     Route::get('/stripe/cancel', [StripeController::class, 'cancel'])
         ->name('stripe.cancel');
+
+
+    //ai chatbot 
+
+    Route::post('/ai/chat', [AIController::class, 'chat'])
+        ->name('ai.chat');
 });
 
 Route::prefix('admin')
@@ -100,4 +107,7 @@ Route::prefix('admin')
         Route::resource('orders', OrderController::class)
             ->only(['index', 'show', 'update']);
     });
+
+
+
 require __DIR__ . '/auth.php';

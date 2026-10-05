@@ -38,5 +38,10 @@ return [
         'key' => env('STRIPE_KEY'),
         'secret' => env('STRIPE_SECRET'),
     ]
+,
+    'anthropic' => [
+    'api_key' => env('ANTHROPIC_API_KEY'),
+],
 
+  
 ];
