@@ -7,6 +7,8 @@ use App\Models\Category;
 use App\Models\Product;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
+use App\Models\ProductInteraction;
+use Illuminate\Support\Facades\Auth;
 
 class ProductController extends Controller
 {
@@ -56,16 +58,25 @@ class ProductController extends Controller
     }
 
     public function show(Product $product)
-    {
-        $product->load(['category' , 'reviews.user']);
-          $relatedProducts = Product::where('category_id', $product->category_id)
+{
+    $product->load(['category', 'reviews.user']);
+
+    // Record product view only for logged-in customers
+    if (Auth::check()) {
+        ProductInteraction::create([
+            'user_id' => Auth::id(),
+            'product_id' => $product->id,
+            'interaction_type' => 'view',
+        ]);
+    }
+
+    $relatedProducts = Product::where('category_id', $product->category_id)
         ->where('id', '!=', $product->id)
         ->take(4)
         ->get();
 
-
-        return view('products.show', compact('product' , 'relatedProducts'));
-    }
+    return view('products.show', compact('product', 'relatedProducts'));
+}
 
     public function edit(Product $product)
     {

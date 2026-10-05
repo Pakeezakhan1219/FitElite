@@ -13,6 +13,7 @@ use App\Models\Order;
 use App\Models\OrderItem;
 use Illuminate\Support\Facades\Mail;
 use App\Mail\OrderPlacedMail;
+use App\Models\ProductInteraction;
 
 
 
@@ -173,6 +174,13 @@ class StripeController extends Controller
                     'quantity' => $item->quantity,
                     'price' => $item->price,
                     'subtotal' => $item->price * $item->quantity,
+                ]);
+
+                // Record successful purchase for recommendation system
+                ProductInteraction::create([
+                    'user_id' => Auth::id(),
+                    'product_id' => $item->id,
+                    'interaction_type' => 'purchase',
                 ]);
             }
 

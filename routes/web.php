@@ -18,6 +18,7 @@ use App\Http\Controllers\BMIController;
 use App\Http\Controllers\ReviewController;
 use App\Http\Controllers\Customer\StripeController;
 use App\Http\Controllers\AIController;
+use App\Models\ProductInteraction;
 
 
 

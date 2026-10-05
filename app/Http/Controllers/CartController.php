@@ -5,6 +5,8 @@ namespace App\Http\Controllers;
 use Darryldecode\Cart\Facades\CartFacade as Cart;
 use App\Models\Product;
 use Illuminate\Http\Request;
+use App\Models\ProductInteraction;
+use Illuminate\Support\Facades\Auth;
 
 class CartController extends Controller
 {
@@ -28,6 +30,15 @@ class CartController extends Controller
                 'image' => $product->image,
             ],
         ]);
+
+        // Record cart interaction only for logged-in customers
+    if (Auth::check()) {
+        ProductInteraction::create([
+            'user_id' => Auth::id(),
+            'product_id' => $product->id,
+            'interaction_type' => 'cart',
+        ]);
+    }
 
         return redirect()->route('cart.index')
             ->with('success', 'Product added to cart successfully.');

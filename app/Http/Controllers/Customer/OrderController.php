@@ -11,6 +11,8 @@ use Darryldecode\Cart\Facades\CartFacade as Cart;
 use App\Models\OrderItem;
 use Illuminate\Support\Facades\Mail;
 use App\Mail\OrderPlacedMail;
+use App\Models\ProductInteraction;
+
 
 class OrderController extends Controller
 {
@@ -89,6 +91,12 @@ class OrderController extends Controller
                     'quantity' => $item->quantity,
                     'price' => $item->price,
                     'subtotal' => $item->price * $item->quantity,
+                ]);
+                // Record purchase interaction
+                ProductInteraction::create([
+                    'user_id' => Auth::id(),
+                    'product_id' => $item->id,
+                    'interaction_type' => 'purchase',
                 ]);
             }
 
