@@ -43,5 +43,12 @@ return [
     'api_key' => env('ANTHROPIC_API_KEY'),
 ],
 
-  
+  'ml' => [
+    'python' => env(
+        'ML_PYTHON_PATH',
+        'C:\\Program Files\\Python312\\python.exe'
+    ),
+    'timeout' => 30,
+],
+
 ];

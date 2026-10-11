@@ -329,32 +329,12 @@
 
         </div>
 
-        {{-- ================= RELATED PRODUCTS ================= --}}
-        @php
-            /** @var \Illuminate\Support\Collection<int,\App\Models\Product> $related */
-            $related = $relatedProducts ?? collect();
-        @endphp
-        @if ($related->count())
-            <section>
-                <h2 class="font-heading text-xl font-semibold mb-6">You May Also Like</h2>
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-5">
-                    @foreach ($related as $item)
-                        <div class="bg-white rounded-2xl border border-[var(--fe-line)] shadow-sm overflow-hidden group">
-                            <a href="{{ route('products.show', $item) }}"
-                                class="block relative aspect-square bg-[var(--fe-cloud)] overflow-hidden">
-                                <img src="{{ $item->image ? asset('storage/' . $item->image) : asset('images/products/placeholder.jpg') }}"
-                                    class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
-                                    alt="{{ $item->name }}">
-                            </a>
-                            <div class="p-4">
-                                <h3 class="font-heading font-semibold text-sm mb-1.5 truncate">{{ $item->name }}</h3>
-                                <span class="font-heading font-bold text-sm">Rs.
-                                    {{ number_format($item->price, 2) }}</span>
-                            </div>
-                        </div>
-                    @endforeach
-                </div>
-            </section>
-        @endif
+      
+{{-- ================= ML PRODUCT RECOMMENDATIONS ================= --}}
+<div class="mt-10 w-full min-w-0">
+    <x-product-recommendations
+        :recommended-products="$recommendedProducts ?? collect()"
+    />
+</div>
     </div>
 @endsection

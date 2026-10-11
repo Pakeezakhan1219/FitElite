@@ -93,9 +93,22 @@
                     <div class="divide-y divide-[var(--fe-line)]">
                         @forelse ($order->items as $item)
                             <div class="flex items-center gap-4 px-6 py-4">
-                                <img src="{{ $item->products->image ? asset('storage/' . $item->products->image) : asset('images/products/placeholder.jpg') }}"
+                                <img src="{{ $item->product && $item->product->image
+                                    ? asset('storage/' . $item->product->image)
+                                    : asset('images/products/placeholder.jpg') }}"
                                     class="w-16 h-16 rounded-xl object-cover bg-[var(--fe-cloud)] shrink-0"
-                                    alt="{{ $item->products->name ?? 'Product' }}">
+                                    alt="{{ $item->product->name ?? 'Product unavailable' }}">
+
+                                <div class="min-w-0 flex-1">
+                                    <p class="font-heading font-medium truncate">
+                                        {{ $item->product->name ?? 'Product unavailable' }}
+                                    </p>
+
+                                    <p class="text-xs text-[var(--fe-ink)]/50 mt-0.5">
+                                        Qty: {{ $item->quantity }} &times;
+                                        Rs. {{ number_format($item->price, 2) }}
+                                    </p>
+                                </div>
                                 <div class="min-w-0 flex-1">
                                     <p class="font-heading font-medium truncate">
                                         {{ $item->products->name ?? 'Product unavailable' }}</p>

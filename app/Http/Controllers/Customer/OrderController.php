@@ -12,15 +12,19 @@ use App\Models\OrderItem;
 use Illuminate\Support\Facades\Mail;
 use App\Mail\OrderPlacedMail;
 use App\Models\ProductInteraction;
-
+use App\Services\RecommendationService;
 
 class OrderController extends Controller
 {
     // Display customer's orders
     public function index()
-    {
+    {  $recommendedProducts = app(RecommendationService::class)
+    ->getRecommendations(Auth::id(), 10)
+    ->take(4)
+    ->values();
+
         $orders = Order::where('user_id', Auth::id())->latest()->get();
-        return view('orders.index', compact('orders'));
+        return view('orders.index', compact('orders' , 'recommendedProducts'));
     }
 
     // Show checkout page

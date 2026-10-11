@@ -1,15 +1,10 @@
-{{--
-    Expects (optional — page degrades gracefully):
-      $recentOrders — Order collection for the logged-in user, most recent first
-      $orderCount, $totalSpent — summary figures, if you compute them in the controller
-    None of these are guaranteed yet since no dashboard controller was provided.
---}}
 @extends('layouts.customers')
 
 @section('title', 'My Dashboard')
 
 @section('content')
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+ 
+    <div class="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 py-10">
 
         {{-- ================= HERO: identity + scoreboard ================= --}}
         <div
@@ -23,8 +18,7 @@
                 </div>
             </div>
 
-            {{-- Scoreboard strip replaces the four identical stat cards — one bordered
-                 unit with divided cells reads as a single instrument, not a card grid. --}}
+            {{-- Scoreboard strip --}}
             <div
                 class="flex divide-x divide-[var(--fe-line)] border border-[var(--fe-line)] rounded-2xl bg-white overflow-hidden self-start lg:self-auto">
                 <div class="px-5 sm:px-6 py-3.5 text-center min-w-[92px]">
@@ -42,6 +36,7 @@
             </div>
         </div>
 
+        {{-- ================= ORDERS + QUICK ACTIONS GRID ================= --}}
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
 
             {{-- ================= RECENT ORDERS ================= --}}
@@ -75,7 +70,6 @@
                         @foreach ($orders->take(5) as $order)
                             <a href="{{ route('orders.show', $order) }}"
                                 class="flex items-center gap-4 pl-5 pr-6 py-4 hover:bg-[var(--fe-cloud)]/60 transition-colors">
-                                {{-- Status carried as a left rule, not a separate pill icon --}}
                                 <span class="w-1 self-stretch rounded-full shrink-0"
                                     style="background-color: {{ $statusColors[$order->status] ?? 'var(--fe-line)' }}"></span>
 
@@ -117,8 +111,6 @@
             </div>
 
             {{-- ================= QUICK ACTIONS ================= --}}
-            {{-- A single stacked list rather than a grid of identical icon tiles:
-                 each row can carry different weight (primary, plain, "soon"). --}}
             <div class="bg-white rounded-2xl border border-[var(--fe-line)] overflow-hidden">
                 <div class="px-6 py-5 border-b border-[var(--fe-line)]">
                     <h2 class="font-heading font-semibold">Quick actions</h2>
@@ -129,7 +121,7 @@
                         class="flex items-center gap-3.5 px-6 py-4 hover:bg-[var(--fe-cloud)]/60 transition-colors">
                         <span
                             class="w-9 h-9 rounded-lg bg-[var(--fe-emerald-100)] flex items-center justify-center shrink-0">
-                            <svg class="w-4.5 h-4.5 text-[var(--fe-emerald-dk)]" fill="none" viewBox="0 0 24 24"
+                            <svg class="w-[18px] h-[18px] text-[var(--fe-emerald-dk)]" fill="none" viewBox="0 0 24 24"
                                 stroke="currentColor" stroke-width="1.8">
                                 <path stroke-linecap="round" stroke-linejoin="round"
                                     d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
@@ -146,7 +138,7 @@
                         class="flex items-center gap-3.5 px-6 py-4 hover:bg-[var(--fe-cloud)]/60 transition-colors">
                         <span
                             class="w-9 h-9 rounded-lg bg-[var(--fe-emerald-100)] flex items-center justify-center shrink-0">
-                            <svg class="w-4.5 h-4.5 text-[var(--fe-emerald-dk)]" fill="none" viewBox="0 0 24 24"
+                            <svg class="w-[18px] h-[18px] text-[var(--fe-emerald-dk)]" fill="none" viewBox="0 0 24 24"
                                 stroke="currentColor" stroke-width="1.8">
                                 <path stroke-linecap="round" stroke-linejoin="round"
                                     d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
@@ -163,7 +155,7 @@
                         class="flex items-center gap-3.5 px-6 py-4 hover:bg-[var(--fe-cloud)]/60 transition-colors">
                         <span
                             class="w-9 h-9 rounded-lg bg-[var(--fe-emerald-100)] flex items-center justify-center shrink-0">
-                            <svg class="w-4.5 h-4.5 text-[var(--fe-emerald-dk)]" fill="none" viewBox="0 0 24 24"
+                            <svg class="w-[18px] h-[18px] text-[var(--fe-emerald-dk)]" fill="none" viewBox="0 0 24 24"
                                 stroke="currentColor" stroke-width="1.8">
                                 <path stroke-linecap="round" stroke-linejoin="round"
                                     d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
@@ -176,12 +168,10 @@
                         </svg>
                     </a>
 
-                    {{-- Wishlist — backend not built yet, so the count is folded in here
-                         rather than given a false top-level stat card. --}}
                     <a href="{{ route('wishlist.index') }}"
                         class="flex items-center gap-3.5 px-6 py-4 hover:bg-[var(--fe-cloud)]/60 transition-colors">
                         <span class="w-9 h-9 rounded-lg bg-red-50 flex items-center justify-center shrink-0">
-                            <svg class="w-4.5 h-4.5 text-[var(--fe-red)]" fill="none" viewBox="0 0 24 24"
+                            <svg class="w-[18px] h-[18px] text-[var(--fe-red)]" fill="none" viewBox="0 0 24 24"
                                 stroke="currentColor" stroke-width="1.8">
                                 <path stroke-linecap="round" stroke-linejoin="round"
                                     d="M4.318 6.318a4.5 4.5 0 010-6.364m0 6.364L12 14l7.682-7.682a4.5 4.5 0 10-6.364-6.364L12 1.272l-1.318-1.318a4.5 4.5 0 00-6.364 6.364z" />
@@ -191,11 +181,10 @@
                         <span class="text-xs text-[var(--fe-ink)]/40">0</span>
                     </a>
 
-                    {{-- BMI Calculator — page exists (customers/bmi/index.blade.php) --}}
                     <a href="{{ route('bmi.index') }}"
                         class="flex items-center gap-3.5 px-6 py-4 hover:bg-[var(--fe-cloud)]/60 transition-colors">
                         <span class="w-9 h-9 rounded-lg bg-[var(--fe-blue-100)] flex items-center justify-center shrink-0">
-                            <svg class="w-4.5 h-4.5 text-[var(--fe-blue)]" fill="none" viewBox="0 0 24 24"
+                            <svg class="w-[18px] h-[18px] text-[var(--fe-blue)]" fill="none" viewBox="0 0 24 24"
                                 stroke="currentColor" stroke-width="1.8">
                                 <path stroke-linecap="round" stroke-linejoin="round"
                                     d="M9 7h6m0 10v-3m-3 3v-6m-3 6v-9m12 9V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2z" />
@@ -207,28 +196,6 @@
                             <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
                         </svg>
                     </a>
-
-                    
-
-                    
-                    {{-- AI Assistant — opens the floating chatbot widget --}}
-                    <button type="button" onclick="openChatbot()"
-                        class="w-full flex items-center gap-3.5 px-6 py-4 hover:bg-[var(--fe-cloud)]/60 transition-colors text-left">
-                        <span class="w-9 h-9 rounded-lg bg-[var(--fe-cloud)] flex items-center justify-center shrink-0">
-                            <svg class="w-4.5 h-4.5 text-[var(--fe-ink)]/70" fill="none" viewBox="0 0 24 24"
-                                stroke="currentColor" stroke-width="1.8">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.86 9.86 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
-                            </svg>
-                        </span>
-
-                        <span class="font-heading text-sm flex-1">AI Assistant</span>
-
-                        <span
-                            class="text-[11px] font-heading font-medium px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700">
-                            AI
-                        </span>
-                    </button>
 
                     <a href="{{ route('profile.edit') }}"
                         class="flex items-center justify-center gap-2 px-6 py-4 border-t border-[var(--fe-line)] hover:bg-[var(--fe-cloud)]/60 transition-colors">
@@ -242,5 +209,14 @@
                 </div>
             </div>
         </div>
+    
 
-    @endsection
+        {{-- ================= ML PRODUCT RECOMMENDATIONS (full width) ================= --}}
+        <section class="mt-10 w-full min-w-0">
+            <x-product-recommendations
+                :recommended-products="$recommendedProducts ?? collect()"
+            />
+        </section>
+
+    </div>
+@endsection

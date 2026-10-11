@@ -9,6 +9,8 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 use App\Models\ProductInteraction;
 use Illuminate\Support\Facades\Auth;
+use App\Services\RecommendationService;
+
 
 class ProductController extends Controller
 {
@@ -57,11 +59,11 @@ class ProductController extends Controller
             ->with('success', 'Product created successfully.');
     }
 
-    public function show(Product $product)
+public function show(Product $product)
 {
     $product->load(['category', 'reviews.user']);
 
-    // Record product view only for logged-in customers
+    // Record product view for logged-in customers
     if (Auth::check()) {
         ProductInteraction::create([
             'user_id' => Auth::id(),
@@ -70,12 +72,28 @@ class ProductController extends Controller
         ]);
     }
 
+    // Get ML recommendations for the logged-in user
+    $recommendedProducts = collect();
+
+    if (Auth::check()) {
+        $recommendedProducts = app(RecommendationService::class)
+            ->getRecommendations(Auth::id(), 6)
+            ->reject(fn ($item) => $item->id == $product->id)
+            ->take(4)
+            ->values();
+    }
+
+    // Keep category-based products available if needed elsewhere
     $relatedProducts = Product::where('category_id', $product->category_id)
         ->where('id', '!=', $product->id)
         ->take(4)
         ->get();
 
-    return view('products.show', compact('product', 'relatedProducts'));
+    return view('products.show', compact(
+        'product',
+        'relatedProducts',
+        'recommendedProducts'
+    ));
 }
 
     public function edit(Product $product)

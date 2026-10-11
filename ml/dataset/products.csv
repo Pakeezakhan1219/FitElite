@@ -1,0 +1,40 @@
+id,name,category_id,price
+2,Whey Protein Powder,4,8500.0
+3,Chocolate Whey Protein,4,9200.0
+4,Creatine Monohydrate,4,4200.0
+5,Protein Bar,4,650.0
+6,BCAA Powder,4,4800.0
+7,Adjustable Dumbbells,5,12500.0
+8,Kettlebell 12kg,5,5500.0
+9,Resistance Bands Set,5,2800.0
+10,Olympic Barbell,5,18500.0
+11,Ab Roller Wheel,5,1800.0
+12,Gym Gloves,6,1800.0
+13,Lifting Straps,6,1200.0
+14,Gym Shaker Bottle,6,950.0
+15,Weightlifting Belt,6,3200.0
+16,Sports Towel,6,700.0
+17,Performance T-Shirt,7,2200.0
+18,Training Joggers,7,3200.0
+19,Women Gym Leggings,7,2800.0
+20,Sports Hoodie,7,3800.0
+21,Training Shorts,7,1900.0
+22,Running Shoes,8,7500.0
+23,Digital Skipping Rope,8,1600.0
+24,Running Waist Bag,8,1400.0
+25,Sports Water Bottle,8,1300.0
+26,Smart Fitness Watch,8,9500.0
+27,Yoga Mat,9,2500.0
+28,Yoga Blocks,9,1400.0
+29,Pilates Ball,9,1200.0
+30,Foam Exercise Mat,9,2200.0
+31,Stretching Strap,9,900.0
+32,Football,10,2800.0
+33,Basketball,10,3200.0
+34,Volleyball,10,2400.0
+35,Sports Backpack,10,3500.0
+36,Cycling Helmet,10,4500.0
+37,Foam Roller,11,2800.0
+38,Massage Ball,11,1000.0
+39,Resistance Recovery Band,11,1100.0
+40,Electric Massage Gun,11,8500.0

@@ -103,5 +103,12 @@
                 </a>
             </div>
         @endif
+
+        {{-- ================= ML PRODUCT RECOMMENDATIONS ================= --}}
+<div class="mt-10 w-full min-w-0">
+    <x-product-recommendations
+        :recommended-products="$recommendedProducts ?? collect()"
+    />
+</div>
     </div>
 @endsection
