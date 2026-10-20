@@ -23,7 +23,7 @@ if json_mode:
 # Get user ID
 # ==========================================
 if len(sys.argv) < 2:
-    print("Usage: python ml/recommend.py USER_ID")
+    print("Usage: python ml/recommendations/recommend.py USER_ID")
     sys.exit(1)
 
 try:
@@ -36,7 +36,7 @@ except ValueError:
 # ==========================================
 # Load trained model
 # ==========================================
-model_data = joblib.load("ml/recommender_model.pkl")
+model_data = joblib.load("ml/recommendations/recommender_model.pkl")
 
 collaborative_model = model_data["collaborative_model"]
 product_user_matrix = model_data["product_user_matrix"]
@@ -50,7 +50,7 @@ content_weight = model_data["content_weight"]
 # ==========================================
 # Load interaction data
 # ==========================================
-df = pd.read_csv("ml/dataset/recommendation_dataset.csv")
+df = pd.read_csv("ml/recommendations/dataset/recommendation_dataset.csv")
 
 df["interaction_score"] = (
     df["view_count"] * 1

@@ -60,7 +60,7 @@ df["category_id"] = df["category_id"].astype(int)
 df["price"] = df["price"].astype(float)
 
 # Save
-output_file = "ml/dataset/products.csv"
+output_file = "ml/recommendations/dataset/products.csv"
 
 df.to_csv(
     output_file,

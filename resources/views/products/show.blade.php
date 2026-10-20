@@ -32,66 +32,75 @@
              with a repeated thumbnail strip as a placeholder for a future multi-image gallery. --}}
             <div x-data="{ active: 0 }">
                 <div
-                    class="aspect-square rounded-2xl overflow-hidden bg-[var(--fe-cloud)] border border-[var(--fe-line)] mb-4">
+                    class="w-full max-w-md mx-auto aspect-square rounded-2xl overflow-hidden bg-[var(--fe-cloud)] border border-[var(--fe-line)] mb-4">
                     <img src="{{ $product->image ? asset('storage/' . $product->image) : asset('images/products/placeholder.jpg') }}"
                         class="w-full h-full object-cover" alt="{{ $product->name }}">
                 </div>
-                <div class="grid grid-cols-4 gap-3">
-                    @for ($i = 0; $i < 4; $i++)
-                        <button @click="active = {{ $i }}"
-                            :class="active === {{ $i }} ? 'ring-2 ring-[var(--fe-emerald)]' :
-                                'ring-1 ring-[var(--fe-line)]'"
-                            class="aspect-square rounded-xl overflow-hidden bg-[var(--fe-cloud)] transition">
-                            <img src="{{ $product->image ? asset('storage/' . $product->image) : asset('images/products/placeholder.jpg') }}"
-                                class="w-full h-full object-cover" alt="{{ $product->name }} thumbnail">
-                        </button>
-                    @endfor
-                </div>
+              
             </div>
 
             {{-- ================= DETAILS ================= --}}
             <div x-data="{ quantity: 1 }">
                 <p class="font-heading text-xs uppercase tracking-wide text-[var(--fe-emerald-dk)] mb-2">
                     {{ $product->category->name ?? 'Uncategorized' }}</p>
-                <h1 class="font-display text-4xl sm:text-5xl mb-4">{{ $product->name }}</h1>
+                <h1 class="font-display text-4xl sm:text-4xl mb-4">{{ $product->name }}</h1>
 
                 {{-- Rating placeholder --}}
+            
+                @php
+                    $reviewCount = $product->reviews->count();
+                    $averageRating = $reviewCount > 0 ? $product->reviews->avg('rating') : 0;
+                @endphp
+
                 <div class="flex items-center gap-2 mb-5">
                     <div class="flex items-center gap-0.5">
-                        @for ($i = 0; $i < 5; $i++)
-                            <svg class="w-4 h-4 text-[var(--fe-line)]" fill="currentColor" viewBox="0 0 20 20">
+                        @for ($i = 1; $i <= 5; $i++)
+                            <svg class="w-4 h-4 {{ $i <= round($averageRating) ? 'text-yellow-400' : 'text-gray-300' }}"
+                                fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                                 <path
                                     d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
                             </svg>
                         @endfor
                     </div>
-                    <span class="text-xs text-[var(--fe-ink)]/40">No reviews yet</span>
-                </div>
 
-                <p class="font-display text-4xl mb-2">Rs. {{ number_format($product->price, 2) }}</p>
+                    @if ($reviewCount > 0)
+                        <span class="text-xs text-[var(--fe-ink)]/60">
+                            {{ number_format($averageRating, 1) }}/5
+                            ({{ $reviewCount }}
+                            {{ \Illuminate\Support\Str::plural('review', $reviewCount) }})
+                        </span>
+                    @else
+                        <span class="text-xs text-[var(--fe-ink)]/40">
+                            No reviews yet
+                        </span>
+                    @endif
+                </div>
+               
+
+                <p class="font-display text-3xl mb-1">Rs. {{ number_format($product->price, 2) }}</p>
 
                 {{-- Stock status --}}
                 @if ($product->stock > 10)
                     <span
-                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-heading font-medium bg-[var(--fe-emerald-100)] text-[var(--fe-emerald-dk)] mb-6">
+                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-heading font-medium bg-[var(--fe-emerald-100)] text-[var(--fe-emerald-dk)] mb-4">
                         <span class="w-1.5 h-1.5 rounded-full bg-[var(--fe-emerald)]"></span> In Stock
                     </span>
                 @elseif($product->stock > 0)
                     <span
-                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-heading font-medium bg-amber-50 text-[var(--fe-amber)] mb-6">
+                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-heading font-medium bg-amber-50 text-[var(--fe-amber)] mb-4">
                         <span class="w-1.5 h-1.5 rounded-full bg-[var(--fe-amber)]"></span> Only {{ $product->stock }} left
                     </span>
                 @else
                     <span
-                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-heading font-medium bg-red-50 text-[var(--fe-red)] mb-6">
+                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-heading font-medium bg-red-50 text-[var(--fe-red)] mb-4">
                         <span class="w-1.5 h-1.5 rounded-full bg-[var(--fe-red)]"></span> Out of Stock
                     </span>
                 @endif
 
-                <p class="text-sm text-[var(--fe-ink)]/60 leading-relaxed mb-8">{{ $product->description }}</p>
+                <p class="text-sm text-[var(--fe-ink)]/60 leading-relaxed mb-4">{{ $product->description }}</p>
 
                 {{-- Quantity selector + Add to Cart --}}
-                <form action="{{ route('cart.add', $product) }}" method="POST" class="flex items-center gap-3 mb-4">
+                <form action="{{ route('cart.add', $product) }}" method="POST" class="flex items-center gap-3 mb-2">
                     @csrf
                     <div class="flex items-center border border-[var(--fe-line)] rounded-xl overflow-hidden shrink-0">
                         <button type="button" @click="if (quantity > 1) quantity--"
@@ -125,7 +134,7 @@
                 <form action="{{ route('wishlist.store', $product) }}" method="POST">
                     @csrf
                     <button type="submit"
-                        class="w-12 h-12 shrink-0 rounded-xl border border-[var(--fe-line)] flex items-center justify-center hover:bg-[var(--fe-cloud)] transition">
+                        class="w-12 h-12 mb-2 shrink-0 rounded-xl border border-[var(--fe-line)] flex items-center justify-center hover:bg-[var(--fe-cloud)] transition">
                         <svg class="w-5 h-5 text-[var(--fe-ink)]/50" fill="none" viewBox="0 0 24 24"
                             stroke="currentColor" stroke-width="1.8">
                             <path stroke-linecap="round" stroke-linejoin="round"
@@ -134,10 +143,10 @@
                     </button>
                 </form>
 
-                <p class="text-xs text-[var(--fe-ink)]/40 mb-8">Free shipping on orders over Rs. 5,000.</p>
+               <p class="text-xs text-[var(--fe-ink)]/40 mb-3">Free shipping on orders over Rs. 5,000.</p>
 
                 {{-- Specifications --}}
-                <div class="border-t border-[var(--fe-line)] pt-6">
+                <div class="border-t border-[var(--fe-line)] mb-1 pt-6">
                     <dl class="space-y-3 text-sm">
                         <div class="flex justify-between">
                             <dt class="text-[var(--fe-ink)]/50">Category</dt>
@@ -153,10 +162,11 @@
                         </div>
                     </dl>
                 </div>
+                <hr>
             </div>
         </div>
 
-        {{-- ================= REVIEWS (PLACEHOLDER — no reviews table/relation yet) ================= --}}
+
         {{-- ================= REVIEWS ================= --}}
         <div x-data="{ showReviewForm: false }">
 
@@ -169,11 +179,25 @@
                             Customer Reviews
                         </h2>
 
-                        <p class="text-sm text-gray-500 mt-1">
-                            {{ number_format($product->reviews->avg('rating') ?? 0, 1) }}
-                            ★
-                            ({{ $product->reviews->count() }} Reviews)
-                        </p>
+
+                        @php
+                            $reviewCount = $product->reviews->count();
+                            $averageRating = $reviewCount > 0 ? $product->reviews->avg('rating') : 0;
+                        @endphp
+
+                        <div class="flex items-center gap-2 mt-1">
+                            <div class="text-yellow-500 text-lg">
+                                @for ($i = 1; $i <= 5; $i++)
+                                    {{ $i <= round($averageRating) ? '★' : '☆' }}
+                                @endfor
+                            </div>
+
+                            <span class="text-sm text-gray-500">
+                                {{ number_format($averageRating, 1) }}/5
+                                ({{ $reviewCount }} {{ \Illuminate\Support\Str::plural('review', $reviewCount) }})
+                            </span>
+                        </div>
+
                     </div>
 
                     @auth
@@ -186,6 +210,43 @@
                     @endauth
 
                 </div>
+
+                @php
+                    $analyzedReviews = $product->reviews->whereNotNull('sentiment');
+                    $sentimentCounts = $analyzedReviews->countBy('sentiment');
+                    $analyzedCount = $analyzedReviews->count();
+                @endphp
+
+                @if ($analyzedCount > 0)
+                    <div class="bg-white rounded-2xl border border-[var(--fe-line)] p-6 mb-6">
+                        <h3 class="font-heading text-lg font-semibold mb-2">
+                            AI Review Sentiment Summary
+                        </h3>
+
+                        <p class="text-sm text-gray-500 mb-4">
+                            Based on {{ $analyzedCount }} analyzed review{{ $analyzedCount === 1 ? '' : 's' }}.
+                        </p>
+
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                            @foreach ([
+            'positive' => ['Positive', 'text-green-700', 'bg-green-50'],
+            'mixed' => ['Mixed', 'text-amber-700', 'bg-amber-50'],
+            'negative' => ['Negative', 'text-red-700', 'bg-red-50'],
+            'neutral' => ['Neutral', 'text-gray-700', 'bg-gray-100'],
+        ] as $key => $details)
+                                <div class="rounded-xl p-4 {{ $details[2] }}">
+                                    <p class="text-sm {{ $details[1] }}">{{ $details[0] }}</p>
+                                    <p class="text-2xl font-semibold {{ $details[1] }}">
+                                        {{ $sentimentCounts->get($key, 0) }}
+                                    </p>
+                                    <p class="text-xs text-gray-500">
+                                        {{ number_format(($sentimentCounts->get($key, 0) / $analyzedCount) * 100, 1) }}%
+                                    </p>
+                                </div>
+                            @endforeach
+                        </div>
+                    </div>
+                @endif
 
                 @forelse($product->reviews as $review)
 
@@ -329,12 +390,10 @@
 
         </div>
 
-      
-{{-- ================= ML PRODUCT RECOMMENDATIONS ================= --}}
-<div class="mt-10 w-full min-w-0">
-    <x-product-recommendations
-        :recommended-products="$recommendedProducts ?? collect()"
-    />
-</div>
+
+        {{-- ================= ML PRODUCT RECOMMENDATIONS ================= --}}
+        <div class="mt-10 w-full min-w-0">
+            <x-product-recommendations :recommended-products="$recommendedProducts ?? collect()" />
+        </div>
     </div>
 @endsection

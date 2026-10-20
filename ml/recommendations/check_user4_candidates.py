@@ -8,7 +8,7 @@ matrix = model_data["product_user_matrix"]
 
 user_id = 4
 
-df = pd.read_csv("ml/dataset/recommendation_dataset.csv")
+df = pd.read_csv("ml/recommendations/dataset/recommendation_dataset.csv")
 
 user_history = set(
     df[df["user_id"] == user_id]["product_id"].astype(int)

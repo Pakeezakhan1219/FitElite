@@ -10,7 +10,9 @@ class Review extends Model
         'user_id',
         'product_id',
         'rating',
-        'review'
+        'review',
+        'sentiment',
+    'sentiment_confidence',
     ];
 
 

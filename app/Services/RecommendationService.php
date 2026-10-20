@@ -17,7 +17,7 @@ class RecommendationService
         try {
             $process = new Process([
                 config('services.ml.python'),
-                base_path('ml/recommend.py'),
+                base_path('ml/recommendations/recommend.py'),
                 (string) $userId,
                 '--json',
             ]);
@@ -39,7 +39,7 @@ class RecommendationService
 
             Log::info('Recommendation Python executable', [
                 'python' => config('services.ml.python'),
-                'script' => base_path('ml/recommend.py'),
+                'script' => base_path('ml/recommendations/recommend.py'),
                 'user_id' => $userId,
             ]);
 

@@ -1,0 +1,2001 @@
+review,rating,sentiment,is_synthetic
+Gym gloves: The product page lists its ingredients.,3,neutral,True
+Resistance bands: I love this product.,5,positive,True
+"Fitness equipment: The material is strong, but the design is uncomfortable.",3,mixed,True
+The product page lists its ingredients.,3,neutral,True
+The product meets some expectations but not all.,3,mixed,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+Fitness equipment: Definitely worth the money.,4,positive,True
+"Protein powder: I like the features, but the battery life is disappointing.",3,mixed,True
+Yoga mat: Works perfectly and feels durable.,4,positive,True
+It feels badly made.,2,negative,True
+"The material is strong, but the design is uncomfortable.",3,mixed,True
+"Kettlebell: Works fine, although the material could be better.",3,mixed,True
+Resistance bands: The package includes a charging cable.,3,neutral,True
+Protein powder: Good value for money and very reliable.,5,positive,True
+The item is black in colour.,3,neutral,True
+"It looks good, but it is difficult to use.",3,mixed,True
+The item has a plastic handle.,3,neutral,True
+Fitness equipment: The item is black in colour.,3,neutral,True
+Sports shoes: The product has four adjustable settings.,3,neutral,True
+Gym gloves: Completely disappointed with this purchase.,1,negative,True
+"Resistance bands: Delivery was fast, but the item had minor damage.",3,mixed,True
+"Great product, no complaints.",5,positive,True
+The shoes are available in different sizes.,3,neutral,True
+Protein bar: I would never buy this again.,1,negative,True
+Very comfortable and easy to use.,5,positive,True
+"It works, but it feels a little cheap.",3,mixed,True
+Resistance bands: The product page lists its ingredients.,3,neutral,True
+The product is available in three sizes.,3,neutral,True
+Protein bar: The package contains one item.,3,neutral,True
+Dumbbells: The label lists the product dimensions.,3,neutral,True
+"Fitness equipment: Some parts are excellent, while others need improvement.",3,mixed,True
+Yoga mat: Really happy with this purchase.,5,positive,True
+"The product works well, but customer service was poor.",3,mixed,True
+Resistance bands: Poor performance and disappointing quality.,2,negative,True
+"Protein powder: Great product, no complaints.",5,positive,True
+The packaging was damaged and the item was broken.,1,negative,True
+Customer service was terrible.,2,negative,True
+Sports shoes: The product page lists its ingredients.,3,neutral,True
+"Works fine, although the material could be better.",3,mixed,True
+The product has four adjustable settings.,3,neutral,True
+Poor performance and disappointing quality.,1,negative,True
+It works really well.,4,positive,True
+Awful experience. Do not buy it.,1,negative,True
+Very pleased with this purchase.,4,positive,True
+Dumbbells: The product page lists its ingredients.,3,neutral,True
+Yoga mat: Very comfortable and easy to use.,5,positive,True
+Poor performance and disappointing quality.,1,negative,True
+Sportswear: Amazing quality for the price.,4,positive,True
+A waste of money.,1,negative,True
+Yoga mat: The package contains one item.,3,neutral,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+Very comfortable and easy to use.,5,positive,True
+Sportswear: The product page lists its ingredients.,3,neutral,True
+Amazing quality for the price.,5,positive,True
+The package arrived on Tuesday.,3,neutral,True
+"It is useful, but not worth the full price.",3,mixed,True
+It works really well.,4,positive,True
+Resistance bands: It stopped working after a few uses.,1,negative,True
+"Resistance bands: The design is nice, but the quality is average.",3,mixed,True
+Very comfortable and easy to use.,4,positive,True
+Good value for money and very reliable.,5,positive,True
+There are two resistance bands in the package.,3,neutral,True
+"Sportswear: Not bad, but there is room for improvement.",3,mixed,True
+"Yoga mat: It looks good, but it is difficult to use.",3,mixed,True
+"It works, but it feels a little cheap.",3,mixed,True
+Sportswear: I love this product.,4,positive,True
+The box includes an instruction manual.,3,neutral,True
+Sportswear: The item has a plastic handle.,3,neutral,True
+Gym gloves: The product has four adjustable settings.,3,neutral,True
+The label lists the product dimensions.,3,neutral,True
+Definitely worth the money.,4,positive,True
+Fitness equipment: The bottle holds one litre of water.,3,neutral,True
+Yoga mat: This product weighs about two kilograms.,3,neutral,True
+Protein bar: The material feels strong and premium.,4,positive,True
+Yoga mat: It works really well.,5,positive,True
+Protein powder: Good value for money and very reliable.,4,positive,True
+Kettlebell: I am impressed with how well it performs.,5,positive,True
+"Protein powder: The design is nice, but the quality is average.",3,mixed,True
+Gym gloves: Very poor quality and not worth the money.,1,negative,True
+"Dumbbells: Good performance, but it could be more comfortable.",3,mixed,True
+Sports shoes: Very pleased with this purchase.,4,positive,True
+Works perfectly and feels durable.,5,positive,True
+Yoga mat: The quality is good but the price is too high.,3,mixed,True
+Gym gloves: The instruction sheet is inside the box.,3,neutral,True
+"Decent quality, although delivery was slow.",3,mixed,True
+Dumbbells: The quality is good but the price is too high.,3,mixed,True
+The material feels strong and premium.,4,positive,True
+Sports shoes: A waste of money.,1,negative,True
+Very pleased with this purchase.,5,positive,True
+Awful experience. Do not buy it.,2,negative,True
+Customer service was terrible.,1,negative,True
+Sportswear: I am unhappy with this purchase.,2,negative,True
+Gym gloves: The instruction sheet is inside the box.,3,neutral,True
+Kettlebell: The box includes an instruction manual.,3,neutral,True
+Sportswear: The box includes an instruction manual.,3,neutral,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+Very poor quality and not worth the money.,2,negative,True
+I am satisfied with the quality.,4,positive,True
+Protein powder: Very poor quality and not worth the money.,2,negative,True
+"Gym gloves: It works, but it feels a little cheap.",3,mixed,True
+"Kettlebell: It looks good, but it is difficult to use.",3,mixed,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+It does not work properly.,2,negative,True
+"Sportswear: Not bad, but there is room for improvement.",3,mixed,True
+It works really well.,5,positive,True
+"Not bad, but there is room for improvement.",3,mixed,True
+Fitness equipment: Customer service was terrible.,1,negative,True
+Kettlebell: I am satisfied with the quality.,5,positive,True
+Sportswear: It stopped working after a few uses.,2,negative,True
+This product broke after two days.,2,negative,True
+"Fitness equipment: Great product, no complaints.",5,positive,True
+Yoga mat: I purchased this item last week.,3,neutral,True
+The product comes in a cardboard box.,3,neutral,True
+Sportswear: The product is faulty and unreliable.,2,negative,True
+Very uncomfortable to use.,1,negative,True
+"Great product, no complaints.",5,positive,True
+Sports shoes: Definitely worth the money.,5,positive,True
+The material feels strong and premium.,5,positive,True
+Resistance bands: Completely disappointed with this purchase.,1,negative,True
+It stopped working after a few uses.,2,negative,True
+This product weighs about two kilograms.,3,neutral,True
+Fitness equipment: The package contains one item.,3,neutral,True
+Dumbbells: The product has a zippered pocket.,3,neutral,True
+"Gym gloves: It is useful, although the instructions are confusing.",3,mixed,True
+Fitness equipment: Fantastic purchase. I would buy it again.,4,positive,True
+It does not work properly.,1,negative,True
+"Fitness equipment: The design is nice, but the quality is average.",3,mixed,True
+The product comes in a cardboard box.,3,neutral,True
+Fitness equipment: I would not recommend this product.,2,negative,True
+Kettlebell: Better than I expected.,5,positive,True
+Kettlebell: I like the design but dislike the packaging.,3,mixed,True
+Really happy with this purchase.,4,positive,True
+"It is useful, although the instructions are confusing.",3,mixed,True
+I would recommend this to everyone.,4,positive,True
+Kettlebell: Awful experience. Do not buy it.,2,negative,True
+I ordered the medium size.,3,neutral,True
+Protein powder: Definitely worth the money.,5,positive,True
+The instruction sheet is inside the box.,3,neutral,True
+The shoes are available in different sizes.,3,neutral,True
+"It is useful, but not worth the full price.",3,mixed,True
+Sportswear: I ordered the medium size.,3,neutral,True
+Fitness equipment: Very poor quality and not worth the money.,1,negative,True
+"Protein bar: It works, but it feels a little cheap.",3,mixed,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+Excellent quality and great performance.,5,positive,True
+The product is available in three sizes.,3,neutral,True
+Good value for money and very reliable.,4,positive,True
+"Sportswear: The material is strong, but the design is uncomfortable.",3,mixed,True
+"Kettlebell: It looks good, but it is difficult to use.",3,mixed,True
+Sports shoes: The product meets some expectations but not all.,3,mixed,True
+Very pleased with this purchase.,5,positive,True
+This product weighs about two kilograms.,3,neutral,True
+"Protein powder: It looks good, but it is difficult to use.",3,mixed,True
+I ordered the medium size.,3,neutral,True
+The package arrived on Tuesday.,3,neutral,True
+The product comes in a cardboard box.,3,neutral,True
+Protein powder: The product is faulty and unreliable.,1,negative,True
+"Gym gloves: The design is nice, but the quality is average.",3,mixed,True
+"Dumbbells: I like the features, but the battery life is disappointing.",3,mixed,True
+The package arrived on Tuesday.,3,neutral,True
+"Dumbbells: I like the features, but the battery life is disappointing.",3,mixed,True
+Protein bar: I would never buy this again.,2,negative,True
+Sports shoes: The instruction sheet is inside the box.,3,neutral,True
+It feels badly made.,2,negative,True
+Fitness equipment: I would not recommend this product.,1,negative,True
+Sportswear: It stopped working after a few uses.,1,negative,True
+"Kettlebell: I like the features, but the battery life is disappointing.",3,mixed,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+This is exactly what I needed.,4,positive,True
+Really happy with this purchase.,5,positive,True
+The item is black in colour.,3,neutral,True
+Very comfortable and easy to use.,4,positive,True
+"Gym gloves: It is useful, but not worth the full price.",3,mixed,True
+Fitness equipment: I received the product yesterday.,3,neutral,True
+Sports shoes: The package contains one item.,3,neutral,True
+"Gym gloves: The quality is acceptable, but I expected more.",3,mixed,True
+Kettlebell: Completely disappointed with this purchase.,2,negative,True
+This product broke after two days.,1,negative,True
+Sportswear: I am unhappy with this purchase.,1,negative,True
+Dumbbells: This product broke after two days.,1,negative,True
+Resistance bands: This product weighs about two kilograms.,3,neutral,True
+"Protein bar: It is useful, although the instructions are confusing.",3,mixed,True
+Resistance bands: The material feels strong and premium.,5,positive,True
+Amazing quality for the price.,5,positive,True
+Sports shoes: The product page lists its ingredients.,3,neutral,True
+Yoga mat: Very pleased with this purchase.,5,positive,True
+Good value for money and very reliable.,4,positive,True
+I would not recommend this product.,1,negative,True
+Gym gloves: I received the product yesterday.,3,neutral,True
+The material feels cheap and weak.,1,negative,True
+Protein bar: Very pleased with this purchase.,5,positive,True
+The quality is much worse than expected.,1,negative,True
+I am impressed with how well it performs.,4,positive,True
+Good value for money and very reliable.,4,positive,True
+The packaging was damaged and the item was broken.,2,negative,True
+Sportswear: The item is black in colour.,3,neutral,True
+The product arrived damaged.,1,negative,True
+Protein bar: Very pleased with this purchase.,4,positive,True
+"Protein bar: The product is comfortable, but the stitching is poor.",3,mixed,True
+I like the design but dislike the packaging.,3,mixed,True
+It stopped working after a few uses.,1,negative,True
+I would never buy this again.,1,negative,True
+Sportswear: Better than I expected.,5,positive,True
+"Protein bar: It performs well, but the price seems unreasonable.",3,mixed,True
+"It is useful, although the instructions are confusing.",3,mixed,True
+Fitness equipment: The product meets some expectations but not all.,3,mixed,True
+Protein bar: The product comes in a cardboard box.,3,neutral,True
+Customer service was terrible.,1,negative,True
+Protein bar: I received the product yesterday.,3,neutral,True
+Protein powder: Very uncomfortable to use.,1,negative,True
+"It is useful, but not worth the full price.",3,mixed,True
+Delivery was quick and the product arrived safely.,5,positive,True
+"Protein powder: Some parts are excellent, while others need improvement.",3,mixed,True
+"Not bad, but there is room for improvement.",3,mixed,True
+Yoga mat: The label lists the product dimensions.,3,neutral,True
+Better than I expected.,4,positive,True
+Sportswear: The package contains one item.,3,neutral,True
+Dumbbells: Really happy with this purchase.,4,positive,True
+The product has a zippered pocket.,3,neutral,True
+Good value for money and very reliable.,5,positive,True
+I would never buy this again.,1,negative,True
+Sports shoes: Delivery was quick and the product arrived safely.,5,positive,True
+Sportswear: Completely disappointed with this purchase.,1,negative,True
+"It works, but it feels a little cheap.",3,mixed,True
+I am unhappy with this purchase.,2,negative,True
+The package arrived on Tuesday.,3,neutral,True
+"It is useful, but not worth the full price.",3,mixed,True
+Resistance bands: I love this product.,5,positive,True
+Dumbbells: Better than I expected.,4,positive,True
+"Kettlebell: I like the features, but the battery life is disappointing.",3,mixed,True
+Kettlebell: The item is black in colour.,3,neutral,True
+The package contains one item.,3,neutral,True
+Resistance bands: The product is faulty and unreliable.,2,negative,True
+I would never buy this again.,2,negative,True
+"Fitness equipment: It performs well, but the price seems unreasonable.",3,mixed,True
+A waste of money.,1,negative,True
+Yoga mat: The product has a zippered pocket.,3,neutral,True
+Kettlebell: The instruction sheet is inside the box.,3,neutral,True
+Poor performance and disappointing quality.,1,negative,True
+Poor performance and disappointing quality.,1,negative,True
+The product is available in three sizes.,3,neutral,True
+This product weighs about two kilograms.,3,neutral,True
+The product is available in three sizes.,3,neutral,True
+Resistance bands: The product feels well made.,5,positive,True
+The item is black in colour.,3,neutral,True
+There are two resistance bands in the package.,3,neutral,True
+Sports shoes: Terrible quality. I regret buying this.,2,negative,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+Very pleased with this purchase.,4,positive,True
+The quality is much worse than expected.,2,negative,True
+Works perfectly and feels durable.,5,positive,True
+Definitely worth the money.,4,positive,True
+Sports shoes: I ordered the medium size.,3,neutral,True
+Amazing quality for the price.,5,positive,True
+The product is available in three sizes.,3,neutral,True
+The material feels cheap and weak.,1,negative,True
+Sportswear: The item has a plastic handle.,3,neutral,True
+Resistance bands: Awful experience. Do not buy it.,1,negative,True
+The product feels well made.,4,positive,True
+Kettlebell: The product arrived damaged.,2,negative,True
+The bottle holds one litre of water.,3,neutral,True
+Dumbbells: Definitely worth the money.,4,positive,True
+"Not bad, but there is room for improvement.",3,mixed,True
+The instruction sheet is inside the box.,3,neutral,True
+Protein powder: The package includes a charging cable.,3,neutral,True
+"Yoga mat: It works, but it feels a little cheap.",3,mixed,True
+A waste of money.,2,negative,True
+Dumbbells: The item has a plastic handle.,3,neutral,True
+Completely disappointed with this purchase.,1,negative,True
+Awful experience. Do not buy it.,2,negative,True
+"Not bad, but there is room for improvement.",3,mixed,True
+Fitness equipment: The product feels well made.,4,positive,True
+Kettlebell: The packaging was damaged and the item was broken.,1,negative,True
+I like the design but dislike the packaging.,3,mixed,True
+Yoga mat: The packaging was damaged and the item was broken.,2,negative,True
+"Dumbbells: Not bad, but there is room for improvement.",3,mixed,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+This is exactly what I needed.,4,positive,True
+This product broke after two days.,2,negative,True
+Fitness equipment: The product meets some expectations but not all.,3,mixed,True
+Protein bar: Excellent quality and great performance.,4,positive,True
+The material feels strong and premium.,5,positive,True
+"The material is strong, but the design is uncomfortable.",3,mixed,True
+The package includes a charging cable.,3,neutral,True
+The shoes are available in different sizes.,3,neutral,True
+Kettlebell: The item has a plastic handle.,3,neutral,True
+I would not recommend this product.,1,negative,True
+The label lists the product dimensions.,3,neutral,True
+Delivery was quick and the product arrived safely.,4,positive,True
+Protein bar: The box includes an instruction manual.,3,neutral,True
+Sportswear: It stopped working after a few uses.,2,negative,True
+Poor performance and disappointing quality.,1,negative,True
+Protein bar: The item is black in colour.,3,neutral,True
+Sports shoes: I would never buy this again.,1,negative,True
+The product has four adjustable settings.,3,neutral,True
+It feels badly made.,2,negative,True
+"The quality is acceptable, but I expected more.",3,mixed,True
+"Yoga mat: The quality is acceptable, but I expected more.",3,mixed,True
+The product meets some expectations but not all.,3,mixed,True
+Dumbbells: Delivery was quick and the product arrived safely.,4,positive,True
+"Kettlebell: The product works well, but customer service was poor.",3,mixed,True
+It does not work properly.,2,negative,True
+"Protein bar: The material is strong, but the design is uncomfortable.",3,mixed,True
+Very uncomfortable to use.,2,negative,True
+Dumbbells: Terrible quality. I regret buying this.,2,negative,True
+"It is useful, but not worth the full price.",3,mixed,True
+Customer service was terrible.,1,negative,True
+Gym gloves: The box includes an instruction manual.,3,neutral,True
+Kettlebell: Awful experience. Do not buy it.,1,negative,True
+This product broke after two days.,1,negative,True
+"The material is strong, but the design is uncomfortable.",3,mixed,True
+Dumbbells: I would never buy this again.,2,negative,True
+Sports shoes: The shoes are available in different sizes.,3,neutral,True
+Delivery was quick and the product arrived safely.,5,positive,True
+"Gym gloves: Works fine, although the material could be better.",3,mixed,True
+Completely disappointed with this purchase.,1,negative,True
+"It works, but it feels a little cheap.",3,mixed,True
+I love this product.,5,positive,True
+Really happy with this purchase.,5,positive,True
+Protein bar: This product weighs about two kilograms.,3,neutral,True
+The product page lists its ingredients.,3,neutral,True
+Sportswear: The product page lists its ingredients.,3,neutral,True
+Yoga mat: There are two resistance bands in the package.,3,neutral,True
+Kettlebell: The product has four adjustable settings.,3,neutral,True
+"Kettlebell: It is useful, but not worth the full price.",3,mixed,True
+Protein bar: Very uncomfortable to use.,2,negative,True
+The instruction sheet is inside the box.,3,neutral,True
+"The quality is acceptable, but I expected more.",3,mixed,True
+"Resistance bands: It is useful, although the instructions are confusing.",3,mixed,True
+"Dumbbells: It is useful, but not worth the full price.",3,mixed,True
+Yoga mat: Fantastic purchase. I would buy it again.,5,positive,True
+Customer service was terrible.,2,negative,True
+I purchased this item last week.,3,neutral,True
+I am satisfied with the quality.,4,positive,True
+Resistance bands: The product is available in three sizes.,3,neutral,True
+Protein bar: I am satisfied with the quality.,5,positive,True
+It feels badly made.,1,negative,True
+Resistance bands: It feels badly made.,1,negative,True
+Very poor quality and not worth the money.,2,negative,True
+Fitness equipment: Excellent quality and great performance.,4,positive,True
+Gym gloves: Better than I expected.,4,positive,True
+"Yoga mat: Great product, no complaints.",4,positive,True
+Gym gloves: This product weighs about two kilograms.,3,neutral,True
+Protein bar: The product meets some expectations but not all.,3,mixed,True
+The product is faulty and unreliable.,1,negative,True
+Dumbbells: Terrible quality. I regret buying this.,2,negative,True
+Sportswear: Really happy with this purchase.,4,positive,True
+Fitness equipment: Completely disappointed with this purchase.,1,negative,True
+Kettlebell: The package includes a charging cable.,3,neutral,True
+"Protein bar: It looks good, but it is difficult to use.",3,mixed,True
+"Yoga mat: Not bad, but there is room for improvement.",3,mixed,True
+Dumbbells: Really happy with this purchase.,5,positive,True
+Definitely worth the money.,5,positive,True
+The quality is much worse than expected.,2,negative,True
+It stopped working after a few uses.,2,negative,True
+I am unhappy with this purchase.,2,negative,True
+Completely disappointed with this purchase.,1,negative,True
+Amazing quality for the price.,4,positive,True
+I am impressed with how well it performs.,5,positive,True
+The product is available in three sizes.,3,neutral,True
+Good value for money and very reliable.,4,positive,True
+Protein bar: I like the design but dislike the packaging.,3,mixed,True
+The product is faulty and unreliable.,2,negative,True
+Dumbbells: The product page lists its ingredients.,3,neutral,True
+The product comes in a cardboard box.,3,neutral,True
+Yoga mat: It feels badly made.,1,negative,True
+Sportswear: The quality is good but the price is too high.,3,mixed,True
+"Sports shoes: The material is strong, but the design is uncomfortable.",3,mixed,True
+"Yoga mat: The design is nice, but the quality is average.",3,mixed,True
+I would never buy this again.,2,negative,True
+Yoga mat: The package contains one item.,3,neutral,True
+The product has a zippered pocket.,3,neutral,True
+I ordered the medium size.,3,neutral,True
+Yoga mat: This is exactly what I needed.,5,positive,True
+Very poor quality and not worth the money.,2,negative,True
+"Yoga mat: The material is strong, but the design is uncomfortable.",3,mixed,True
+Sports shoes: I received the product yesterday.,3,neutral,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+Better than I expected.,5,positive,True
+The label lists the product dimensions.,3,neutral,True
+This product weighs about two kilograms.,3,neutral,True
+Protein powder: Very poor quality and not worth the money.,2,negative,True
+"Kettlebell: Good performance, but it could be more comfortable.",3,mixed,True
+This product broke after two days.,2,negative,True
+Protein powder: Terrible quality. I regret buying this.,2,negative,True
+Protein powder: Completely disappointed with this purchase.,2,negative,True
+Protein bar: Really happy with this purchase.,4,positive,True
+Fitness equipment: Awful experience. Do not buy it.,1,negative,True
+"Dumbbells: The design is nice, but the quality is average.",3,mixed,True
+The shoes are available in different sizes.,3,neutral,True
+Excellent quality and great performance.,4,positive,True
+The package arrived on Tuesday.,3,neutral,True
+Protein powder: Delivery was quick and the product arrived safely.,4,positive,True
+"Sportswear: It looks good, but it is difficult to use.",3,mixed,True
+"Fitness equipment: It works, but it feels a little cheap.",3,mixed,True
+This product weighs about two kilograms.,3,neutral,True
+Sportswear: The bottle holds one litre of water.,3,neutral,True
+Sportswear: The material feels cheap and weak.,1,negative,True
+Gym gloves: Awful experience. Do not buy it.,1,negative,True
+This is exactly what I needed.,4,positive,True
+Fitness equipment: The product feels well made.,4,positive,True
+The product arrived damaged.,1,negative,True
+Fitness equipment: The product is available in three sizes.,3,neutral,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+"The material is strong, but the design is uncomfortable.",3,mixed,True
+I would not recommend this product.,1,negative,True
+It feels badly made.,2,negative,True
+"It is useful, but not worth the full price.",3,mixed,True
+Very poor quality and not worth the money.,2,negative,True
+Sports shoes: Customer service was terrible.,1,negative,True
+Definitely worth the money.,4,positive,True
+Gym gloves: There are two resistance bands in the package.,3,neutral,True
+Sports shoes: This product broke after two days.,1,negative,True
+"Gym gloves: Decent quality, although delivery was slow.",3,mixed,True
+"The design is nice, but the quality is average.",3,mixed,True
+Resistance bands: This product weighs about two kilograms.,3,neutral,True
+The package arrived on Tuesday.,3,neutral,True
+Yoga mat: Definitely worth the money.,4,positive,True
+The shoes are available in different sizes.,3,neutral,True
+Works perfectly and feels durable.,5,positive,True
+Resistance bands: I ordered the medium size.,3,neutral,True
+"Protein bar: The product is comfortable, but the stitching is poor.",3,mixed,True
+"Sports shoes: Great product, no complaints.",5,positive,True
+It works really well.,5,positive,True
+The label lists the product dimensions.,3,neutral,True
+Kettlebell: There are two resistance bands in the package.,3,neutral,True
+"Decent quality, although delivery was slow.",3,mixed,True
+Kettlebell: The product is available in three sizes.,3,neutral,True
+"Protein bar: It is useful, although the instructions are confusing.",3,mixed,True
+Completely disappointed with this purchase.,1,negative,True
+The shoes are available in different sizes.,3,neutral,True
+Gym gloves: I like the design but dislike the packaging.,3,mixed,True
+Awful experience. Do not buy it.,1,negative,True
+"It is useful, although the instructions are confusing.",3,mixed,True
+I am unhappy with this purchase.,1,negative,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+Protein bar: Poor performance and disappointing quality.,1,negative,True
+Sports shoes: I am satisfied with the quality.,5,positive,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+"The design is nice, but the quality is average.",3,mixed,True
+Fantastic purchase. I would buy it again.,4,positive,True
+"It works, but it feels a little cheap.",3,mixed,True
+Amazing quality for the price.,5,positive,True
+"Yoga mat: Delivery was fast, but the item had minor damage.",3,mixed,True
+Terrible quality. I regret buying this.,1,negative,True
+Resistance bands: It stopped working after a few uses.,2,negative,True
+Resistance bands: Amazing quality for the price.,5,positive,True
+The packaging was damaged and the item was broken.,2,negative,True
+Resistance bands: It feels badly made.,2,negative,True
+The product comes in a cardboard box.,3,neutral,True
+The label lists the product dimensions.,3,neutral,True
+Sportswear: I purchased this item last week.,3,neutral,True
+"I like the features, but the battery life is disappointing.",3,mixed,True
+Kettlebell: Customer service was terrible.,2,negative,True
+Resistance bands: The product is faulty and unreliable.,1,negative,True
+Kettlebell: I purchased this item last week.,3,neutral,True
+The instruction sheet is inside the box.,3,neutral,True
+The box includes an instruction manual.,3,neutral,True
+Fantastic purchase. I would buy it again.,4,positive,True
+Sports shoes: The shoes are available in different sizes.,3,neutral,True
+Sports shoes: I would recommend this to everyone.,4,positive,True
+Good value for money and very reliable.,5,positive,True
+Dumbbells: The package contains one item.,3,neutral,True
+Protein powder: Very poor quality and not worth the money.,1,negative,True
+This is exactly what I needed.,5,positive,True
+"The design is nice, but the quality is average.",3,mixed,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+Sports shoes: I am satisfied with the quality.,4,positive,True
+"Yoga mat: The product is comfortable, but the stitching is poor.",3,mixed,True
+"The quality is acceptable, but I expected more.",3,mixed,True
+The shoes are available in different sizes.,3,neutral,True
+The quality is much worse than expected.,1,negative,True
+The item is black in colour.,3,neutral,True
+It works really well.,4,positive,True
+Sports shoes: The product is available in three sizes.,3,neutral,True
+I received the product yesterday.,3,neutral,True
+Really happy with this purchase.,4,positive,True
+"It works, but it feels a little cheap.",3,mixed,True
+Fitness equipment: I received the product yesterday.,3,neutral,True
+I like the design but dislike the packaging.,3,mixed,True
+Sportswear: The bottle holds one litre of water.,3,neutral,True
+The package contains one item.,3,neutral,True
+Resistance bands: Fantastic purchase. I would buy it again.,4,positive,True
+It feels badly made.,2,negative,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+The material feels strong and premium.,5,positive,True
+"Decent quality, although delivery was slow.",3,mixed,True
+Protein bar: Completely disappointed with this purchase.,1,negative,True
+"Fitness equipment: The quality is acceptable, but I expected more.",3,mixed,True
+Protein powder: I would never buy this again.,2,negative,True
+Dumbbells: I purchased this item last week.,3,neutral,True
+Protein powder: I ordered the medium size.,3,neutral,True
+Fitness equipment: This product weighs about two kilograms.,3,neutral,True
+"Protein bar: The product is comfortable, but the stitching is poor.",3,mixed,True
+Resistance bands: The product has four adjustable settings.,3,neutral,True
+Very poor quality and not worth the money.,1,negative,True
+It works really well.,4,positive,True
+Gym gloves: The package includes a charging cable.,3,neutral,True
+Dumbbells: A waste of money.,2,negative,True
+Resistance bands: The box includes an instruction manual.,3,neutral,True
+Really happy with this purchase.,4,positive,True
+Protein powder: It works really well.,4,positive,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+The product is available in three sizes.,3,neutral,True
+Protein bar: This product weighs about two kilograms.,3,neutral,True
+Resistance bands: The product is available in three sizes.,3,neutral,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+Gym gloves: The instruction sheet is inside the box.,3,neutral,True
+Gym gloves: I am satisfied with the quality.,4,positive,True
+It works really well.,5,positive,True
+Resistance bands: I would never buy this again.,1,negative,True
+Dumbbells: It stopped working after a few uses.,1,negative,True
+Dumbbells: Really happy with this purchase.,4,positive,True
+Gym gloves: The material feels strong and premium.,5,positive,True
+The quality is good but the price is too high.,3,mixed,True
+The quality is much worse than expected.,1,negative,True
+It feels badly made.,1,negative,True
+The product has four adjustable settings.,3,neutral,True
+The packaging was damaged and the item was broken.,1,negative,True
+"It looks good, but it is difficult to use.",3,mixed,True
+Yoga mat: This product weighs about two kilograms.,3,neutral,True
+Kettlebell: I would not recommend this product.,2,negative,True
+"Sportswear: The quality is acceptable, but I expected more.",3,mixed,True
+Fitness equipment: The product feels well made.,4,positive,True
+I am satisfied with the quality.,5,positive,True
+Yoga mat: I love this product.,4,positive,True
+Protein powder: I am satisfied with the quality.,5,positive,True
+Sports shoes: The product meets some expectations but not all.,3,mixed,True
+Really happy with this purchase.,5,positive,True
+Yoga mat: There are two resistance bands in the package.,3,neutral,True
+I received the product yesterday.,3,neutral,True
+Dumbbells: The material feels strong and premium.,5,positive,True
+Fitness equipment: The item is black in colour.,3,neutral,True
+The product arrived damaged.,1,negative,True
+Protein powder: The item is black in colour.,3,neutral,True
+The package includes a charging cable.,3,neutral,True
+This product broke after two days.,2,negative,True
+Kettlebell: I received the product yesterday.,3,neutral,True
+Fantastic purchase. I would buy it again.,4,positive,True
+"I like the features, but the battery life is disappointing.",3,mixed,True
+Sportswear: This product weighs about two kilograms.,3,neutral,True
+The quality is good but the price is too high.,3,mixed,True
+The product comes in a cardboard box.,3,neutral,True
+Protein powder: The product feels well made.,4,positive,True
+Very comfortable and easy to use.,5,positive,True
+Poor performance and disappointing quality.,1,negative,True
+The product page lists its ingredients.,3,neutral,True
+Very poor quality and not worth the money.,2,negative,True
+Sports shoes: The quality is good but the price is too high.,3,mixed,True
+I purchased this item last week.,3,neutral,True
+Poor performance and disappointing quality.,1,negative,True
+"It looks good, but it is difficult to use.",3,mixed,True
+Sports shoes: It works really well.,5,positive,True
+Sportswear: The product has a zippered pocket.,3,neutral,True
+The packaging was damaged and the item was broken.,2,negative,True
+I received the product yesterday.,3,neutral,True
+"Decent quality, although delivery was slow.",3,mixed,True
+"Resistance bands: The design is nice, but the quality is average.",3,mixed,True
+Dumbbells: A waste of money.,1,negative,True
+Customer service was terrible.,1,negative,True
+This is exactly what I needed.,5,positive,True
+The shoes are available in different sizes.,3,neutral,True
+Fitness equipment: The label lists the product dimensions.,3,neutral,True
+Resistance bands: I would not recommend this product.,2,negative,True
+Works perfectly and feels durable.,5,positive,True
+"It looks good, but it is difficult to use.",3,mixed,True
+The packaging was damaged and the item was broken.,1,negative,True
+Protein powder: It feels badly made.,2,negative,True
+I am unhappy with this purchase.,2,negative,True
+Resistance bands: The item has a plastic handle.,3,neutral,True
+The label lists the product dimensions.,3,neutral,True
+The product is available in three sizes.,3,neutral,True
+Sports shoes: It stopped working after a few uses.,1,negative,True
+Sportswear: It stopped working after a few uses.,2,negative,True
+The quality is much worse than expected.,2,negative,True
+Protein bar: Awful experience. Do not buy it.,1,negative,True
+Dumbbells: The package includes a charging cable.,3,neutral,True
+The material feels strong and premium.,4,positive,True
+The label lists the product dimensions.,3,neutral,True
+Fitness equipment: I would recommend this to everyone.,5,positive,True
+Works perfectly and feels durable.,5,positive,True
+Sportswear: Very comfortable and easy to use.,4,positive,True
+Gym gloves: Delivery was quick and the product arrived safely.,4,positive,True
+This product weighs about two kilograms.,3,neutral,True
+Very comfortable and easy to use.,4,positive,True
+Sportswear: Delivery was quick and the product arrived safely.,4,positive,True
+Sports shoes: Better than I expected.,4,positive,True
+The package contains one item.,3,neutral,True
+Protein powder: The quality is good but the price is too high.,3,mixed,True
+This product weighs about two kilograms.,3,neutral,True
+Protein powder: Excellent quality and great performance.,4,positive,True
+Works perfectly and feels durable.,4,positive,True
+"The product works well, but customer service was poor.",3,mixed,True
+Dumbbells: The product comes in a cardboard box.,3,neutral,True
+The box includes an instruction manual.,3,neutral,True
+Sports shoes: I ordered the medium size.,3,neutral,True
+I like the design but dislike the packaging.,3,mixed,True
+The product page lists its ingredients.,3,neutral,True
+"Yoga mat: Works fine, although the material could be better.",3,mixed,True
+Dumbbells: I would recommend this to everyone.,4,positive,True
+Yoga mat: The product arrived damaged.,1,negative,True
+Yoga mat: The item has a plastic handle.,3,neutral,True
+I would never buy this again.,1,negative,True
+Sportswear: Definitely worth the money.,4,positive,True
+The instruction sheet is inside the box.,3,neutral,True
+Resistance bands: Awful experience. Do not buy it.,2,negative,True
+Fitness equipment: Awful experience. Do not buy it.,1,negative,True
+The shoes are available in different sizes.,3,neutral,True
+This product broke after two days.,2,negative,True
+Sports shoes: The bottle holds one litre of water.,3,neutral,True
+I am satisfied with the quality.,4,positive,True
+The product meets some expectations but not all.,3,mixed,True
+"It looks good, but it is difficult to use.",3,mixed,True
+"Works fine, although the material could be better.",3,mixed,True
+Very pleased with this purchase.,5,positive,True
+Resistance bands: Awful experience. Do not buy it.,2,negative,True
+The instruction sheet is inside the box.,3,neutral,True
+It does not work properly.,2,negative,True
+Protein powder: Definitely worth the money.,5,positive,True
+Yoga mat: Very uncomfortable to use.,2,negative,True
+Really happy with this purchase.,4,positive,True
+Fitness equipment: The package arrived on Tuesday.,3,neutral,True
+Dumbbells: The product meets some expectations but not all.,3,mixed,True
+"Not bad, but there is room for improvement.",3,mixed,True
+Very poor quality and not worth the money.,1,negative,True
+Yoga mat: Poor performance and disappointing quality.,1,negative,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+Sports shoes: Excellent quality and great performance.,5,positive,True
+I would not recommend this product.,2,negative,True
+Gym gloves: It works really well.,4,positive,True
+"I like the features, but the battery life is disappointing.",3,mixed,True
+"Fitness equipment: It is useful, but not worth the full price.",3,mixed,True
+Protein powder: Fantastic purchase. I would buy it again.,4,positive,True
+Yoga mat: Very comfortable and easy to use.,5,positive,True
+I am satisfied with the quality.,4,positive,True
+Fitness equipment: The package arrived on Tuesday.,3,neutral,True
+"Sportswear: The material is strong, but the design is uncomfortable.",3,mixed,True
+The item has a plastic handle.,3,neutral,True
+Protein bar: Really happy with this purchase.,5,positive,True
+I am impressed with how well it performs.,4,positive,True
+Fitness equipment: Really happy with this purchase.,5,positive,True
+"Great product, no complaints.",4,positive,True
+Fitness equipment: The package contains one item.,3,neutral,True
+I love this product.,4,positive,True
+"The design is nice, but the quality is average.",3,mixed,True
+Protein bar: Very uncomfortable to use.,2,negative,True
+"Protein bar: The quality is acceptable, but I expected more.",3,mixed,True
+Excellent quality and great performance.,4,positive,True
+The product is available in three sizes.,3,neutral,True
+Dumbbells: Very pleased with this purchase.,4,positive,True
+Delivery was quick and the product arrived safely.,5,positive,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+Kettlebell: It does not work properly.,2,negative,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+The product has four adjustable settings.,3,neutral,True
+"The product works well, but customer service was poor.",3,mixed,True
+Gym gloves: A waste of money.,2,negative,True
+Fitness equipment: Fantastic purchase. I would buy it again.,4,positive,True
+The package arrived on Tuesday.,3,neutral,True
+Dumbbells: The label lists the product dimensions.,3,neutral,True
+"Some parts are excellent, while others need improvement.",3,mixed,True
+"It is useful, although the instructions are confusing.",3,mixed,True
+Dumbbells: I love this product.,5,positive,True
+Gym gloves: The label lists the product dimensions.,3,neutral,True
+Kettlebell: This product broke after two days.,2,negative,True
+"The design is nice, but the quality is average.",3,mixed,True
+Kettlebell: The package arrived on Tuesday.,3,neutral,True
+Protein powder: The quality is good but the price is too high.,3,mixed,True
+"Resistance bands: Good performance, but it could be more comfortable.",3,mixed,True
+Kettlebell: Completely disappointed with this purchase.,1,negative,True
+Very uncomfortable to use.,2,negative,True
+The bottle holds one litre of water.,3,neutral,True
+Gym gloves: Good value for money and very reliable.,5,positive,True
+Delivery was quick and the product arrived safely.,5,positive,True
+Gym gloves: The quality is much worse than expected.,2,negative,True
+Very pleased with this purchase.,4,positive,True
+The product arrived damaged.,2,negative,True
+I would never buy this again.,1,negative,True
+I would never buy this again.,1,negative,True
+Sports shoes: The product arrived damaged.,1,negative,True
+"It works, but it feels a little cheap.",3,mixed,True
+"Gym gloves: Delivery was fast, but the item had minor damage.",3,mixed,True
+Resistance bands: The product meets some expectations but not all.,3,mixed,True
+Awful experience. Do not buy it.,2,negative,True
+Excellent quality and great performance.,4,positive,True
+Protein bar: The product has a zippered pocket.,3,neutral,True
+Protein bar: It works really well.,5,positive,True
+Yoga mat: This is exactly what I needed.,5,positive,True
+Protein bar: The product comes in a cardboard box.,3,neutral,True
+Dumbbells: I ordered the medium size.,3,neutral,True
+Kettlebell: A waste of money.,1,negative,True
+The bottle holds one litre of water.,3,neutral,True
+Fantastic purchase. I would buy it again.,4,positive,True
+I am unhappy with this purchase.,2,negative,True
+Good value for money and very reliable.,4,positive,True
+"It works, but it feels a little cheap.",3,mixed,True
+"Gym gloves: The material is strong, but the design is uncomfortable.",3,mixed,True
+I am satisfied with the quality.,5,positive,True
+The quality is good but the price is too high.,3,mixed,True
+Dumbbells: I would never buy this again.,1,negative,True
+Dumbbells: Awful experience. Do not buy it.,1,negative,True
+Resistance bands: I would not recommend this product.,2,negative,True
+"Works fine, although the material could be better.",3,mixed,True
+Gym gloves: Better than I expected.,4,positive,True
+Gym gloves: The shoes are available in different sizes.,3,neutral,True
+Sportswear: The product comes in a cardboard box.,3,neutral,True
+Definitely worth the money.,4,positive,True
+It does not work properly.,1,negative,True
+The product has four adjustable settings.,3,neutral,True
+Fitness equipment: Fantastic purchase. I would buy it again.,5,positive,True
+Good value for money and very reliable.,4,positive,True
+This is exactly what I needed.,4,positive,True
+Sportswear: I would not recommend this product.,2,negative,True
+The product has four adjustable settings.,3,neutral,True
+"Protein powder: It is useful, but not worth the full price.",3,mixed,True
+Dumbbells: The package includes a charging cable.,3,neutral,True
+"Yoga mat: The product works well, but customer service was poor.",3,mixed,True
+The product feels well made.,5,positive,True
+Terrible quality. I regret buying this.,1,negative,True
+There are two resistance bands in the package.,3,neutral,True
+Customer service was terrible.,1,negative,True
+Awful experience. Do not buy it.,1,negative,True
+Very uncomfortable to use.,1,negative,True
+The package arrived on Tuesday.,3,neutral,True
+Protein bar: I am satisfied with the quality.,5,positive,True
+Good value for money and very reliable.,4,positive,True
+Gym gloves: This product weighs about two kilograms.,3,neutral,True
+The bottle holds one litre of water.,3,neutral,True
+Really happy with this purchase.,4,positive,True
+Fitness equipment: The package contains one item.,3,neutral,True
+The material feels strong and premium.,4,positive,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+Protein powder: The product meets some expectations but not all.,3,mixed,True
+Kettlebell: Fantastic purchase. I would buy it again.,5,positive,True
+Protein powder: Very pleased with this purchase.,4,positive,True
+Protein bar: The product meets some expectations but not all.,3,mixed,True
+"The design is nice, but the quality is average.",3,mixed,True
+Yoga mat: The quality is much worse than expected.,1,negative,True
+Dumbbells: Really happy with this purchase.,4,positive,True
+Protein powder: Delivery was quick and the product arrived safely.,5,positive,True
+Sports shoes: Amazing quality for the price.,4,positive,True
+Fitness equipment: The bottle holds one litre of water.,3,neutral,True
+The package contains one item.,3,neutral,True
+Gym gloves: Very uncomfortable to use.,1,negative,True
+Dumbbells: I am impressed with how well it performs.,5,positive,True
+Protein bar: It does not work properly.,2,negative,True
+Fitness equipment: Amazing quality for the price.,5,positive,True
+Sports shoes: Very poor quality and not worth the money.,2,negative,True
+I would never buy this again.,2,negative,True
+Dumbbells: I would never buy this again.,2,negative,True
+The material feels cheap and weak.,2,negative,True
+This is exactly what I needed.,5,positive,True
+The shoes are available in different sizes.,3,neutral,True
+I would recommend this to everyone.,4,positive,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+"Yoga mat: Works fine, although the material could be better.",3,mixed,True
+The quality is much worse than expected.,2,negative,True
+"Dumbbells: The product works well, but customer service was poor.",3,mixed,True
+The product arrived damaged.,2,negative,True
+Kettlebell: I like the design but dislike the packaging.,3,mixed,True
+Gym gloves: The product is faulty and unreliable.,2,negative,True
+Protein bar: The material feels cheap and weak.,2,negative,True
+Kettlebell: The shoes are available in different sizes.,3,neutral,True
+"Dumbbells: The product is comfortable, but the stitching is poor.",3,mixed,True
+Fitness equipment: The packaging was damaged and the item was broken.,2,negative,True
+Resistance bands: The material feels cheap and weak.,2,negative,True
+Sportswear: This product weighs about two kilograms.,3,neutral,True
+Dumbbells: The material feels cheap and weak.,1,negative,True
+"Dumbbells: Good performance, but it could be more comfortable.",3,mixed,True
+The product is faulty and unreliable.,1,negative,True
+Gym gloves: The package arrived on Tuesday.,3,neutral,True
+"It works, but it feels a little cheap.",3,mixed,True
+The product comes in a cardboard box.,3,neutral,True
+"Gym gloves: It is useful, but not worth the full price.",3,mixed,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+Resistance bands: I am satisfied with the quality.,4,positive,True
+I am unhappy with this purchase.,1,negative,True
+Protein bar: Terrible quality. I regret buying this.,2,negative,True
+Amazing quality for the price.,5,positive,True
+"Yoga mat: Some parts are excellent, while others need improvement.",3,mixed,True
+"Fitness equipment: It performs well, but the price seems unreasonable.",3,mixed,True
+Yoga mat: I would never buy this again.,1,negative,True
+Sportswear: The instruction sheet is inside the box.,3,neutral,True
+Fitness equipment: Excellent quality and great performance.,5,positive,True
+The product is faulty and unreliable.,2,negative,True
+"Yoga mat: I like the features, but the battery life is disappointing.",3,mixed,True
+Protein bar: Completely disappointed with this purchase.,1,negative,True
+Excellent quality and great performance.,4,positive,True
+Completely disappointed with this purchase.,1,negative,True
+The label lists the product dimensions.,3,neutral,True
+Protein powder: The package arrived on Tuesday.,3,neutral,True
+The shoes are available in different sizes.,3,neutral,True
+Very uncomfortable to use.,1,negative,True
+I would not recommend this product.,1,negative,True
+Protein powder: I would not recommend this product.,1,negative,True
+I purchased this item last week.,3,neutral,True
+"Dumbbells: It is useful, although the instructions are confusing.",3,mixed,True
+"Decent quality, although delivery was slow.",3,mixed,True
+Kettlebell: Excellent quality and great performance.,4,positive,True
+"Fitness equipment: The product is comfortable, but the stitching is poor.",3,mixed,True
+Fitness equipment: I would not recommend this product.,1,negative,True
+"It looks good, but it is difficult to use.",3,mixed,True
+The quality is much worse than expected.,2,negative,True
+Customer service was terrible.,2,negative,True
+Resistance bands: Very pleased with this purchase.,4,positive,True
+The shoes are available in different sizes.,3,neutral,True
+Resistance bands: I am impressed with how well it performs.,4,positive,True
+"Decent quality, although delivery was slow.",3,mixed,True
+Sportswear: It does not work properly.,2,negative,True
+Gym gloves: Better than I expected.,4,positive,True
+Sports shoes: Excellent quality and great performance.,5,positive,True
+I am unhappy with this purchase.,1,negative,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+Sportswear: Awful experience. Do not buy it.,1,negative,True
+Completely disappointed with this purchase.,1,negative,True
+"Fitness equipment: It is useful, but not worth the full price.",3,mixed,True
+Yoga mat: I am unhappy with this purchase.,2,negative,True
+Poor performance and disappointing quality.,1,negative,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+"Kettlebell: It looks good, but it is difficult to use.",3,mixed,True
+I would not recommend this product.,2,negative,True
+Fitness equipment: The product comes in a cardboard box.,3,neutral,True
+Protein powder: The package arrived on Tuesday.,3,neutral,True
+"The quality is acceptable, but I expected more.",3,mixed,True
+Protein powder: It stopped working after a few uses.,1,negative,True
+The material feels cheap and weak.,2,negative,True
+Gym gloves: The instruction sheet is inside the box.,3,neutral,True
+Yoga mat: The item has a plastic handle.,3,neutral,True
+"Kettlebell: I like the features, but the battery life is disappointing.",3,mixed,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+Fantastic purchase. I would buy it again.,5,positive,True
+"Works fine, although the material could be better.",3,mixed,True
+Gym gloves: The label lists the product dimensions.,3,neutral,True
+Yoga mat: I would never buy this again.,1,negative,True
+Awful experience. Do not buy it.,1,negative,True
+"Resistance bands: The design is nice, but the quality is average.",3,mixed,True
+Sports shoes: I received the product yesterday.,3,neutral,True
+Gym gloves: It works really well.,4,positive,True
+The product has a zippered pocket.,3,neutral,True
+Resistance bands: It works really well.,4,positive,True
+Resistance bands: Very poor quality and not worth the money.,2,negative,True
+The label lists the product dimensions.,3,neutral,True
+Fitness equipment: I received the product yesterday.,3,neutral,True
+"I like the features, but the battery life is disappointing.",3,mixed,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+Protein powder: Poor performance and disappointing quality.,2,negative,True
+"Great product, no complaints.",5,positive,True
+"Fitness equipment: Great product, no complaints.",5,positive,True
+I received the product yesterday.,3,neutral,True
+The product has four adjustable settings.,3,neutral,True
+Yoga mat: This product weighs about two kilograms.,3,neutral,True
+"Sports shoes: Decent quality, although delivery was slow.",3,mixed,True
+It works really well.,4,positive,True
+Kettlebell: I love this product.,4,positive,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+Dumbbells: The product feels well made.,4,positive,True
+"It works, but it feels a little cheap.",3,mixed,True
+"Sports shoes: Decent quality, although delivery was slow.",3,mixed,True
+The item has a plastic handle.,3,neutral,True
+Yoga mat: The material feels strong and premium.,4,positive,True
+I would not recommend this product.,2,negative,True
+Definitely worth the money.,4,positive,True
+Resistance bands: This product broke after two days.,1,negative,True
+"It looks good, but it is difficult to use.",3,mixed,True
+"It looks good, but it is difficult to use.",3,mixed,True
+Sportswear: I received the product yesterday.,3,neutral,True
+Resistance bands: I purchased this item last week.,3,neutral,True
+Resistance bands: It works really well.,4,positive,True
+Sports shoes: The product has a zippered pocket.,3,neutral,True
+"Sports shoes: Delivery was fast, but the item had minor damage.",3,mixed,True
+The product has a zippered pocket.,3,neutral,True
+"Kettlebell: Delivery was fast, but the item had minor damage.",3,mixed,True
+"Resistance bands: It is useful, but not worth the full price.",3,mixed,True
+Sports shoes: There are two resistance bands in the package.,3,neutral,True
+Gym gloves: The material feels strong and premium.,4,positive,True
+"Resistance bands: Good performance, but it could be more comfortable.",3,mixed,True
+Fitness equipment: I am impressed with how well it performs.,5,positive,True
+The product is faulty and unreliable.,1,negative,True
+Definitely worth the money.,4,positive,True
+The product arrived damaged.,2,negative,True
+Fitness equipment: Very pleased with this purchase.,4,positive,True
+The instruction sheet is inside the box.,3,neutral,True
+Protein powder: Fantastic purchase. I would buy it again.,5,positive,True
+The product meets some expectations but not all.,3,mixed,True
+Resistance bands: Very poor quality and not worth the money.,1,negative,True
+Resistance bands: The product arrived damaged.,1,negative,True
+I like the design but dislike the packaging.,3,mixed,True
+The package arrived on Tuesday.,3,neutral,True
+Protein bar: I am unhappy with this purchase.,2,negative,True
+Yoga mat: Fantastic purchase. I would buy it again.,5,positive,True
+The product feels well made.,4,positive,True
+"Decent quality, although delivery was slow.",3,mixed,True
+Dumbbells: The product page lists its ingredients.,3,neutral,True
+Sports shoes: The item has a plastic handle.,3,neutral,True
+Sportswear: I love this product.,5,positive,True
+"Sports shoes: The design is nice, but the quality is average.",3,mixed,True
+Fitness equipment: The packaging was damaged and the item was broken.,1,negative,True
+Resistance bands: Fantastic purchase. I would buy it again.,4,positive,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+Sportswear: A waste of money.,2,negative,True
+"Sports shoes: Decent quality, although delivery was slow.",3,mixed,True
+Sports shoes: The material feels cheap and weak.,2,negative,True
+The box includes an instruction manual.,3,neutral,True
+Gym gloves: The product arrived damaged.,1,negative,True
+Sports shoes: The product has a zippered pocket.,3,neutral,True
+The product has four adjustable settings.,3,neutral,True
+I would recommend this to everyone.,5,positive,True
+Protein powder: The product arrived damaged.,2,negative,True
+The packaging was damaged and the item was broken.,1,negative,True
+"Sports shoes: It is useful, although the instructions are confusing.",3,mixed,True
+"Protein bar: It performs well, but the price seems unreasonable.",3,mixed,True
+Fitness equipment: Very pleased with this purchase.,5,positive,True
+Protein bar: The product meets some expectations but not all.,3,mixed,True
+A waste of money.,2,negative,True
+There are two resistance bands in the package.,3,neutral,True
+Gym gloves: The package arrived on Tuesday.,3,neutral,True
+I would not recommend this product.,2,negative,True
+Protein powder: I am satisfied with the quality.,4,positive,True
+Sportswear: This is exactly what I needed.,4,positive,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+The item is black in colour.,3,neutral,True
+Works perfectly and feels durable.,5,positive,True
+Sportswear: Really happy with this purchase.,4,positive,True
+Kettlebell: I would recommend this to everyone.,5,positive,True
+The box includes an instruction manual.,3,neutral,True
+"Dumbbells: It looks good, but it is difficult to use.",3,mixed,True
+"I like the features, but the battery life is disappointing.",3,mixed,True
+The product has four adjustable settings.,3,neutral,True
+Gym gloves: The product meets some expectations but not all.,3,mixed,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+Protein powder: I love this product.,4,positive,True
+Amazing quality for the price.,5,positive,True
+Sports shoes: Completely disappointed with this purchase.,1,negative,True
+"Protein powder: Good performance, but it could be more comfortable.",3,mixed,True
+Kettlebell: It does not work properly.,1,negative,True
+Protein bar: I would never buy this again.,1,negative,True
+I am impressed with how well it performs.,5,positive,True
+Definitely worth the money.,4,positive,True
+Kettlebell: I would recommend this to everyone.,4,positive,True
+Sports shoes: Works perfectly and feels durable.,4,positive,True
+The product has four adjustable settings.,3,neutral,True
+"Works fine, although the material could be better.",3,mixed,True
+Dumbbells: I am impressed with how well it performs.,5,positive,True
+The bottle holds one litre of water.,3,neutral,True
+Poor performance and disappointing quality.,1,negative,True
+"Some parts are excellent, while others need improvement.",3,mixed,True
+The product meets some expectations but not all.,3,mixed,True
+Dumbbells: Amazing quality for the price.,4,positive,True
+Sportswear: I am unhappy with this purchase.,1,negative,True
+Delivery was quick and the product arrived safely.,4,positive,True
+I ordered the medium size.,3,neutral,True
+"Not bad, but there is room for improvement.",3,mixed,True
+Amazing quality for the price.,4,positive,True
+I like the design but dislike the packaging.,3,mixed,True
+Very poor quality and not worth the money.,2,negative,True
+"The product works well, but customer service was poor.",3,mixed,True
+Sports shoes: Terrible quality. I regret buying this.,1,negative,True
+"The quality is acceptable, but I expected more.",3,mixed,True
+Delivery was quick and the product arrived safely.,4,positive,True
+Resistance bands: The bottle holds one litre of water.,3,neutral,True
+"Dumbbells: Not bad, but there is room for improvement.",3,mixed,True
+Yoga mat: I would never buy this again.,1,negative,True
+I like the design but dislike the packaging.,3,mixed,True
+"Gym gloves: It is useful, although the instructions are confusing.",3,mixed,True
+Protein bar: The box includes an instruction manual.,3,neutral,True
+Resistance bands: The item has a plastic handle.,3,neutral,True
+The material feels strong and premium.,5,positive,True
+It feels badly made.,2,negative,True
+Protein bar: I ordered the medium size.,3,neutral,True
+Protein powder: Very pleased with this purchase.,5,positive,True
+Protein powder: This is exactly what I needed.,4,positive,True
+Sports shoes: The product is available in three sizes.,3,neutral,True
+"Yoga mat: Not bad, but there is room for improvement.",3,mixed,True
+Protein bar: It stopped working after a few uses.,1,negative,True
+Kettlebell: The shoes are available in different sizes.,3,neutral,True
+It works really well.,4,positive,True
+This product broke after two days.,1,negative,True
+I would not recommend this product.,1,negative,True
+Dumbbells: Very uncomfortable to use.,2,negative,True
+"The product works well, but customer service was poor.",3,mixed,True
+"Kettlebell: I like the features, but the battery life is disappointing.",3,mixed,True
+The material feels strong and premium.,4,positive,True
+Yoga mat: I received the product yesterday.,3,neutral,True
+Resistance bands: The quality is good but the price is too high.,3,mixed,True
+The product comes in a cardboard box.,3,neutral,True
+"The quality is acceptable, but I expected more.",3,mixed,True
+The product comes in a cardboard box.,3,neutral,True
+Protein bar: Fantastic purchase. I would buy it again.,4,positive,True
+The material feels cheap and weak.,1,negative,True
+Sportswear: The material feels strong and premium.,5,positive,True
+Gym gloves: There are two resistance bands in the package.,3,neutral,True
+"Fitness equipment: It performs well, but the price seems unreasonable.",3,mixed,True
+Resistance bands: This product broke after two days.,1,negative,True
+Sportswear: Definitely worth the money.,5,positive,True
+This is exactly what I needed.,4,positive,True
+"Yoga mat: Great product, no complaints.",5,positive,True
+Yoga mat: Very comfortable and easy to use.,4,positive,True
+"Works fine, although the material could be better.",3,mixed,True
+The instruction sheet is inside the box.,3,neutral,True
+"Sportswear: Works fine, although the material could be better.",3,mixed,True
+Fitness equipment: The packaging was damaged and the item was broken.,1,negative,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+The product is available in three sizes.,3,neutral,True
+Resistance bands: The box includes an instruction manual.,3,neutral,True
+I would never buy this again.,2,negative,True
+Fitness equipment: The product has a zippered pocket.,3,neutral,True
+"Some parts are excellent, while others need improvement.",3,mixed,True
+"Great product, no complaints.",5,positive,True
+Resistance bands: Really happy with this purchase.,4,positive,True
+Fitness equipment: The bottle holds one litre of water.,3,neutral,True
+Fantastic purchase. I would buy it again.,5,positive,True
+Kettlebell: It stopped working after a few uses.,1,negative,True
+"The design is nice, but the quality is average.",3,mixed,True
+The product has four adjustable settings.,3,neutral,True
+I am satisfied with the quality.,4,positive,True
+Resistance bands: It stopped working after a few uses.,1,negative,True
+Yoga mat: This product broke after two days.,1,negative,True
+"Resistance bands: The product is comfortable, but the stitching is poor.",3,mixed,True
+This is exactly what I needed.,5,positive,True
+The product feels well made.,4,positive,True
+Customer service was terrible.,2,negative,True
+The product feels well made.,4,positive,True
+Sportswear: The package arrived on Tuesday.,3,neutral,True
+Sports shoes: I am unhappy with this purchase.,2,negative,True
+The product feels well made.,5,positive,True
+Protein bar: Amazing quality for the price.,5,positive,True
+Resistance bands: Amazing quality for the price.,4,positive,True
+Yoga mat: It feels badly made.,2,negative,True
+Kettlebell: The item is black in colour.,3,neutral,True
+Sports shoes: I love this product.,5,positive,True
+"Gym gloves: Decent quality, although delivery was slow.",3,mixed,True
+"Resistance bands: It is useful, but not worth the full price.",3,mixed,True
+It does not work properly.,2,negative,True
+Protein powder: The box includes an instruction manual.,3,neutral,True
+"It is useful, but not worth the full price.",3,mixed,True
+Protein bar: The product is faulty and unreliable.,1,negative,True
+Gym gloves: Very pleased with this purchase.,4,positive,True
+"Works fine, although the material could be better.",3,mixed,True
+Kettlebell: The product has four adjustable settings.,3,neutral,True
+Sportswear: Customer service was terrible.,1,negative,True
+I love this product.,4,positive,True
+Good value for money and very reliable.,5,positive,True
+I like the design but dislike the packaging.,3,mixed,True
+The label lists the product dimensions.,3,neutral,True
+The product page lists its ingredients.,3,neutral,True
+Really happy with this purchase.,5,positive,True
+Protein bar: The product has a zippered pocket.,3,neutral,True
+The product has a zippered pocket.,3,neutral,True
+Dumbbells: The product page lists its ingredients.,3,neutral,True
+Terrible quality. I regret buying this.,2,negative,True
+The box includes an instruction manual.,3,neutral,True
+Dumbbells: The label lists the product dimensions.,3,neutral,True
+This product weighs about two kilograms.,3,neutral,True
+Resistance bands: The packaging was damaged and the item was broken.,2,negative,True
+"Protein bar: It is useful, but not worth the full price.",3,mixed,True
+Very uncomfortable to use.,2,negative,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+I would not recommend this product.,2,negative,True
+Gym gloves: Excellent quality and great performance.,4,positive,True
+"The product works well, but customer service was poor.",3,mixed,True
+Poor performance and disappointing quality.,2,negative,True
+Dumbbells: Delivery was quick and the product arrived safely.,4,positive,True
+Yoga mat: The product comes in a cardboard box.,3,neutral,True
+Gym gloves: The instruction sheet is inside the box.,3,neutral,True
+Completely disappointed with this purchase.,2,negative,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+The product is available in three sizes.,3,neutral,True
+Gym gloves: Very poor quality and not worth the money.,1,negative,True
+Dumbbells: I received the product yesterday.,3,neutral,True
+Protein bar: The product is faulty and unreliable.,2,negative,True
+The bottle holds one litre of water.,3,neutral,True
+Terrible quality. I regret buying this.,1,negative,True
+"Protein powder: The quality is acceptable, but I expected more.",3,mixed,True
+Resistance bands: It works really well.,5,positive,True
+"Great product, no complaints.",5,positive,True
+Amazing quality for the price.,5,positive,True
+"Works fine, although the material could be better.",3,mixed,True
+"Sportswear: Not bad, but there is room for improvement.",3,mixed,True
+This product weighs about two kilograms.,3,neutral,True
+The product page lists its ingredients.,3,neutral,True
+"The design is nice, but the quality is average.",3,mixed,True
+The product feels well made.,5,positive,True
+"Not bad, but there is room for improvement.",3,mixed,True
+The quality is much worse than expected.,2,negative,True
+The product page lists its ingredients.,3,neutral,True
+"Not bad, but there is room for improvement.",3,mixed,True
+The package includes a charging cable.,3,neutral,True
+The quality is much worse than expected.,2,negative,True
+The product is available in three sizes.,3,neutral,True
+The product meets some expectations but not all.,3,mixed,True
+Protein bar: I purchased this item last week.,3,neutral,True
+"Great product, no complaints.",4,positive,True
+Better than I expected.,5,positive,True
+"Sports shoes: It looks good, but it is difficult to use.",3,mixed,True
+Sportswear: The item is black in colour.,3,neutral,True
+Kettlebell: The instruction sheet is inside the box.,3,neutral,True
+"Dumbbells: Not bad, but there is room for improvement.",3,mixed,True
+"Not bad, but there is room for improvement.",3,mixed,True
+The product has four adjustable settings.,3,neutral,True
+"It works, but it feels a little cheap.",3,mixed,True
+Gym gloves: The product feels well made.,4,positive,True
+Protein bar: Better than I expected.,4,positive,True
+"I like the features, but the battery life is disappointing.",3,mixed,True
+Kettlebell: Good value for money and very reliable.,5,positive,True
+Protein bar: The product feels well made.,5,positive,True
+Very uncomfortable to use.,2,negative,True
+Protein powder: Works perfectly and feels durable.,4,positive,True
+Resistance bands: The product comes in a cardboard box.,3,neutral,True
+"Protein powder: It is useful, but not worth the full price.",3,mixed,True
+Dumbbells: The product page lists its ingredients.,3,neutral,True
+Protein bar: The package includes a charging cable.,3,neutral,True
+I am unhappy with this purchase.,1,negative,True
+Yoga mat: The product feels well made.,4,positive,True
+Better than I expected.,5,positive,True
+I would not recommend this product.,2,negative,True
+I purchased this item last week.,3,neutral,True
+"Yoga mat: It performs well, but the price seems unreasonable.",3,mixed,True
+Fitness equipment: Awful experience. Do not buy it.,2,negative,True
+The product meets some expectations but not all.,3,mixed,True
+"Fitness equipment: The product works well, but customer service was poor.",3,mixed,True
+"Kettlebell: Delivery was fast, but the item had minor damage.",3,mixed,True
+It does not work properly.,1,negative,True
+Better than I expected.,4,positive,True
+Customer service was terrible.,2,negative,True
+This product weighs about two kilograms.,3,neutral,True
+"Protein bar: It performs well, but the price seems unreasonable.",3,mixed,True
+Poor performance and disappointing quality.,1,negative,True
+The product arrived damaged.,1,negative,True
+Kettlebell: I would recommend this to everyone.,5,positive,True
+Kettlebell: The label lists the product dimensions.,3,neutral,True
+Yoga mat: Really happy with this purchase.,5,positive,True
+Dumbbells: It feels badly made.,1,negative,True
+It stopped working after a few uses.,1,negative,True
+Very pleased with this purchase.,4,positive,True
+Fitness equipment: I ordered the medium size.,3,neutral,True
+"Yoga mat: The product is comfortable, but the stitching is poor.",3,mixed,True
+Really happy with this purchase.,4,positive,True
+Dumbbells: I received the product yesterday.,3,neutral,True
+Terrible quality. I regret buying this.,1,negative,True
+I would never buy this again.,2,negative,True
+Resistance bands: The material feels cheap and weak.,1,negative,True
+Protein bar: The shoes are available in different sizes.,3,neutral,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+The material feels strong and premium.,5,positive,True
+Yoga mat: Very uncomfortable to use.,2,negative,True
+Sportswear: Amazing quality for the price.,5,positive,True
+Resistance bands: The product is available in three sizes.,3,neutral,True
+Sports shoes: Poor performance and disappointing quality.,2,negative,True
+Kettlebell: The bottle holds one litre of water.,3,neutral,True
+The product page lists its ingredients.,3,neutral,True
+"Kettlebell: It is useful, but not worth the full price.",3,mixed,True
+This product broke after two days.,1,negative,True
+The product has four adjustable settings.,3,neutral,True
+The quality is much worse than expected.,2,negative,True
+I am unhappy with this purchase.,2,negative,True
+Awful experience. Do not buy it.,2,negative,True
+Fitness equipment: The product comes in a cardboard box.,3,neutral,True
+The product is available in three sizes.,3,neutral,True
+"Yoga mat: It is useful, but not worth the full price.",3,mixed,True
+I am satisfied with the quality.,5,positive,True
+The package includes a charging cable.,3,neutral,True
+Amazing quality for the price.,4,positive,True
+Dumbbells: The box includes an instruction manual.,3,neutral,True
+The product comes in a cardboard box.,3,neutral,True
+The product comes in a cardboard box.,3,neutral,True
+Sportswear: I am satisfied with the quality.,4,positive,True
+"Dumbbells: Great product, no complaints.",4,positive,True
+The product comes in a cardboard box.,3,neutral,True
+"Gym gloves: It works, but it feels a little cheap.",3,mixed,True
+I like the design but dislike the packaging.,3,mixed,True
+Completely disappointed with this purchase.,1,negative,True
+Sportswear: Definitely worth the money.,5,positive,True
+"Fitness equipment: Decent quality, although delivery was slow.",3,mixed,True
+"I like the features, but the battery life is disappointing.",3,mixed,True
+"Sportswear: Great product, no complaints.",4,positive,True
+Sportswear: The package arrived on Tuesday.,3,neutral,True
+"The material is strong, but the design is uncomfortable.",3,mixed,True
+The packaging was damaged and the item was broken.,2,negative,True
+"Dumbbells: The product is comfortable, but the stitching is poor.",3,mixed,True
+Protein powder: It feels badly made.,2,negative,True
+"Some parts are excellent, while others need improvement.",3,mixed,True
+Protein bar: Very comfortable and easy to use.,5,positive,True
+Very uncomfortable to use.,2,negative,True
+The bottle holds one litre of water.,3,neutral,True
+"Resistance bands: It works, but it feels a little cheap.",3,mixed,True
+"Sportswear: The quality is acceptable, but I expected more.",3,mixed,True
+Delivery was quick and the product arrived safely.,4,positive,True
+Very poor quality and not worth the money.,2,negative,True
+It feels badly made.,2,negative,True
+Gym gloves: It stopped working after a few uses.,2,negative,True
+"Kettlebell: Great product, no complaints.",5,positive,True
+Customer service was terrible.,1,negative,True
+The shoes are available in different sizes.,3,neutral,True
+I purchased this item last week.,3,neutral,True
+Protein bar: Very poor quality and not worth the money.,1,negative,True
+The quality is good but the price is too high.,3,mixed,True
+"Decent quality, although delivery was slow.",3,mixed,True
+Works perfectly and feels durable.,5,positive,True
+This product weighs about two kilograms.,3,neutral,True
+The product is available in three sizes.,3,neutral,True
+Gym gloves: The product has four adjustable settings.,3,neutral,True
+Sportswear: It does not work properly.,2,negative,True
+Fitness equipment: The product page lists its ingredients.,3,neutral,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+I would recommend this to everyone.,5,positive,True
+Kettlebell: The product has four adjustable settings.,3,neutral,True
+Yoga mat: The product comes in a cardboard box.,3,neutral,True
+Resistance bands: The box includes an instruction manual.,3,neutral,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+Fantastic purchase. I would buy it again.,4,positive,True
+"It is useful, but not worth the full price.",3,mixed,True
+Kettlebell: Customer service was terrible.,1,negative,True
+Kettlebell: The product is faulty and unreliable.,2,negative,True
+Amazing quality for the price.,4,positive,True
+The shoes are available in different sizes.,3,neutral,True
+I am satisfied with the quality.,5,positive,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+Kettlebell: It stopped working after a few uses.,2,negative,True
+"It is useful, although the instructions are confusing.",3,mixed,True
+Awful experience. Do not buy it.,1,negative,True
+Protein bar: I am unhappy with this purchase.,2,negative,True
+The item has a plastic handle.,3,neutral,True
+This is exactly what I needed.,5,positive,True
+The product has four adjustable settings.,3,neutral,True
+Fitness equipment: Poor performance and disappointing quality.,2,negative,True
+Dumbbells: It stopped working after a few uses.,1,negative,True
+I am impressed with how well it performs.,4,positive,True
+"Kettlebell: It performs well, but the price seems unreasonable.",3,mixed,True
+Gym gloves: Poor performance and disappointing quality.,2,negative,True
+Completely disappointed with this purchase.,2,negative,True
+Protein bar: The material feels cheap and weak.,2,negative,True
+Resistance bands: I purchased this item last week.,3,neutral,True
+"I like the features, but the battery life is disappointing.",3,mixed,True
+The material feels strong and premium.,4,positive,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+"Yoga mat: The product is comfortable, but the stitching is poor.",3,mixed,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+I am unhappy with this purchase.,1,negative,True
+The shoes are available in different sizes.,3,neutral,True
+"Yoga mat: Not bad, but there is room for improvement.",3,mixed,True
+"It is useful, but not worth the full price.",3,mixed,True
+Protein bar: This is exactly what I needed.,5,positive,True
+The packaging was damaged and the item was broken.,1,negative,True
+"It is useful, but not worth the full price.",3,mixed,True
+Protein powder: The package contains one item.,3,neutral,True
+I am unhappy with this purchase.,1,negative,True
+Kettlebell: The product is available in three sizes.,3,neutral,True
+"Resistance bands: It works, but it feels a little cheap.",3,mixed,True
+The product is faulty and unreliable.,2,negative,True
+"Protein bar: The material is strong, but the design is uncomfortable.",3,mixed,True
+"It is useful, although the instructions are confusing.",3,mixed,True
+I ordered the medium size.,3,neutral,True
+This product broke after two days.,2,negative,True
+I am impressed with how well it performs.,5,positive,True
+Protein powder: Poor performance and disappointing quality.,1,negative,True
+Protein bar: Very uncomfortable to use.,2,negative,True
+Resistance bands: It feels badly made.,2,negative,True
+Kettlebell: The label lists the product dimensions.,3,neutral,True
+"Protein powder: Great product, no complaints.",4,positive,True
+Resistance bands: The shoes are available in different sizes.,3,neutral,True
+Gym gloves: Good value for money and very reliable.,4,positive,True
+"Fitness equipment: Good performance, but it could be more comfortable.",3,mixed,True
+Yoga mat: I like the design but dislike the packaging.,3,mixed,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+Sportswear: I am satisfied with the quality.,5,positive,True
+Sportswear: Good value for money and very reliable.,4,positive,True
+I would not recommend this product.,2,negative,True
+Amazing quality for the price.,5,positive,True
+The shoes are available in different sizes.,3,neutral,True
+"Kettlebell: Delivery was fast, but the item had minor damage.",3,mixed,True
+Really happy with this purchase.,4,positive,True
+Dumbbells: The material feels cheap and weak.,2,negative,True
+Yoga mat: The bottle holds one litre of water.,3,neutral,True
+"The quality is acceptable, but I expected more.",3,mixed,True
+"Gym gloves: It is useful, although the instructions are confusing.",3,mixed,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+The package arrived on Tuesday.,3,neutral,True
+Protein bar: Awful experience. Do not buy it.,1,negative,True
+Dumbbells: Delivery was quick and the product arrived safely.,4,positive,True
+"Sports shoes: It is useful, but not worth the full price.",3,mixed,True
+It feels badly made.,2,negative,True
+Really happy with this purchase.,4,positive,True
+It does not work properly.,1,negative,True
+Very poor quality and not worth the money.,1,negative,True
+"Kettlebell: The quality is acceptable, but I expected more.",3,mixed,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+"Works fine, although the material could be better.",3,mixed,True
+The material feels strong and premium.,4,positive,True
+Sports shoes: The material feels strong and premium.,5,positive,True
+The product arrived damaged.,2,negative,True
+"It looks good, but it is difficult to use.",3,mixed,True
+Yoga mat: I ordered the medium size.,3,neutral,True
+Poor performance and disappointing quality.,2,negative,True
+Fitness equipment: The product meets some expectations but not all.,3,mixed,True
+Amazing quality for the price.,4,positive,True
+The package arrived on Tuesday.,3,neutral,True
+"Protein powder: Decent quality, although delivery was slow.",3,mixed,True
+Fantastic purchase. I would buy it again.,4,positive,True
+This is exactly what I needed.,4,positive,True
+Definitely worth the money.,4,positive,True
+"Sportswear: The product works well, but customer service was poor.",3,mixed,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+The product is available in three sizes.,3,neutral,True
+Kettlebell: Fantastic purchase. I would buy it again.,5,positive,True
+Sports shoes: The package includes a charging cable.,3,neutral,True
+I received the product yesterday.,3,neutral,True
+Resistance bands: The product is available in three sizes.,3,neutral,True
+"Protein bar: Works fine, although the material could be better.",3,mixed,True
+Fitness equipment: Fantastic purchase. I would buy it again.,4,positive,True
+The quality is good but the price is too high.,3,mixed,True
+Delivery was quick and the product arrived safely.,5,positive,True
+I am satisfied with the quality.,5,positive,True
+The label lists the product dimensions.,3,neutral,True
+Protein bar: Works perfectly and feels durable.,5,positive,True
+Sports shoes: I am satisfied with the quality.,5,positive,True
+The packaging was damaged and the item was broken.,1,negative,True
+Very comfortable and easy to use.,5,positive,True
+I would never buy this again.,1,negative,True
+Kettlebell: I would recommend this to everyone.,5,positive,True
+This product broke after two days.,2,negative,True
+Sportswear: Customer service was terrible.,1,negative,True
+Better than I expected.,5,positive,True
+Sports shoes: I am satisfied with the quality.,5,positive,True
+"Gym gloves: Decent quality, although delivery was slow.",3,mixed,True
+The quality is good but the price is too high.,3,mixed,True
+I love this product.,5,positive,True
+Better than I expected.,4,positive,True
+Sportswear: The product comes in a cardboard box.,3,neutral,True
+It feels badly made.,2,negative,True
+Protein bar: The instruction sheet is inside the box.,3,neutral,True
+"Gym gloves: Delivery was fast, but the item had minor damage.",3,mixed,True
+Protein bar: The quality is much worse than expected.,1,negative,True
+The product feels well made.,5,positive,True
+The product comes in a cardboard box.,3,neutral,True
+"Not bad, but there is room for improvement.",3,mixed,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+Sportswear: The product page lists its ingredients.,3,neutral,True
+I would recommend this to everyone.,5,positive,True
+Protein powder: It stopped working after a few uses.,2,negative,True
+The material feels strong and premium.,5,positive,True
+Protein powder: Excellent quality and great performance.,5,positive,True
+I would never buy this again.,1,negative,True
+This product weighs about two kilograms.,3,neutral,True
+"Dumbbells: Not bad, but there is room for improvement.",3,mixed,True
+"Yoga mat: It is useful, but not worth the full price.",3,mixed,True
+Dumbbells: I would not recommend this product.,1,negative,True
+Protein powder: Definitely worth the money.,4,positive,True
+The product has a zippered pocket.,3,neutral,True
+Fantastic purchase. I would buy it again.,4,positive,True
+Resistance bands: Really happy with this purchase.,4,positive,True
+"Kettlebell: It is useful, although the instructions are confusing.",3,mixed,True
+The package contains one item.,3,neutral,True
+"It works, but it feels a little cheap.",3,mixed,True
+Delivery was quick and the product arrived safely.,5,positive,True
+I am impressed with how well it performs.,4,positive,True
+The instruction sheet is inside the box.,3,neutral,True
+Protein bar: I would never buy this again.,2,negative,True
+Resistance bands: I purchased this item last week.,3,neutral,True
+"It works, but it feels a little cheap.",3,mixed,True
+The quality is much worse than expected.,1,negative,True
+Fitness equipment: Customer service was terrible.,2,negative,True
+Very comfortable and easy to use.,5,positive,True
+Poor performance and disappointing quality.,2,negative,True
+I am unhappy with this purchase.,1,negative,True
+I am satisfied with the quality.,4,positive,True
+I am satisfied with the quality.,5,positive,True
+Sports shoes: I am impressed with how well it performs.,4,positive,True
+Kettlebell: There are two resistance bands in the package.,3,neutral,True
+"Sports shoes: It looks good, but it is difficult to use.",3,mixed,True
+Dumbbells: The packaging was damaged and the item was broken.,1,negative,True
+Yoga mat: The product is faulty and unreliable.,2,negative,True
+"The product works well, but customer service was poor.",3,mixed,True
+Sports shoes: Definitely worth the money.,5,positive,True
+Fitness equipment: Awful experience. Do not buy it.,2,negative,True
+The material feels strong and premium.,5,positive,True
+The product meets some expectations but not all.,3,mixed,True
+"Decent quality, although delivery was slow.",3,mixed,True
+Sports shoes: It stopped working after a few uses.,2,negative,True
+Customer service was terrible.,1,negative,True
+I like the design but dislike the packaging.,3,mixed,True
+The quality is good but the price is too high.,3,mixed,True
+The product meets some expectations but not all.,3,mixed,True
+Kettlebell: The shoes are available in different sizes.,3,neutral,True
+"Yoga mat: Works fine, although the material could be better.",3,mixed,True
+Resistance bands: I would not recommend this product.,1,negative,True
+Protein bar: The shoes are available in different sizes.,3,neutral,True
+Sports shoes: The product is available in three sizes.,3,neutral,True
+This product broke after two days.,2,negative,True
+Gym gloves: Better than I expected.,5,positive,True
+It stopped working after a few uses.,2,negative,True
+The material feels strong and premium.,4,positive,True
+"Works fine, although the material could be better.",3,mixed,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+Dumbbells: The material feels strong and premium.,5,positive,True
+There are two resistance bands in the package.,3,neutral,True
+Protein powder: Good value for money and very reliable.,5,positive,True
+Yoga mat: The product is available in three sizes.,3,neutral,True
+Resistance bands: The box includes an instruction manual.,3,neutral,True
+"Sports shoes: The quality is acceptable, but I expected more.",3,mixed,True
+"Yoga mat: The quality is acceptable, but I expected more.",3,mixed,True
+Protein bar: The packaging was damaged and the item was broken.,2,negative,True
+Very poor quality and not worth the money.,2,negative,True
+The product has a zippered pocket.,3,neutral,True
+This product weighs about two kilograms.,3,neutral,True
+"Yoga mat: Works fine, although the material could be better.",3,mixed,True
+"Yoga mat: It is useful, but not worth the full price.",3,mixed,True
+Gym gloves: I would not recommend this product.,2,negative,True
+"Protein powder: Some parts are excellent, while others need improvement.",3,mixed,True
+Protein bar: Good value for money and very reliable.,5,positive,True
+The packaging was damaged and the item was broken.,2,negative,True
+The package contains one item.,3,neutral,True
+Sportswear: I would not recommend this product.,2,negative,True
+Resistance bands: It feels badly made.,1,negative,True
+Sportswear: Amazing quality for the price.,4,positive,True
+Yoga mat: Poor performance and disappointing quality.,1,negative,True
+Really happy with this purchase.,4,positive,True
+Kettlebell: I am satisfied with the quality.,4,positive,True
+"Protein bar: It performs well, but the price seems unreasonable.",3,mixed,True
+This product broke after two days.,2,negative,True
+Protein bar: Very poor quality and not worth the money.,2,negative,True
+The product arrived damaged.,1,negative,True
+The shoes are available in different sizes.,3,neutral,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+"Sportswear: The product is comfortable, but the stitching is poor.",3,mixed,True
+"The material is strong, but the design is uncomfortable.",3,mixed,True
+Sports shoes: Better than I expected.,5,positive,True
+The package contains one item.,3,neutral,True
+Awful experience. Do not buy it.,2,negative,True
+The quality is much worse than expected.,2,negative,True
+Sportswear: The material feels cheap and weak.,1,negative,True
+Sports shoes: The quality is much worse than expected.,2,negative,True
+Sports shoes: The quality is good but the price is too high.,3,mixed,True
+"Decent quality, although delivery was slow.",3,mixed,True
+Fitness equipment: The product comes in a cardboard box.,3,neutral,True
+Protein powder: I am satisfied with the quality.,5,positive,True
+Sports shoes: Delivery was quick and the product arrived safely.,4,positive,True
+"Sports shoes: The product is comfortable, but the stitching is poor.",3,mixed,True
+Dumbbells: The material feels strong and premium.,5,positive,True
+"Sports shoes: The design is nice, but the quality is average.",3,mixed,True
+Gym gloves: Terrible quality. I regret buying this.,1,negative,True
+"Not bad, but there is room for improvement.",3,mixed,True
+I am satisfied with the quality.,5,positive,True
+Fitness equipment: Very pleased with this purchase.,4,positive,True
+Sportswear: I would never buy this again.,1,negative,True
+"Sportswear: It performs well, but the price seems unreasonable.",3,mixed,True
+The product feels well made.,4,positive,True
+"Resistance bands: The design is nice, but the quality is average.",3,mixed,True
+The shoes are available in different sizes.,3,neutral,True
+"Sportswear: Works fine, although the material could be better.",3,mixed,True
+Gym gloves: I would not recommend this product.,1,negative,True
+Definitely worth the money.,4,positive,True
+Works perfectly and feels durable.,4,positive,True
+The product is available in three sizes.,3,neutral,True
+"Gym gloves: Great product, no complaints.",5,positive,True
+"The quality is acceptable, but I expected more.",3,mixed,True
+"Some parts are excellent, while others need improvement.",3,mixed,True
+Fitness equipment: This product weighs about two kilograms.,3,neutral,True
+Gym gloves: The package includes a charging cable.,3,neutral,True
+"Dumbbells: It works, but it feels a little cheap.",3,mixed,True
+I am satisfied with the quality.,5,positive,True
+Yoga mat: I would not recommend this product.,1,negative,True
+Protein powder: The material feels cheap and weak.,2,negative,True
+Protein bar: A waste of money.,1,negative,True
+Fitness equipment: The package contains one item.,3,neutral,True
+I would recommend this to everyone.,5,positive,True
+Sportswear: Awful experience. Do not buy it.,1,negative,True
+"Great product, no complaints.",4,positive,True
+Protein bar: The quality is much worse than expected.,2,negative,True
+"The design is nice, but the quality is average.",3,mixed,True
+Works perfectly and feels durable.,4,positive,True
+Gym gloves: Excellent quality and great performance.,4,positive,True
+I am satisfied with the quality.,4,positive,True
+I would not recommend this product.,2,negative,True
+Sports shoes: I am satisfied with the quality.,4,positive,True
+Fantastic purchase. I would buy it again.,4,positive,True
+The item is black in colour.,3,neutral,True
+Resistance bands: There are two resistance bands in the package.,3,neutral,True
+Sportswear: Works perfectly and feels durable.,5,positive,True
+I love this product.,5,positive,True
+Better than I expected.,5,positive,True
+Kettlebell: The bottle holds one litre of water.,3,neutral,True
+Protein powder: There are two resistance bands in the package.,3,neutral,True
+It does not work properly.,1,negative,True
+Poor performance and disappointing quality.,2,negative,True
+The product comes in a cardboard box.,3,neutral,True
+Sportswear: This product broke after two days.,1,negative,True
+Resistance bands: The package arrived on Tuesday.,3,neutral,True
+The material feels cheap and weak.,2,negative,True
+Sportswear: Completely disappointed with this purchase.,2,negative,True
+"It is useful, but not worth the full price.",3,mixed,True
+"Yoga mat: Good performance, but it could be more comfortable.",3,mixed,True
+This product broke after two days.,2,negative,True
+It does not work properly.,2,negative,True
+The label lists the product dimensions.,3,neutral,True
+The product meets some expectations but not all.,3,mixed,True
+Poor performance and disappointing quality.,1,negative,True
+This product weighs about two kilograms.,3,neutral,True
+Yoga mat: I like the design but dislike the packaging.,3,mixed,True
+Kettlebell: The product has four adjustable settings.,3,neutral,True
+Very pleased with this purchase.,4,positive,True
+Definitely worth the money.,5,positive,True
+It works really well.,5,positive,True
+The item is black in colour.,3,neutral,True
+Sportswear: The label lists the product dimensions.,3,neutral,True
+Fitness equipment: I am impressed with how well it performs.,4,positive,True
+Fitness equipment: It stopped working after a few uses.,1,negative,True
+"Some parts are excellent, while others need improvement.",3,mixed,True
+Protein bar: The shoes are available in different sizes.,3,neutral,True
+This product weighs about two kilograms.,3,neutral,True
+"Sportswear: Decent quality, although delivery was slow.",3,mixed,True
+The product is faulty and unreliable.,1,negative,True
+I would recommend this to everyone.,4,positive,True
+I am satisfied with the quality.,5,positive,True
+The package contains one item.,3,neutral,True
+Really happy with this purchase.,5,positive,True
+Gym gloves: The package includes a charging cable.,3,neutral,True
+"Protein powder: It is useful, but not worth the full price.",3,mixed,True
+Fitness equipment: The product is faulty and unreliable.,1,negative,True
+"Sportswear: Some parts are excellent, while others need improvement.",3,mixed,True
+Fitness equipment: The product arrived damaged.,2,negative,True
+Dumbbells: The quality is good but the price is too high.,3,mixed,True
+Protein bar: This product broke after two days.,2,negative,True
+The product is faulty and unreliable.,1,negative,True
+Kettlebell: The package includes a charging cable.,3,neutral,True
+"Protein powder: The material is strong, but the design is uncomfortable.",3,mixed,True
+It stopped working after a few uses.,1,negative,True
+The box includes an instruction manual.,3,neutral,True
+Gym gloves: Works perfectly and feels durable.,5,positive,True
+The product page lists its ingredients.,3,neutral,True
+"Sportswear: It is useful, but not worth the full price.",3,mixed,True
+Resistance bands: Delivery was quick and the product arrived safely.,4,positive,True
+Gym gloves: The product is available in three sizes.,3,neutral,True
+Dumbbells: The product page lists its ingredients.,3,neutral,True
+Protein powder: The quality is much worse than expected.,1,negative,True
+The package contains one item.,3,neutral,True
+"Kettlebell: Great product, no complaints.",4,positive,True
+Fantastic purchase. I would buy it again.,5,positive,True
+The product has a zippered pocket.,3,neutral,True
+Delivery was quick and the product arrived safely.,5,positive,True
+The item is black in colour.,3,neutral,True
+"Yoga mat: Delivery was fast, but the item had minor damage.",3,mixed,True
+"It looks good, but it is difficult to use.",3,mixed,True
+"Sports shoes: The product works well, but customer service was poor.",3,mixed,True
+The item has a plastic handle.,3,neutral,True
+Sports shoes: A waste of money.,1,negative,True
+It feels badly made.,2,negative,True
+"Not bad, but there is room for improvement.",3,mixed,True
+Sports shoes: I purchased this item last week.,3,neutral,True
+"Yoga mat: It works, but it feels a little cheap.",3,mixed,True
+"Sports shoes: The design is nice, but the quality is average.",3,mixed,True
+Awful experience. Do not buy it.,1,negative,True
+Better than I expected.,4,positive,True
+The box includes an instruction manual.,3,neutral,True
+Sports shoes: Good value for money and very reliable.,5,positive,True
+I love this product.,4,positive,True
+The material feels cheap and weak.,1,negative,True
+I would recommend this to everyone.,4,positive,True
+I would never buy this again.,2,negative,True
+"Resistance bands: Works fine, although the material could be better.",3,mixed,True
+The quality is good but the price is too high.,3,mixed,True
+The packaging was damaged and the item was broken.,1,negative,True
+The product meets some expectations but not all.,3,mixed,True
+The item has a plastic handle.,3,neutral,True
+This product weighs about two kilograms.,3,neutral,True
+I ordered the medium size.,3,neutral,True
+Sportswear: The item is black in colour.,3,neutral,True
+"Some parts are excellent, while others need improvement.",3,mixed,True
+"The material is strong, but the design is uncomfortable.",3,mixed,True
+Sports shoes: Very pleased with this purchase.,5,positive,True
+"Gym gloves: Good performance, but it could be more comfortable.",3,mixed,True
+Sports shoes: This product weighs about two kilograms.,3,neutral,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+Protein bar: Definitely worth the money.,5,positive,True
+The product is faulty and unreliable.,1,negative,True
+Yoga mat: The package arrived on Tuesday.,3,neutral,True
+Dumbbells: Poor performance and disappointing quality.,2,negative,True
+It stopped working after a few uses.,1,negative,True
+It stopped working after a few uses.,1,negative,True
+Fitness equipment: I love this product.,4,positive,True
+I purchased this item last week.,3,neutral,True
+The material feels cheap and weak.,2,negative,True
+The material feels cheap and weak.,2,negative,True
+The package arrived on Tuesday.,3,neutral,True
+The quality is much worse than expected.,1,negative,True
+"Sports shoes: I like the features, but the battery life is disappointing.",3,mixed,True
+"Resistance bands: It is useful, although the instructions are confusing.",3,mixed,True
+The packaging was damaged and the item was broken.,1,negative,True
+Dumbbells: The product feels well made.,4,positive,True
+Kettlebell: Very comfortable and easy to use.,5,positive,True
+"Protein powder: It is useful, but not worth the full price.",3,mixed,True
+Gym gloves: It stopped working after a few uses.,1,negative,True
+Protein bar: The product meets some expectations but not all.,3,mixed,True
+"Fitness equipment: Great product, no complaints.",4,positive,True
+Sports shoes: The product is faulty and unreliable.,2,negative,True
+"Kettlebell: Decent quality, although delivery was slow.",3,mixed,True
+Dumbbells: The package contains one item.,3,neutral,True
+There are two resistance bands in the package.,3,neutral,True
+"Protein powder: Great product, no complaints.",5,positive,True
+Fitness equipment: The bottle holds one litre of water.,3,neutral,True
+I purchased this item last week.,3,neutral,True
+I purchased this item last week.,3,neutral,True
+"Sports shoes: Delivery was fast, but the item had minor damage.",3,mixed,True
+"Kettlebell: It works, but it feels a little cheap.",3,mixed,True
+"Resistance bands: Not bad, but there is room for improvement.",3,mixed,True
+"The design is nice, but the quality is average.",3,mixed,True
+Sports shoes: Very poor quality and not worth the money.,2,negative,True
+Sports shoes: The product page lists its ingredients.,3,neutral,True
+Dumbbells: Terrible quality. I regret buying this.,2,negative,True
+The package contains one item.,3,neutral,True
+Works perfectly and feels durable.,5,positive,True
+Yoga mat: Customer service was terrible.,2,negative,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+Yoga mat: I would recommend this to everyone.,4,positive,True
+I am unhappy with this purchase.,2,negative,True
+Protein bar: I am unhappy with this purchase.,2,negative,True
+"Sportswear: Works fine, although the material could be better.",3,mixed,True
+Kettlebell: There are two resistance bands in the package.,3,neutral,True
+"Yoga mat: The quality is acceptable, but I expected more.",3,mixed,True
+This product broke after two days.,2,negative,True
+"Yoga mat: Delivery was fast, but the item had minor damage.",3,mixed,True
+Kettlebell: Definitely worth the money.,5,positive,True
+Works perfectly and feels durable.,4,positive,True
+The product is faulty and unreliable.,2,negative,True
+The instruction sheet is inside the box.,3,neutral,True
+Kettlebell: There are two resistance bands in the package.,3,neutral,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+"The product works well, but customer service was poor.",3,mixed,True
+Protein powder: This product weighs about two kilograms.,3,neutral,True
+"The quality is acceptable, but I expected more.",3,mixed,True
+Sports shoes: Good value for money and very reliable.,5,positive,True
+I am satisfied with the quality.,4,positive,True
+Sports shoes: I purchased this item last week.,3,neutral,True
+Dumbbells: The bottle holds one litre of water.,3,neutral,True
+Kettlebell: The instruction sheet is inside the box.,3,neutral,True
+The product is available in three sizes.,3,neutral,True
+Delivery was quick and the product arrived safely.,5,positive,True
+Dumbbells: I love this product.,5,positive,True
+"Sportswear: Delivery was fast, but the item had minor damage.",3,mixed,True
+"Protein powder: It is useful, although the instructions are confusing.",3,mixed,True
+Protein bar: The material feels strong and premium.,4,positive,True
+"Kettlebell: It looks good, but it is difficult to use.",3,mixed,True
+The shoes are available in different sizes.,3,neutral,True
+I would not recommend this product.,2,negative,True
+"Great product, no complaints.",5,positive,True
+Kettlebell: The item has a plastic handle.,3,neutral,True
+Gym gloves: Delivery was quick and the product arrived safely.,5,positive,True
+Fitness equipment: I ordered the medium size.,3,neutral,True
+"Dumbbells: Decent quality, although delivery was slow.",3,mixed,True
+The shoes are available in different sizes.,3,neutral,True
+Resistance bands: I am unhappy with this purchase.,1,negative,True
+Sportswear: The product has a zippered pocket.,3,neutral,True
+Dumbbells: Amazing quality for the price.,5,positive,True
+Fitness equipment: Definitely worth the money.,5,positive,True
+Sports shoes: I am satisfied with the quality.,4,positive,True
+Very poor quality and not worth the money.,1,negative,True
+Sportswear: The bottle holds one litre of water.,3,neutral,True
+Fitness equipment: The instruction sheet is inside the box.,3,neutral,True
+Resistance bands: It does not work properly.,1,negative,True
+"Protein powder: It performs well, but the price seems unreasonable.",3,mixed,True
+"Yoga mat: Works fine, although the material could be better.",3,mixed,True
+The product arrived damaged.,1,negative,True
+Very poor quality and not worth the money.,2,negative,True
+I would recommend this to everyone.,5,positive,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+Sportswear: The product feels well made.,5,positive,True
+I am unhappy with this purchase.,1,negative,True
+The package arrived on Tuesday.,3,neutral,True
+"Protein bar: The product is comfortable, but the stitching is poor.",3,mixed,True
+Dumbbells: The product page lists its ingredients.,3,neutral,True
+Fitness equipment: The package contains one item.,3,neutral,True
+"Protein powder: Decent quality, although delivery was slow.",3,mixed,True
+Protein bar: Poor performance and disappointing quality.,2,negative,True
+Protein bar: Customer service was terrible.,1,negative,True
+Protein powder: I like the design but dislike the packaging.,3,mixed,True
+I am impressed with how well it performs.,4,positive,True
+Excellent quality and great performance.,4,positive,True
+Definitely worth the money.,4,positive,True
+Gym gloves: I purchased this item last week.,3,neutral,True
+Fitness equipment: I am satisfied with the quality.,5,positive,True
+Poor performance and disappointing quality.,1,negative,True
+"The design is nice, but the quality is average.",3,mixed,True
+"The product works well, but customer service was poor.",3,mixed,True
+Amazing quality for the price.,4,positive,True
+Gym gloves: Completely disappointed with this purchase.,2,negative,True
+Resistance bands: Customer service was terrible.,2,negative,True
+"Sportswear: The product is comfortable, but the stitching is poor.",3,mixed,True
+Fitness equipment: Good value for money and very reliable.,4,positive,True
+"Dumbbells: Good performance, but it could be more comfortable.",3,mixed,True
+Sports shoes: Amazing quality for the price.,4,positive,True
+Dumbbells: The item has a plastic handle.,3,neutral,True
+Customer service was terrible.,2,negative,True
+I purchased this item last week.,3,neutral,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+I love this product.,4,positive,True
+"Gym gloves: Some parts are excellent, while others need improvement.",3,mixed,True
+Kettlebell: I received the product yesterday.,3,neutral,True
+The box includes an instruction manual.,3,neutral,True
+Gym gloves: The package arrived on Tuesday.,3,neutral,True
+Dumbbells: The packaging was damaged and the item was broken.,2,negative,True
+Gym gloves: Really happy with this purchase.,5,positive,True
+A waste of money.,1,negative,True
+The product has four adjustable settings.,3,neutral,True
+A waste of money.,1,negative,True
+Poor performance and disappointing quality.,2,negative,True
+The product arrived damaged.,1,negative,True
+"The design is nice, but the quality is average.",3,mixed,True
+The box includes an instruction manual.,3,neutral,True
+Protein powder: Customer service was terrible.,1,negative,True
+The instruction sheet is inside the box.,3,neutral,True
+Good value for money and very reliable.,4,positive,True
+Kettlebell: The label lists the product dimensions.,3,neutral,True
+Kettlebell: I ordered the medium size.,3,neutral,True
+"Kettlebell: Good performance, but it could be more comfortable.",3,mixed,True
+"Resistance bands: Great product, no complaints.",5,positive,True
+Very pleased with this purchase.,5,positive,True
+"The product works well, but customer service was poor.",3,mixed,True
+Fantastic purchase. I would buy it again.,5,positive,True
+Sports shoes: I am impressed with how well it performs.,4,positive,True
+Customer service was terrible.,1,negative,True
+Fitness equipment: The product feels well made.,4,positive,True
+I purchased this item last week.,3,neutral,True
+Protein bar: I like the design but dislike the packaging.,3,mixed,True
+Resistance bands: The quality is good but the price is too high.,3,mixed,True
+Protein bar: It feels badly made.,2,negative,True
+Yoga mat: Completely disappointed with this purchase.,2,negative,True
+I like the design but dislike the packaging.,3,mixed,True
+"Gym gloves: It performs well, but the price seems unreasonable.",3,mixed,True
+Dumbbells: Better than I expected.,4,positive,True
+Completely disappointed with this purchase.,1,negative,True
+Works perfectly and feels durable.,4,positive,True
+"Kettlebell: It looks good, but it is difficult to use.",3,mixed,True
+"The design is nice, but the quality is average.",3,mixed,True
+Fitness equipment: The product is faulty and unreliable.,2,negative,True
+Definitely worth the money.,5,positive,True
+There are two resistance bands in the package.,3,neutral,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+Good value for money and very reliable.,5,positive,True
+Dumbbells: I am impressed with how well it performs.,4,positive,True
+Yoga mat: I would recommend this to everyone.,4,positive,True
+Yoga mat: Better than I expected.,4,positive,True
+Kettlebell: Delivery was quick and the product arrived safely.,4,positive,True
+The material feels strong and premium.,4,positive,True
+Works perfectly and feels durable.,5,positive,True
+"It works, but it feels a little cheap.",3,mixed,True
+The product has four adjustable settings.,3,neutral,True
+The product is faulty and unreliable.,2,negative,True
+Protein powder: Customer service was terrible.,2,negative,True
+Sports shoes: The item is black in colour.,3,neutral,True
+Resistance bands: The material feels cheap and weak.,1,negative,True
+Definitely worth the money.,4,positive,True
+Protein bar: The package contains one item.,3,neutral,True
+It stopped working after a few uses.,1,negative,True
+Protein powder: The product page lists its ingredients.,3,neutral,True
+Sportswear: The quality is good but the price is too high.,3,mixed,True
+Protein bar: The product feels well made.,5,positive,True
+"Delivery was fast, but the item had minor damage.",3,mixed,True
+Protein bar: The product is available in three sizes.,3,neutral,True
+Fitness equipment: It stopped working after a few uses.,1,negative,True
+"Works fine, although the material could be better.",3,mixed,True
+The package includes a charging cable.,3,neutral,True
+Dumbbells: I ordered the medium size.,3,neutral,True
+Resistance bands: The packaging was damaged and the item was broken.,2,negative,True
+"It is useful, but not worth the full price.",3,mixed,True
+There are two resistance bands in the package.,3,neutral,True
+"Not bad, but there is room for improvement.",3,mixed,True
+"Sportswear: The quality is acceptable, but I expected more.",3,mixed,True
+The package arrived on Tuesday.,3,neutral,True
+"Gym gloves: Decent quality, although delivery was slow.",3,mixed,True
+The item has a plastic handle.,3,neutral,True
+Completely disappointed with this purchase.,2,negative,True
+Dumbbells: The product feels well made.,4,positive,True
+Dumbbells: The product feels well made.,4,positive,True
+Protein bar: The product meets some expectations but not all.,3,mixed,True
+Fantastic purchase. I would buy it again.,5,positive,True
+I purchased this item last week.,3,neutral,True
+Protein powder: Really happy with this purchase.,5,positive,True
+"Resistance bands: Decent quality, although delivery was slow.",3,mixed,True
+Sports shoes: The product arrived damaged.,1,negative,True
+Yoga mat: The product arrived damaged.,1,negative,True
+"It is useful, although the instructions are confusing.",3,mixed,True
+Fitness equipment: It works really well.,4,positive,True
+I purchased this item last week.,3,neutral,True
+I like the design but dislike the packaging.,3,mixed,True
+"Some parts are excellent, while others need improvement.",3,mixed,True
+It stopped working after a few uses.,1,negative,True
+Protein powder: Terrible quality. I regret buying this.,2,negative,True
+Resistance bands: Delivery was quick and the product arrived safely.,5,positive,True
+Gym gloves: The product has four adjustable settings.,3,neutral,True
+I would recommend this to everyone.,5,positive,True
+Sportswear: I would not recommend this product.,2,negative,True
+Protein powder: Better than I expected.,5,positive,True
+Poor performance and disappointing quality.,2,negative,True
+Sports shoes: Amazing quality for the price.,5,positive,True
+"Sports shoes: It works, but it feels a little cheap.",3,mixed,True
+Fitness equipment: The quality is much worse than expected.,2,negative,True
+Dumbbells: I like the design but dislike the packaging.,3,mixed,True
+"Protein powder: I like the features, but the battery life is disappointing.",3,mixed,True
+"The quality is acceptable, but I expected more.",3,mixed,True
+Customer service was terrible.,2,negative,True
+Terrible quality. I regret buying this.,1,negative,True
+"Yoga mat: The quality is acceptable, but I expected more.",3,mixed,True
+Yoga mat: The product feels well made.,4,positive,True
+Excellent quality and great performance.,4,positive,True
+I purchased this item last week.,3,neutral,True
+Sports shoes: The package contains one item.,3,neutral,True
+Awful experience. Do not buy it.,1,negative,True
+Awful experience. Do not buy it.,1,negative,True
+Protein powder: The item has a plastic handle.,3,neutral,True
+Sports shoes: The material feels cheap and weak.,2,negative,True
+Resistance bands: The product arrived damaged.,1,negative,True
+"The material is strong, but the design is uncomfortable.",3,mixed,True
+"Some parts are excellent, while others need improvement.",3,mixed,True
+Protein bar: It works really well.,5,positive,True
+"Protein powder: Works fine, although the material could be better.",3,mixed,True
+There are two resistance bands in the package.,3,neutral,True
+"Sportswear: Great product, no complaints.",5,positive,True
+Sports shoes: Customer service was terrible.,2,negative,True
+Resistance bands: The product feels well made.,5,positive,True
+This is exactly what I needed.,4,positive,True
+"It looks good, but it is difficult to use.",3,mixed,True
+Protein bar: It does not work properly.,2,negative,True
+Protein powder: The shoes are available in different sizes.,3,neutral,True
+Sportswear: I like the design but dislike the packaging.,3,mixed,True
+It stopped working after a few uses.,1,negative,True
+"Sports shoes: It is useful, although the instructions are confusing.",3,mixed,True
+I would never buy this again.,1,negative,True
+Really happy with this purchase.,5,positive,True
+Sports shoes: I would never buy this again.,2,negative,True
+I like the design but dislike the packaging.,3,mixed,True
+The quality is much worse than expected.,1,negative,True
+"Protein bar: It works, but it feels a little cheap.",3,mixed,True
+The bottle holds one litre of water.,3,neutral,True
+"Great product, no complaints.",4,positive,True
+"It is useful, but not worth the full price.",3,mixed,True
+Protein powder: This is exactly what I needed.,5,positive,True
+Better than I expected.,4,positive,True
+Dumbbells: The product meets some expectations but not all.,3,mixed,True
+Yoga mat: The box includes an instruction manual.,3,neutral,True
+Very uncomfortable to use.,2,negative,True
+It stopped working after a few uses.,1,negative,True
+"The product works well, but customer service was poor.",3,mixed,True
+"Dumbbells: I like the features, but the battery life is disappointing.",3,mixed,True
+"It looks good, but it is difficult to use.",3,mixed,True
+Protein powder: The product page lists its ingredients.,3,neutral,True
+I am impressed with how well it performs.,4,positive,True
+I purchased this item last week.,3,neutral,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+I am satisfied with the quality.,4,positive,True
+Fitness equipment: Definitely worth the money.,5,positive,True
+Yoga mat: The product has four adjustable settings.,3,neutral,True
+Yoga mat: The quality is good but the price is too high.,3,mixed,True
+Good value for money and very reliable.,4,positive,True
+"Yoga mat: The product is comfortable, but the stitching is poor.",3,mixed,True
+Gym gloves: Excellent quality and great performance.,4,positive,True
+Yoga mat: I would not recommend this product.,2,negative,True
+Yoga mat: The product arrived damaged.,1,negative,True
+"The quality is acceptable, but I expected more.",3,mixed,True
+Protein powder: The product has four adjustable settings.,3,neutral,True
+Protein bar: Definitely worth the money.,5,positive,True
+The material feels cheap and weak.,2,negative,True
+Dumbbells: Amazing quality for the price.,5,positive,True
+I purchased this item last week.,3,neutral,True
+"Kettlebell: The product is comfortable, but the stitching is poor.",3,mixed,True
+Sports shoes: I ordered the medium size.,3,neutral,True
+"Dumbbells: It performs well, but the price seems unreasonable.",3,mixed,True
+Resistance bands: I ordered the medium size.,3,neutral,True
+The package includes a charging cable.,3,neutral,True
+"The product works well, but customer service was poor.",3,mixed,True
+"Kettlebell: Delivery was fast, but the item had minor damage.",3,mixed,True
+Sports shoes: The label lists the product dimensions.,3,neutral,True
+This product weighs about two kilograms.,3,neutral,True
+The item has a plastic handle.,3,neutral,True
+Fantastic purchase. I would buy it again.,4,positive,True
+The product feels well made.,4,positive,True
+The package includes a charging cable.,3,neutral,True
+Resistance bands: The shoes are available in different sizes.,3,neutral,True
+Very comfortable and easy to use.,4,positive,True
+Dumbbells: I would never buy this again.,2,negative,True
+Kettlebell: The product arrived damaged.,1,negative,True
+The instruction sheet is inside the box.,3,neutral,True
+"Kettlebell: Delivery was fast, but the item had minor damage.",3,mixed,True
+Sports shoes: The product has a zippered pocket.,3,neutral,True
+"Protein bar: The product works well, but customer service was poor.",3,mixed,True
+Kettlebell: Completely disappointed with this purchase.,1,negative,True
+Gym gloves: I am unhappy with this purchase.,1,negative,True
+Yoga mat: I am impressed with how well it performs.,5,positive,True
+It works really well.,4,positive,True
+I would never buy this again.,1,negative,True
+Fitness equipment: Really happy with this purchase.,4,positive,True
+"Sports shoes: Delivery was fast, but the item had minor damage.",3,mixed,True
+Kettlebell: There are two resistance bands in the package.,3,neutral,True
+Gym gloves: Delivery was quick and the product arrived safely.,5,positive,True
+"Protein bar: It performs well, but the price seems unreasonable.",3,mixed,True
+Resistance bands: Terrible quality. I regret buying this.,1,negative,True
+Protein powder: The quality is good but the price is too high.,3,mixed,True
+Fitness equipment: It does not work properly.,1,negative,True
+The quality is good but the price is too high.,3,mixed,True
+Very comfortable and easy to use.,5,positive,True
+I am impressed with how well it performs.,5,positive,True
+Kettlebell: The package arrived on Tuesday.,3,neutral,True
+Protein powder: Terrible quality. I regret buying this.,1,negative,True
+"Good performance, but it could be more comfortable.",3,mixed,True
+Resistance bands: The package arrived on Tuesday.,3,neutral,True
+"Yoga mat: Decent quality, although delivery was slow.",3,mixed,True
+The product feels well made.,5,positive,True
+Yoga mat: The product has four adjustable settings.,3,neutral,True
+Gym gloves: Fantastic purchase. I would buy it again.,5,positive,True
+Sports shoes: I would never buy this again.,2,negative,True
+Fitness equipment: A waste of money.,1,negative,True
+Resistance bands: Customer service was terrible.,1,negative,True
+Completely disappointed with this purchase.,1,negative,True
+The package includes a charging cable.,3,neutral,True
+Dumbbells: Very pleased with this purchase.,4,positive,True
+Better than I expected.,5,positive,True
+Gym gloves: I am satisfied with the quality.,5,positive,True
+Protein powder: I would never buy this again.,2,negative,True
+Fitness equipment: I ordered the medium size.,3,neutral,True
+Kettlebell: I purchased this item last week.,3,neutral,True
+"Works fine, although the material could be better.",3,mixed,True
+The package contains one item.,3,neutral,True
+"Some parts are excellent, while others need improvement.",3,mixed,True
+Fantastic purchase. I would buy it again.,4,positive,True
+"Protein bar: The product works well, but customer service was poor.",3,mixed,True
+"Protein bar: Decent quality, although delivery was slow.",3,mixed,True
+I am impressed with how well it performs.,5,positive,True
+I am impressed with how well it performs.,4,positive,True
+"Decent quality, although delivery was slow.",3,mixed,True
+The item is black in colour.,3,neutral,True
+"It performs well, but the price seems unreasonable.",3,mixed,True
+The package contains one item.,3,neutral,True
+This product broke after two days.,2,negative,True
+The packaging was damaged and the item was broken.,1,negative,True
+Yoga mat: Fantastic purchase. I would buy it again.,4,positive,True
+"Fitness equipment: It performs well, but the price seems unreasonable.",3,mixed,True
+Gym gloves: Really happy with this purchase.,5,positive,True
+The item is black in colour.,3,neutral,True
+Resistance bands: I purchased this item last week.,3,neutral,True
+"The material is strong, but the design is uncomfortable.",3,mixed,True
+"Not bad, but there is room for improvement.",3,mixed,True
+"Dumbbells: The material is strong, but the design is uncomfortable.",3,mixed,True
+Kettlebell: I purchased this item last week.,3,neutral,True
+The bottle holds one litre of water.,3,neutral,True
+"Dumbbells: It looks good, but it is difficult to use.",3,mixed,True
+Dumbbells: Awful experience. Do not buy it.,2,negative,True
+A waste of money.,1,negative,True
+Sportswear: The box includes an instruction manual.,3,neutral,True
+Resistance bands: Delivery was quick and the product arrived safely.,4,positive,True
+Dumbbells: The box includes an instruction manual.,3,neutral,True
+Dumbbells: The quality is much worse than expected.,2,negative,True
+Gym gloves: The package contains one item.,3,neutral,True
+Kettlebell: The shoes are available in different sizes.,3,neutral,True
+Yoga mat: The product arrived damaged.,2,negative,True
+The material feels cheap and weak.,2,negative,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+Kettlebell: Works perfectly and feels durable.,4,positive,True
+This is exactly what I needed.,4,positive,True
+Really happy with this purchase.,5,positive,True
+I would never buy this again.,1,negative,True
+Protein bar: The product meets some expectations but not all.,3,mixed,True
+"The product works well, but customer service was poor.",3,mixed,True
+I am unhappy with this purchase.,2,negative,True
+Amazing quality for the price.,5,positive,True
+"It is useful, although the instructions are confusing.",3,mixed,True
+I would recommend this to everyone.,5,positive,True
+Sportswear: This is exactly what I needed.,4,positive,True
+The quality is much worse than expected.,2,negative,True
+The product has a zippered pocket.,3,neutral,True
+The quality is good but the price is too high.,3,mixed,True
+The product arrived damaged.,1,negative,True
+Sportswear: It works really well.,5,positive,True
+Dumbbells: The instruction sheet is inside the box.,3,neutral,True
+It does not work properly.,1,negative,True
+Fitness equipment: The product feels well made.,4,positive,True
+The shoes are available in different sizes.,3,neutral,True
+Sports shoes: Definitely worth the money.,5,positive,True
+Protein powder: The material feels cheap and weak.,1,negative,True
+"Yoga mat: The product works well, but customer service was poor.",3,mixed,True
+"Yoga mat: Not bad, but there is room for improvement.",3,mixed,True
+Kettlebell: The product is available in three sizes.,3,neutral,True
+The product is faulty and unreliable.,2,negative,True
+Sports shoes: The product has four adjustable settings.,3,neutral,True
+Completely disappointed with this purchase.,1,negative,True
+Awful experience. Do not buy it.,1,negative,True
+"Yoga mat: The material is strong, but the design is uncomfortable.",3,mixed,True
+"The design is nice, but the quality is average.",3,mixed,True
+Protein powder: I am satisfied with the quality.,5,positive,True
+Fitness equipment: It does not work properly.,2,negative,True
+"The product is comfortable, but the stitching is poor.",3,mixed,True
+Yoga mat: The quality is much worse than expected.,2,negative,True
+Works perfectly and feels durable.,4,positive,True
+Resistance bands: The package includes a charging cable.,3,neutral,True
+Very pleased with this purchase.,4,positive,True
+Protein bar: I ordered the medium size.,3,neutral,True
+The product page lists its ingredients.,3,neutral,True
+Gym gloves: The package contains one item.,3,neutral,True
+"Protein powder: The product is comfortable, but the stitching is poor.",3,mixed,True
+Awful experience. Do not buy it.,2,negative,True

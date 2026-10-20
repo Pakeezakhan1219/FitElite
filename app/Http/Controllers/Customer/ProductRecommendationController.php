@@ -8,6 +8,7 @@ use Symfony\Component\Process\Process;
 use Throwable;
 use App\Models\Product;
 
+
 class ProductRecommendationController extends Controller
 {
     public function index(Request $request){
@@ -16,7 +17,7 @@ class ProductRecommendationController extends Controller
 
       $process = new Process([
         $python,
-        base_path('ml/recommend.py'),
+        base_path('ml/recommendations/recommend.py'),
         (string)$userId,
         '--json',
       ],

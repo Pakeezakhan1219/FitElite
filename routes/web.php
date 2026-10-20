@@ -116,66 +116,6 @@ Route::get(
     [ProductRecommendationController::class, 'index']
 )->middleware('auth')->name('recommendations.index');
 
-use Symfony\Component\Process\Process;
 
-if (app()->environment('local')) {
-    Route::get('/_diag/ml', function () {
-        $python = 'C:\\Program Files\\Python312\\python.exe';
-
-        // Write the probe to a file to avoid Windows quoting problems with -c
-        $probePath = storage_path('app/ml_probe.py');
-      $python = config('services.ml.python');
-
-file_put_contents($probePath, <<<'PY'
-import os, sys, json
-out = {
-    'sys.executable': sys.executable,
-    'SYSTEMROOT': os.environ.get('SYSTEMROOT'),
-    'WINDIR': os.environ.get('WINDIR'),
-    'PATH_has_System32': 'system32' in os.environ.get('PATH', '').lower(),
-    'env_var_count': len(os.environ),
-}
-try:
-    import _overlapped
-    out['_overlapped'] = 'ok'
-except Exception as e:
-    out['_overlapped'] = repr(e)
-print(json.dumps(out))
-PY);
-        $run = function (array $cmd) {
-            $p = new Process($cmd);
-            $p->setWorkingDirectory(base_path());
-            $p->setTimeout(30);
-            $p->run();
-            return [
-                'command'   => $cmd,
-                'exit_code' => $p->getExitCode(),
-                'stdout'    => mb_substr($p->getOutput(), 0, 1500),
-                'stderr'    => mb_substr($p->getErrorOutput(), 0, 1500),
-            ];
-        };
-
-        return response()->json([
-            'php' => [
-                'sapi'         => PHP_SAPI,
-                'binary'       => PHP_BINARY,
-                'os_user'      => get_current_user(),
-                'env_USERNAME' => getenv('USERNAME'),
-                'env_APPDATA'  => getenv('APPDATA'),
-                'php_ini'      => php_ini_loaded_file(),
-                'server'       => $_SERVER['SERVER_SOFTWARE'] ?? null,
-            ],
-            'laravel' => [
-                'base_path'    => base_path(),
-                'routes_cached'=> app()->routesAreCached(),
-                'service_file' => (new ReflectionClass(\App\Services\RecommendationService::class))->getFileName(),
-                'service_mtime'=> date('c', filemtime((new ReflectionClass(\App\Services\RecommendationService::class))->getFileName())),
-                'log_channel'  => config('logging.default'),
-            ],
-            'probe'     => $run([$python, $probePath]),
-            'recommend' => $run([$python, base_path('ml/recommend.py'), '3', '--json']),
-        ], 200, [], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES);
-    });
-}
 
 require __DIR__ . '/auth.php';

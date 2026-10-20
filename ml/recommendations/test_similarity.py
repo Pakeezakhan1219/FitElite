@@ -4,7 +4,7 @@ import joblib
 import numpy as np
 
 # Load model
-model_data = joblib.load("ml/recommender_model.pkl")
+model_data = joblib.load("ml/recommendations/recommender_model.pkl")
 
 model = model_data["model"]
 product_user_matrix = model_data["product_user_matrix"]
