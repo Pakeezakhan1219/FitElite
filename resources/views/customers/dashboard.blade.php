@@ -3,7 +3,7 @@
 @section('title', 'My Dashboard')
 
 @section('content')
- 
+
     <div class="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 py-10">
 
         {{-- ================= HERO: identity + scoreboard ================= --}}
@@ -167,7 +167,22 @@
                             <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
                         </svg>
                     </a>
-
+                    <a href="{{ route('fitness-matcher.index') }}"
+                        class="flex items-center gap-3.5 px-6 py-4 hover:bg-[var(--fe-cloud)]/60 transition-colors">
+                        <span
+                            class="w-9 h-9 rounded-lg bg-[var(--fe-emerald-100)] flex items-center justify-center shrink-0">
+                            <svg class="w-[18px] h-[18px] text-[var(--fe-emerald-dk)]" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                            </svg>
+                        </span>
+                        <span class="font-heading text-sm flex-1">Goal Matcher (New)</span>
+                        <svg class="w-4 h-4 text-[var(--fe-ink)]/30" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" stroke-width="1.8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </a>
                     <a href="{{ route('wishlist.index') }}"
                         class="flex items-center gap-3.5 px-6 py-4 hover:bg-[var(--fe-cloud)]/60 transition-colors">
                         <span class="w-9 h-9 rounded-lg bg-red-50 flex items-center justify-center shrink-0">
@@ -209,13 +224,11 @@
                 </div>
             </div>
         </div>
-    
+
 
         {{-- ================= ML PRODUCT RECOMMENDATIONS (full width) ================= --}}
         <section class="mt-10 w-full min-w-0">
-            <x-product-recommendations
-                :recommended-products="$recommendedProducts ?? collect()"
-            />
+            <x-product-recommendations :recommended-products="$recommendedProducts ?? collect()" />
         </section>
 
     </div>

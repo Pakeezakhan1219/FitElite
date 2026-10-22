@@ -1,0 +1,40 @@
+id,name,category,description,price,stock
+2,"Whey Protein Powder","Protein & Supplements","High quality whey protein powder designed to support muscle growth and recovery.",8500.00,35
+3,"Chocolate Whey Protein","Protein & Supplements","Chocolate flavored whey protein with a smooth taste for daily protein intake.",9200.00,2
+4,"Creatine Monohydrate","Protein & Supplements","Pure creatine monohydrate to support strength, power and workout performance.",4200.00,45
+5,"Protein Bar","Protein & Supplements","Convenient high-protein snack for active lifestyles and post-workout nutrition.",650.00,80
+6,"BCAA Powder","Protein & Supplements","BCAA supplement designed to support workout recovery and endurance.",4800.00,25
+7,"Adjustable Dumbbells","Fitness Equipment","Space-saving adjustable dumbbells suitable for strength training at home.",12500.00,15
+8,"Kettlebell 12kg","Fitness Equipment","Durable 12kg kettlebell for strength, conditioning and functional training.",5500.00,20
+9,"Resistance Bands Set","Fitness Equipment","Set of resistance bands with different resistance levels for full body workouts.",2800.00,40
+10,"Olympic Barbell","Fitness Equipment","Heavy-duty Olympic barbell designed for squats, deadlifts and bench presses.",18500.00,8
+11,"Ab Roller Wheel","Fitness Equipment","Compact ab roller for strengthening the core and abdominal muscles.",1800.00,30
+12,"Gym Gloves","Gym Accessories","Padded workout gloves designed to improve grip and protect hands during weight training.",1800.00,45
+13,"Lifting Straps","Gym Accessories","Durable lifting straps designed to improve grip during heavy pulling exercises.",1200.00,3
+14,"Gym Shaker Bottle","Gym Accessories","Leak-resistant shaker bottle for mixing protein shakes and supplements.",950.00,60
+15,"Weightlifting Belt","Gym Accessories","Supportive weightlifting belt for improved stability during heavy lifts.",3200.00,18
+16,"Sports Towel","Gym Accessories","Quick-drying microfiber towel designed for gym and sports activities.",700.00,2
+17,"Performance T-Shirt",Sportswear,"Lightweight breathable training shirt designed for intense workouts.",2200.00,30
+18,"Training Joggers",Sportswear,"Comfortable stretch joggers suitable for gym workouts and casual wear.",3200.00,25
+19,"Women Gym Leggings",Sportswear,"Stretchable high-waisted leggings designed for comfortable training.",2800.00,35
+20,"Sports Hoodie",Sportswear,"Warm and comfortable athletic hoodie suitable for training and outdoor activities.",3800.00,20
+21,"Training Shorts",Sportswear,"Lightweight athletic shorts with flexible fabric for unrestricted movement.",1900.00,1
+22,"Running Shoes","Running & Cardio","Cushioned running shoes designed for daily jogging and cardio workouts.",7500.00,18
+23,"Digital Skipping Rope","Running & Cardio","Adjustable skipping rope with digital counter for cardio training.",1600.00,35
+24,"Running Waist Bag","Running & Cardio","Lightweight waist bag for carrying phone, keys and small essentials while running.",1400.00,30
+25,"Sports Water Bottle","Running & Cardio","Large reusable water bottle designed for workouts and outdoor cardio sessions.",1300.00,55
+26,"Smart Fitness Watch","Running & Cardio","Fitness watch for tracking steps, workouts, heart rate and daily activity.",9500.00,12
+27,"Yoga Mat","Yoga & Fitness","Non-slip cushioned yoga mat suitable for yoga, stretching and floor exercises.",2500.00,40
+28,"Yoga Blocks","Yoga & Fitness","Lightweight supportive blocks for improving balance and flexibility during yoga.",1400.00,35
+29,"Pilates Ball","Yoga & Fitness","Small exercise ball for Pilates, core strengthening and flexibility exercises.",1200.00,30
+30,"Foam Exercise Mat","Yoga & Fitness","Soft exercise mat providing cushioning for stretching and floor workouts.",2200.00,25
+31,"Stretching Strap","Yoga & Fitness","Flexible stretching strap designed to improve mobility and flexibility.",900.00,45
+32,Football,"Outdoor Sports","Durable training football suitable for recreational and competitive play.",2800.00,25
+33,Basketball,"Outdoor Sports","Durable basketball designed for outdoor courts and training sessions.",3200.00,20
+34,Volleyball,"Outdoor Sports","Lightweight volleyball suitable for recreational and competitive games.",2400.00,18
+35,"Sports Backpack","Outdoor Sports","Spacious sports backpack with multiple compartments for gym and outdoor activities.",3500.00,25
+36,"Cycling Helmet","Outdoor Sports","Lightweight protective helmet designed for cycling and outdoor rides.",4500.00,15
+37,"Foam Roller","Recovery & Wellness","Firm foam roller for muscle recovery, mobility and post-workout stretching.",2800.00,30
+38,"Massage Ball","Recovery & Wellness","Compact massage ball for targeted muscle release and recovery.",1000.00,40
+39,"Resistance Recovery Band","Recovery & Wellness","Gentle resistance band for stretching, mobility and rehabilitation exercises.",1100.00,35
+40,"Electric Massage Gun","Recovery & Wellness","Portable massage gun with multiple speed settings for post-workout muscle recovery.",8500.00,10

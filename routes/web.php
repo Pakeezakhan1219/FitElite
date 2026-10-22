@@ -3,6 +3,7 @@
 use App\Http\Controllers\Admin\AdminDashboardController;
 use App\Http\Controllers\Admin\ProductController;
 use App\Http\Controllers\Admin\CategoryController as AdminCategoryController;
+use App\Http\Controllers\Customer\FitnessMatcherController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\CartController;
@@ -96,6 +97,17 @@ Route::middleware('auth')->group(function () {
 
     Route::post('/ai/chat', [AIController::class, 'chat'])
         ->name('ai.chat');
+
+        //goal matcher
+        Route::get('/fitness-matcher', [
+    FitnessMatcherController::class,
+    'index',
+])->name('fitness-matcher.index');
+
+Route::post('/fitness-matcher', [
+    FitnessMatcherController::class,
+    'recommend',
+])->name('fitness-matcher.recommend');
 });
 
 Route::prefix('admin')
