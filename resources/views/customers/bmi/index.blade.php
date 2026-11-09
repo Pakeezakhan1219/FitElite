@@ -147,7 +147,7 @@
                 <p class="text-xs text-[var(--fe-ink)]/50">Try the AI Fitness Goal Matcher — coming soon.</p>
             </div>
             {{-- Future route: customer.goal-matcher.index --}}
-            <a href="#"
+            <a href="{{ route("fitness-matcher.index") }}"
                 class="px-5 h-11 flex items-center justify-center rounded-xl bg-[var(--fe-ink)] text-white font-heading text-sm hover:bg-[var(--fe-charcoal)] transition shrink-0">
                 Explore Goal Matcher
             </a>

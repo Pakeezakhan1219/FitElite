@@ -8,6 +8,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'FitElite — Fitness & Sports Gear')</title>
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
     <meta name="description" content="@yield('meta-description', 'Premium fitness and sports equipment, apparel and accessories.')">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
@@ -223,6 +224,8 @@
                                     class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">My Dashboard</a>
                                 <a href="{{ route('wishlist.index') }}"
                                     class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">Wishlist</a>
+                                    <a href="{{ route('fitness-matcher.index') }}"
+                                    class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">Fitness Goal matcher (personalized)</a>
                                 <div class="my-1 border-t border-[var(--fe-line)]"></div>
                                 <form method="POST" action="{{ route('logout') }}">
                                     @csrf

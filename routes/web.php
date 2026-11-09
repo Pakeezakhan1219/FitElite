@@ -21,6 +21,7 @@ use App\Http\Controllers\Customer\StripeController;
 use App\Http\Controllers\AIController;
 use App\Models\ProductInteraction;
 use App\Http\Controllers\Customer\ProductRecommendationController;
+use App\Http\Controllers\Admin\DemandForecastController;
 
 
 
@@ -98,16 +99,16 @@ Route::middleware('auth')->group(function () {
     Route::post('/ai/chat', [AIController::class, 'chat'])
         ->name('ai.chat');
 
-        //goal matcher
-        Route::get('/fitness-matcher', [
-    FitnessMatcherController::class,
-    'index',
-])->name('fitness-matcher.index');
+    //goal matcher
+    Route::get('/fitness-matcher', [
+        FitnessMatcherController::class,
+        'index',
+    ])->name('fitness-matcher.index');
 
-Route::post('/fitness-matcher', [
-    FitnessMatcherController::class,
-    'recommend',
-])->name('fitness-matcher.recommend');
+    Route::post('/fitness-matcher', [
+        FitnessMatcherController::class,
+        'recommend',
+    ])->name('fitness-matcher.recommend');
 });
 
 Route::prefix('admin')
@@ -120,6 +121,11 @@ Route::prefix('admin')
         Route::resource('products', ProductController::class);
         Route::resource('orders', OrderController::class)
             ->only(['index', 'show', 'update']);
+
+        Route::get('/demand-forecasts', [
+            DemandForecastController::class,
+            'index'
+        ])->name('demand-forecasts.index');
     });
 
 

@@ -1,0 +1,82 @@
+[
+    {
+        "product_id": 1,
+        "product_name": "Whey Protein Powder",
+        "forecast_month": "2026-01-01",
+        "predicted_demand": 39.45,
+        "recommended_units": 40,
+        "model": "Linear Regression"
+    },
+    {
+        "product_id": 2,
+        "product_name": "Dumbbells",
+        "forecast_month": "2026-01-01",
+        "predicted_demand": 23.58,
+        "recommended_units": 24,
+        "model": "Linear Regression"
+    },
+    {
+        "product_id": 3,
+        "product_name": "Yoga Mat",
+        "forecast_month": "2026-01-01",
+        "predicted_demand": 26.69,
+        "recommended_units": 27,
+        "model": "Linear Regression"
+    },
+    {
+        "product_id": 4,
+        "product_name": "Resistance Bands",
+        "forecast_month": "2026-01-01",
+        "predicted_demand": 37.97,
+        "recommended_units": 38,
+        "model": "Linear Regression"
+    },
+    {
+        "product_id": 5,
+        "product_name": "Running Shoes",
+        "forecast_month": "2026-01-01",
+        "predicted_demand": 29.82,
+        "recommended_units": 30,
+        "model": "Linear Regression"
+    },
+    {
+        "product_id": 6,
+        "product_name": "Gym Gloves",
+        "forecast_month": "2026-01-01",
+        "predicted_demand": 36.09,
+        "recommended_units": 37,
+        "model": "Linear Regression"
+    },
+    {
+        "product_id": 7,
+        "product_name": "Protein Shaker",
+        "forecast_month": "2026-01-01",
+        "predicted_demand": 43.19,
+        "recommended_units": 44,
+        "model": "Linear Regression"
+    },
+    {
+        "product_id": 8,
+        "product_name": "Treadmill",
+        "forecast_month": "2026-01-01",
+        "predicted_demand": 14.93,
+        "recommended_units": 15,
+        "model": "Linear Regression"
+    },
+    {
+        "product_id": 9,
+        "product_name": "Sports Bottle",
+        "forecast_month": "2026-01-01",
+        "predicted_demand": 48.04,
+        "recommended_units": 49,
+        "model": "Linear Regression"
+    },
+    {
+        "product_id": 10,
+        "product_name": "Skipping Rope",
+        "forecast_month": "2026-01-01",
+        "predicted_demand": 29.81,
+        "recommended_units": 30,
+        "model": "Linear Regression"
+    }
+]

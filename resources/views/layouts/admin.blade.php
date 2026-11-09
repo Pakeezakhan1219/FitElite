@@ -5,15 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Dashboard') — FitElite Admin</title>
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
 
     {{-- CSRF token available to every admin view for AJAX / fetch calls --}}
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    {{-- ============ FONTS ============
-         Bebas Neue  -> big numbers / stat figures (condensed, athletic)
-         Space Grotesk -> headings, nav, buttons (geometric, dashboard UI)
-         Inter        -> body copy, table text, form labels
-    --}}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -42,6 +38,10 @@
 
     {{-- ============ FITELITE BRAND TOKENS ============ --}}
     <style>
+        [x-cloak] {
+            display: none !important;
+        }
+
         :root {
             --fe-ink: #0A0E0C;
             /* near-black, primary dark surface   */
@@ -190,22 +190,25 @@
                     </svg>
                     Orders
                 </a>
+                {{-- Demand Forecasting --}}
+                <a href="{{ route('admin.demand-forecasts.index') }}"
+                    class="flex items-center gap-3 px-3 py-2.5 rounded-xl font-heading text-sm
+    {{ request()->routeIs('admin.demand-forecasts.*')
+        ? 'bg-[var(--fe-emerald)] text-white'
+        : 'text-white/70 hover:bg-white/10 hover:text-white' }}">
 
-                {{-- Reserved slot for upcoming AI + analytics modules — keeps nav stable when they ship --}}
-                <p class="px-3 mt-6 mb-2 font-heading text-[11px] uppercase tracking-widest text-white/40">Coming soon
-                </p>
-                <span
-                    class="flex items-center gap-3 px-3 py-2.5 rounded-xl font-heading text-sm text-white/30 cursor-not-allowed">
                     <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"
                         stroke-width="1.8">
-                        <path stroke-linecap="round" stroke-linejoin="round"
-                            d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" />
-                        <path stroke-linecap="round" stroke-linejoin="round"
-                            d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M7 14l4-4 4 3 5-7" />
                     </svg>
-                    Sales Analytics
-                    <span class="ml-auto text-[10px] px-2 py-0.5 rounded-full bg-white/10">Soon</span>
-                </span>
+
+                    Demand Forecasting
+
+                    <span class="ml-auto text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300">
+                        AI
+                    </span>
+                </a>
             </nav>
 
             {{-- Admin identity + logout --}}

@@ -1,0 +1,11 @@
+product_id,product_name,forecast_month,predicted_demand,recommended_units,model
+1,Whey Protein Powder,2026-01-01,39.45,40,Linear Regression
+2,Dumbbells,2026-01-01,23.58,24,Linear Regression
+3,Yoga Mat,2026-01-01,26.69,27,Linear Regression
+4,Resistance Bands,2026-01-01,37.97,38,Linear Regression
+5,Running Shoes,2026-01-01,29.82,30,Linear Regression
+6,Gym Gloves,2026-01-01,36.09,37,Linear Regression
+7,Protein Shaker,2026-01-01,43.19,44,Linear Regression
+8,Treadmill,2026-01-01,14.93,15,Linear Regression
+9,Sports Bottle,2026-01-01,48.04,49,Linear Regression
+10,Skipping Rope,2026-01-01,29.81,30,Linear Regression

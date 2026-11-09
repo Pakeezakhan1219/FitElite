@@ -11,11 +11,11 @@ class HomeController extends Controller
 {
     public function index()
     {
-        $products = Product::latest()->take(8)->get();
+        $products = Product::latest()->take(4)->get();
 
         $categories = Category::withCount('products')
             ->latest()
-            ->take(8)
+            ->take(4)
             ->get();
 
 
