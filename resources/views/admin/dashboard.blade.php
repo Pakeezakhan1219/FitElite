@@ -197,7 +197,7 @@
 
     {{-- ================= FR-4: SALES ANALYTICS CHART ================= --}}
 
-   {{-- ================= FR-4: SALES COMPARISON ================= --}}
+   
 
 <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
 

@@ -190,25 +190,7 @@
                     </svg>
                     Orders
                 </a>
-                {{-- Demand Forecasting --}}
-                <a href="{{ route('admin.demand-forecasts.index') }}"
-                    class="flex items-center gap-3 px-3 py-2.5 rounded-xl font-heading text-sm
-    {{ request()->routeIs('admin.demand-forecasts.*')
-        ? 'bg-[var(--fe-emerald)] text-white'
-        : 'text-white/70 hover:bg-white/10 hover:text-white' }}">
-
-                    <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                        stroke-width="1.8">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18" />
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M7 14l4-4 4 3 5-7" />
-                    </svg>
-
-                    Demand Forecasting
-
-                    <span class="ml-auto text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300">
-                        AI
-                    </span>
-                </a>
+             
             </nav>
 
             {{-- Admin identity + logout --}}

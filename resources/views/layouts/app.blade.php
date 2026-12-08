@@ -33,5 +33,6 @@
                 {{ $slot }}
             </main>
         </div>
+        <x-legal-modals />
     </body>
 </html>

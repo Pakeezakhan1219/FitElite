@@ -21,8 +21,6 @@ use App\Http\Controllers\Customer\StripeController;
 use App\Http\Controllers\AIController;
 use App\Models\ProductInteraction;
 use App\Http\Controllers\Customer\ProductRecommendationController;
-use App\Http\Controllers\Admin\DemandForecastController;
-
 
 
 
@@ -122,10 +120,7 @@ Route::prefix('admin')
         Route::resource('orders', OrderController::class)
             ->only(['index', 'show', 'update']);
 
-        Route::get('/demand-forecasts', [
-            DemandForecastController::class,
-            'index'
-        ])->name('demand-forecasts.index');
+       
     });
 
 

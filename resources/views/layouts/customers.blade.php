@@ -220,12 +220,14 @@
                                     class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">My Orders</a>
                                 <a href="{{ route('bmi.index') }}"
                                     class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">Calculate BMI</a>
-                                     <a href="{{ route('customers.dashboard') }}"
+                                <a href="{{ route('customers.dashboard') }}"
                                     class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">My Dashboard</a>
                                 <a href="{{ route('wishlist.index') }}"
                                     class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">Wishlist</a>
-                                    <a href="{{ route('fitness-matcher.index') }}"
-                                    class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">Fitness Goal matcher (personalized)</a>
+                                <a href="{{ route('fitness-matcher.index') }}"
+                                    class="block px-4 py-2.5 text-sm hover:bg-[var(--fe-cloud)]">Fitness Goal matcher
+                                    (personalized)
+                                </a>
                                 <div class="my-1 border-t border-[var(--fe-line)]"></div>
                                 <form method="POST" action="{{ route('logout') }}">
                                     @csrf
@@ -364,7 +366,7 @@
                 <ul class="space-y-3 text-sm text-white/50">
                     <li><a href="{{ route('products.index') }}" class="hover:text-white transition">All Products</a>
                     </li>
-                    <li><a href="{{ route('home') }}#categories" class="hover:text-white transition">Categories</a>
+                    <li><a href="{{ route('categories.index') }}" class="hover:text-white transition">Categories</a>
                     </li>
                     <li><a href="{{ route('wishlist.index') }}" class="hover:text-white transition">Wishlist</a></li>
                     <li><a href="{{ route('cart.index') }}" class="hover:text-white transition">Cart</a></li>
@@ -375,12 +377,13 @@
                 <p class="font-heading text-sm font-semibold mb-4">Account</p>
                 <ul class="space-y-3 text-sm text-white/50">
                     <li><a href="{{ route('orders.index') }}" class="hover:text-white transition">My Orders</a></li>
-                    <li><a href="#" class="hover:text-white transition">Profile Settings</a></li>
-                    {{-- Reserved for upcoming AI + wellness tools --}}
-                    <li><a href="{{ route('bmi.index') }}" class="hover:text-white transition">BMI Calculator <span
-                                class="text-[10px] text-[var(--fe-emerald)]">Soon</span></a></li>
-                    <li><a href="#" class="hover:text-white transition">AI Goal Matcher <span
-                                class="text-[10px] text-[var(--fe-emerald)]">Soon</span></a></li>
+                    <li><a href="{{ route('profile.edit') }}" class="hover:text-white transition">Profile
+                            Settings</a></li>
+
+                    <li><a href="{{ route('bmi.index') }}" class="hover:text-white transition">BMI Calculator</a>
+                    </li>
+                    <li><a href="{{ route('fitness-matcher.index') }}" class="hover:text-white transition">AI Goal
+                            Matcher </a></li>
                 </ul>
             </div>
 
@@ -391,8 +394,11 @@
                     </li>
                     <li><a href="{{ route('contact.index') }}#contact"
                             class="hover:text-white transition">Contact</a></li>
-                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
-                    <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                    <li><a @click.prevent="$dispatch('open-privacy')" class="hover:text-[#0FA968] transition">Privacy
+                            Policy</a></li>
+                    <li><a href="#" @click.prevent="$dispatch('open-terms')"
+                            class="hover:text-[#0FA968] transition">
+                            Terms of Service</a></li>
                 </ul>
             </div>
         </div>
@@ -442,252 +448,199 @@
 
     {{-- ================= FLOATING AI ASSISTANT (UI PLACEHOLDER) =================
           --}}
-<div x-data="chatbot()" class="fixed bottom-5 right-5 z-50">
+    <div x-data="chatbot()" class="fixed bottom-5 right-5 z-50">
 
-    {{-- Launcher button --}}
-    <button
-        @click="open = !open"
-        class="w-14 h-14 rounded-full bg-[var(--fe-emerald)] text-white shadow-xl shadow-emerald-900/20 flex items-center justify-center hover:bg-[var(--fe-emerald-dk)] transition">
+        {{-- Launcher button --}}
+        <button @click="open = !open"
+            class="w-14 h-14 rounded-full bg-[var(--fe-emerald)] text-white shadow-xl shadow-emerald-900/20 flex items-center justify-center hover:bg-[var(--fe-emerald-dk)] transition">
 
-        <svg
-            x-show="!open"
-            class="w-6 h-6"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            stroke-width="1.8">
-            <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.86 9.86 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
-        </svg>
+            <svg x-show="!open" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.86 9.86 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+            </svg>
 
-        <svg
-            x-show="open"
-            x-cloak
-            class="w-6 h-6"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            stroke-width="1.8">
-            <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="M6 18L18 6M6 6l12 12" />
-        </svg>
+            <svg x-show="open" x-cloak class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
 
-    </button>
+        </button>
 
 
-    {{-- Chat panel --}}
-    <div
-        x-show="open"
-        x-cloak
-        x-transition
-        class="absolute bottom-16 right-0 w-80 sm:w-96 bg-white rounded-2xl border border-[var(--fe-line)] shadow-2xl overflow-hidden flex flex-col">
+        {{-- Chat panel --}}
+        <div x-show="open" x-cloak x-transition
+            class="absolute bottom-16 right-0 w-80 sm:w-96 bg-white rounded-2xl border border-[var(--fe-line)] shadow-2xl overflow-hidden flex flex-col">
 
-        {{-- Header --}}
-        <div class="flex items-center gap-3 px-4 py-3.5 bg-[var(--fe-ink)] text-white">
+            {{-- Header --}}
+            <div class="flex items-center gap-3 px-4 py-3.5 bg-[var(--fe-ink)] text-white">
 
-            <div class="w-8 h-8 rounded-full bg-[var(--fe-emerald)] flex items-center justify-center shrink-0">
+                <div class="w-8 h-8 rounded-full bg-[var(--fe-emerald)] flex items-center justify-center shrink-0">
 
-                <svg
-                    class="w-4 h-4"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    stroke-width="2">
-                    <path
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        d="M13 10V3L4 14h7v7l9-11h-7z" />
-                </svg>
-
-            </div>
-
-            <div class="min-w-0">
-                <p class="font-heading text-sm font-semibold leading-none">
-                    FitElite Assistant
-                </p>
-
-                <p class="text-[11px] text-white/50 mt-1">
-                    AI Assistant
-                </p>
-            </div>
-
-        </div>
-
-
-        {{-- Message area --}}
-        <div
-            class="flex-1 max-h-80 overflow-y-auto px-4 py-4 space-y-3 bg-[var(--fe-cloud)]">
-
-            <template
-                x-for="(message, i) in messages"
-                :key="i">
-
-                <div
-                    :class="message.from === 'user'
-                        ? 'flex justify-end'
-                        : 'flex justify-start'">
-
-                    <p
-                        :class="message.from === 'user'
-                            ? 'bg-[var(--fe-emerald)] text-white rounded-2xl rounded-br-sm'
-                            : 'bg-white border border-[var(--fe-line)] text-[var(--fe-ink)] rounded-2xl rounded-bl-sm'"
-                        class="max-w-[80%] px-3.5 py-2.5 text-sm leading-relaxed"
-                        x-text="message.text">
-                    </p>
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
 
                 </div>
 
-            </template>
+                <div class="min-w-0">
+                    <p class="font-heading text-sm font-semibold leading-none">
+                        FitElite Assistant
+                    </p>
+
+                    <p class="text-[11px] text-white/50 mt-1">
+                        AI Assistant
+                    </p>
+                </div>
+
+            </div>
+
+
+            {{-- Message area --}}
+            <div class="flex-1 max-h-80 overflow-y-auto px-4 py-4 space-y-3 bg-[var(--fe-cloud)]">
+
+                <template x-for="(message, i) in messages" :key="i">
+
+                    <div
+                        :class="message.from === 'user' ?
+                            'flex justify-end' :
+                            'flex justify-start'">
+
+                        <p :class="message.from === 'user' ?
+                            'bg-[var(--fe-emerald)] text-white rounded-2xl rounded-br-sm' :
+                            'bg-white border border-[var(--fe-line)] text-[var(--fe-ink)] rounded-2xl rounded-bl-sm'"
+                            class="max-w-[80%] px-3.5 py-2.5 text-sm leading-relaxed" x-text="message.text">
+                        </p>
+
+                    </div>
+
+                </template>
+
+            </div>
+
+
+            {{-- Suggested questions --}}
+            <div class="px-4 pt-3 flex flex-wrap gap-2 bg-white border-t border-[var(--fe-line)]">
+
+                <button type="button" @click="draft = 'What should I buy for strength training?'; send()"
+                    class="px-3 py-1.5 rounded-full border border-[var(--fe-line)] text-xs font-heading hover:bg-[var(--fe-cloud)] transition">
+                    Strength training gear?
+                </button>
+
+                <button type="button" @click="draft = 'Where is my order?'; send()"
+                    class="px-3 py-1.5 rounded-full border border-[var(--fe-line)] text-xs font-heading hover:bg-[var(--fe-cloud)] transition">
+                    Where's my order?
+                </button>
+
+            </div>
+
+
+            {{-- Input --}}
+            <form @submit.prevent="send()" class="flex items-center gap-2 p-3 bg-white">
+
+                <input type="text" x-model="draft" placeholder="Type a message…"
+                    class="flex-1 h-11 px-4 rounded-xl border border-[var(--fe-line)] outline-none focus:ring-2 focus:ring-[var(--fe-emerald)] transition text-sm">
+
+                <button type="submit"
+                    class="w-11 h-11 shrink-0 rounded-xl bg-[var(--fe-emerald)] text-white flex items-center justify-center hover:bg-[var(--fe-emerald-dk)] transition">
+
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        stroke-width="1.8">
+
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+
+                    </svg>
+
+                </button>
+
+            </form>
 
         </div>
-
-
-        {{-- Suggested questions --}}
-        <div
-            class="px-4 pt-3 flex flex-wrap gap-2 bg-white border-t border-[var(--fe-line)]">
-
-            <button
-                type="button"
-                @click="draft = 'What should I buy for strength training?'; send()"
-                class="px-3 py-1.5 rounded-full border border-[var(--fe-line)] text-xs font-heading hover:bg-[var(--fe-cloud)] transition">
-                Strength training gear?
-            </button>
-
-            <button
-                type="button"
-                @click="draft = 'Where is my order?'; send()"
-                class="px-3 py-1.5 rounded-full border border-[var(--fe-line)] text-xs font-heading hover:bg-[var(--fe-cloud)] transition">
-                Where's my order?
-            </button>
-
-        </div>
-
-
-        {{-- Input --}}
-        <form
-            @submit.prevent="send()"
-            class="flex items-center gap-2 p-3 bg-white">
-
-            <input
-                type="text"
-                x-model="draft"
-                placeholder="Type a message…"
-                class="flex-1 h-11 px-4 rounded-xl border border-[var(--fe-line)] outline-none focus:ring-2 focus:ring-[var(--fe-emerald)] transition text-sm">
-
-            <button
-                type="submit"
-                class="w-11 h-11 shrink-0 rounded-xl bg-[var(--fe-emerald)] text-white flex items-center justify-center hover:bg-[var(--fe-emerald-dk)] transition">
-
-                <svg
-                    class="w-5 h-5"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    stroke-width="1.8">
-
-                    <path
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
-
-                </svg>
-
-            </button>
-
-        </form>
 
     </div>
 
-</div>
 
+    <script>
+        function chatbot() {
+            return {
+                open: false,
 
-<script>
-    function chatbot() {
-        return {
-            open: false,
-
-            messages: [
-                {
+                messages: [{
                     from: 'bot',
                     text: "Hey! I'm the FitElite Assistant. Ask me about products, orders, or your fitness goals."
-                }
-            ],
+                }],
 
-            draft: '',
+                draft: '',
 
-            async send() {
+                async send() {
 
-                if (!this.draft.trim()) {
-                    return;
-                }
-
-                const message = this.draft.trim();
-
-                this.messages.push({
-                    from: 'user',
-                    text: message
-                });
-
-                this.draft = '';
-
-                this.messages.push({
-                    from: 'bot',
-                    text: 'Thinking...'
-                });
-
-                const loadingIndex = this.messages.length - 1;
-
-                try {
-
-                    const csrfToken = document
-                        .querySelector('meta[name="csrf-token"]')
-                        .getAttribute('content');
-
-                    const response = await fetch('/ai/chat', {
-                        method: 'POST',
-
-                        headers: {
-                            'Content-Type': 'application/json',
-                            'Accept': 'application/json',
-                            'X-CSRF-TOKEN': csrfToken
-                        },
-
-                        body: JSON.stringify({
-                            message: message
-                        })
-                    });
-
-                    const data = await response.json();
-
-                    if (!response.ok) {
-                        throw new Error(
-                            data.message || 'Something went wrong.'
-                        );
+                    if (!this.draft.trim()) {
+                        return;
                     }
 
-                    this.messages[loadingIndex] = {
+                    const message = this.draft.trim();
+
+                    this.messages.push({
+                        from: 'user',
+                        text: message
+                    });
+
+                    this.draft = '';
+
+                    this.messages.push({
                         from: 'bot',
-                        text: data.response
-                    };
+                        text: 'Thinking...'
+                    });
 
-                } catch (error) {
+                    const loadingIndex = this.messages.length - 1;
 
-                    console.error('AI Chat Error:', error);
+                    try {
 
-                    this.messages[loadingIndex] = {
-                        from: 'bot',
-                        text: 'Sorry, I could not process your request right now.'
-                    };
+                        const csrfToken = document
+                            .querySelector('meta[name="csrf-token"]')
+                            .getAttribute('content');
+
+                        const response = await fetch('/ai/chat', {
+                            method: 'POST',
+
+                            headers: {
+                                'Content-Type': 'application/json',
+                                'Accept': 'application/json',
+                                'X-CSRF-TOKEN': csrfToken
+                            },
+
+                            body: JSON.stringify({
+                                message: message
+                            })
+                        });
+
+                        const data = await response.json();
+
+                        if (!response.ok) {
+                            throw new Error(
+                                data.message || 'Something went wrong.'
+                            );
+                        }
+
+                        this.messages[loadingIndex] = {
+                            from: 'bot',
+                            text: data.response
+                        };
+
+                    } catch (error) {
+
+                        console.error('AI Chat Error:', error);
+
+                        this.messages[loadingIndex] = {
+                            from: 'bot',
+                            text: 'Sorry, I could not process your request right now.'
+                        };
+                    }
                 }
-            }
-        };
-    }
-</script>
-
+            };
+        }
+    </script>
+    <x-legal-modals />
     @stack('scripts')
 </body>
 
