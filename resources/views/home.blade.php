@@ -159,7 +159,7 @@
                 </p>
                 <h2 class="font-display text-4xl sm:text-5xl">Shop by Category</h2>
             </div>
-            <a href="{{ route('products.index') }}"
+            <a href="{{ route('categories.index') }}"
                 class="inline-flex items-center gap-1.5 font-heading text-sm font-semibold text-[var(--fe-emerald-dk)] hover:underline">
                 All Categories
                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">

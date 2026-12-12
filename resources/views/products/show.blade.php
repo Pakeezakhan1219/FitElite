@@ -1,398 +1,197 @@
-{{--
-    ================================================================
-    App\Http\Controllers\Customer\ProductController is currently an empty stub
-    (no show() method exists yet). This view expects $product (with 'category' loaded)
-    and optionally $relatedProducts once that controller is built.
-
-    Also note: CartController@add hardcodes quantity => 1 and ignores request input,
-    so the quantity selector below is UI-only until that controller reads
-    $request->quantity. I've still built the full selector per your spec.
-    ================================================================
---}}
 @extends('layouts.customers')
 
-@section('title', $product->name)
+@section('title', $product->name . ' | FitElite')
 
 @section('content')
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    @php
+        $category = $product->category;
+        $stock = (int) $product->stock;
+        $reviews = $product->reviews;
+        $reviewCount = $reviews->count();
+        $averageRating = $reviewCount ? $reviews->avg('rating') : null;
+        $sentimentCounts = $reviews->whereNotNull('sentiment')->countBy('sentiment');
+        $analyzedCount = $sentimentCounts->sum();
+    @endphp
 
-        {{-- ================= BREADCRUMB ================= --}}
-        <a href="{{ route('products.index') }}"
-            class="inline-flex items-center gap-1.5 text-sm text-[var(--fe-ink)]/50 hover:text-[var(--fe-ink)] transition mb-6">
-            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
-            </svg>
-            Back to Products
-        </a>
+    <div class="bg-[#f6f7f3] text-[#101914]">
+        <div class="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8 lg:pb-16">
+            <nav aria-label="Breadcrumb" class="py-5 sm:py-7">
+                <ol class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-[#56645b]">
+                    <li><a href="{{ route('products.index') }}" class="font-semibold text-emerald-800 underline-offset-4 hover:underline">Shop</a></li>
+                    @if ($category)
+                        <li aria-hidden="true">/</li>
+                        <li><a href="{{ route('products.index', ['category' => $category->id]) }}" class="underline-offset-4 hover:underline">{{ $category->name }}</a></li>
+                    @endif
+                    <li aria-hidden="true">/</li>
+                    <li aria-current="page" class="break-words font-medium text-[#101914]">{{ $product->name }}</li>
+                </ol>
+            </nav>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 mb-16">
-
-            {{-- ================= GALLERY ================= --}}
-            {{-- Product model only stores a single image column, so this renders one image
-             with a repeated thumbnail strip as a placeholder for a future multi-image gallery. --}}
-            <div x-data="{ active: 0 }">
-                <div
-                    class="w-full max-w-md mx-auto aspect-square rounded-2xl overflow-hidden bg-[var(--fe-cloud)] border border-[var(--fe-line)] mb-4">
-                    <img src="{{ $product->image ? asset('storage/' . $product->image) : asset('images/products/placeholder.jpg') }}"
-                        class="w-full h-full object-cover" alt="{{ $product->name }}">
-                </div>
-              
-            </div>
-
-            {{-- ================= DETAILS ================= --}}
-            <div x-data="{ quantity: 1 }">
-                <p class="font-heading text-xs uppercase tracking-wide text-[var(--fe-emerald-dk)] mb-2">
-                    {{ $product->category->name ?? 'Uncategorized' }}</p>
-                <h1 class="font-display text-4xl sm:text-4xl mb-4">{{ $product->name }}</h1>
-
-                {{-- Rating placeholder --}}
-            
-                @php
-                    $reviewCount = $product->reviews->count();
-                    $averageRating = $reviewCount > 0 ? $product->reviews->avg('rating') : 0;
-                @endphp
-
-                <div class="flex items-center gap-2 mb-5">
-                    <div class="flex items-center gap-0.5">
-                        @for ($i = 1; $i <= 5; $i++)
-                            <svg class="w-4 h-4 {{ $i <= round($averageRating) ? 'text-yellow-400' : 'text-gray-300' }}"
-                                fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
-                                <path
-                                    d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
-                            </svg>
-                        @endfor
-                    </div>
-
-                    @if ($reviewCount > 0)
-                        <span class="text-xs text-[var(--fe-ink)]/60">
-                            {{ number_format($averageRating, 1) }}/5
-                            ({{ $reviewCount }}
-                            {{ \Illuminate\Support\Str::plural('review', $reviewCount) }})
-                        </span>
+            <section aria-labelledby="product-title" class="grid items-start gap-5 lg:grid-cols-2 lg:gap-8">
+                <div class="group relative grid aspect-[4/3] min-w-0 place-items-center overflow-hidden rounded-3xl border border-[#dbe2d9] bg-[#edf2eb] p-5 [background-image:radial-gradient(ellipse_at_center,#fff,transparent_78%)] lg:aspect-square">
+                    @if ($product->image)
+                        <img src="{{ asset('storage/' . $product->image) }}" alt="{{ $product->name }}" fetchpriority="high"
+                            class="absolute inset-0 h-full w-full object-contain p-5 motion-safe:transition-transform motion-safe:duration-500 motion-safe:ease-out motion-safe:group-hover:[transform:perspective(1200px)_rotateY(-4deg)_scale(1.035)] sm:p-8">
                     @else
-                        <span class="text-xs text-[var(--fe-ink)]/40">
-                            No reviews yet
-                        </span>
+                        <div class="flex flex-col items-center gap-3 text-sm text-[#56645b]">
+                            <svg aria-hidden="true" class="h-11 w-11 text-emerald-800" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4">
+                                <rect x="3" y="3" width="18" height="18" rx="3" />
+                                <path stroke-linejoin="round" d="m3 16 5-5 4 4 3-3 6 6" />
+                                <circle cx="15" cy="8" r="1" />
+                            </svg>
+                            <span>Product image unavailable</span>
+                        </div>
                     @endif
                 </div>
-               
 
-                <p class="font-display text-3xl mb-1">Rs. {{ number_format($product->price, 2) }}</p>
+                <div class="min-w-0 rounded-3xl border border-[#dbe2d9] bg-white p-5 sm:p-8 lg:p-10">
+                    <span class="text-sm font-semibold text-emerald-800">{{ $category->name ?? 'Training gear' }}</span>
+                    <h1 id="product-title" class="mt-2 break-words font-heading text-4xl font-bold leading-[1.03] tracking-tighter sm:text-5xl">{{ $product->name }}</h1>
 
-                {{-- Stock status --}}
-                @if ($product->stock > 10)
-                    <span
-                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-heading font-medium bg-[var(--fe-emerald-100)] text-[var(--fe-emerald-dk)] mb-4">
-                        <span class="w-1.5 h-1.5 rounded-full bg-[var(--fe-emerald)]"></span> In Stock
-                    </span>
-                @elseif($product->stock > 0)
-                    <span
-                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-heading font-medium bg-amber-50 text-[var(--fe-amber)] mb-4">
-                        <span class="w-1.5 h-1.5 rounded-full bg-[var(--fe-amber)]"></span> Only {{ $product->stock }} left
-                    </span>
-                @else
-                    <span
-                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-heading font-medium bg-red-50 text-[var(--fe-red)] mb-4">
-                        <span class="w-1.5 h-1.5 rounded-full bg-[var(--fe-red)]"></span> Out of Stock
-                    </span>
-                @endif
+                    <a href="#reviews" class="mt-4 inline-flex flex-wrap items-center gap-2 text-sm text-[#56645b] underline-offset-4 hover:underline">
+                        @if ($reviewCount)
+                            <span aria-hidden="true" class="text-amber-700">★</span>
+                            <span>{{ number_format($averageRating, 1) }} / 5 · {{ $reviewCount }} {{ Str::plural('review', $reviewCount) }}</span>
+                        @else
+                            No reviews yet
+                        @endif
+                    </a>
 
-                <p class="text-sm text-[var(--fe-ink)]/60 leading-relaxed mb-4">{{ $product->description }}</p>
-
-                {{-- Quantity selector + Add to Cart --}}
-                <form action="{{ route('cart.add', $product) }}" method="POST" class="flex items-center gap-3 mb-2">
-                    @csrf
-                    <div class="flex items-center border border-[var(--fe-line)] rounded-xl overflow-hidden shrink-0">
-                        <button type="button" @click="if (quantity > 1) quantity--"
-                            class="w-12 h-12 flex items-center justify-center text-[var(--fe-ink)]/50 hover:bg-[var(--fe-cloud)] transition">
-                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M20 12H4" />
-                            </svg>
-                        </button>
-                        <input type="number" name="quantity" min="1" max="{{ $product->stock }}" x-model="quantity"
-                            class="w-14 h-12 text-center outline-none text-sm font-heading [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none">
-                        <button type="button" @click="if (quantity < {{ $product->stock }}) quantity++"
-                            class="w-12 h-12 flex items-center justify-center text-[var(--fe-ink)]/50 hover:bg-[var(--fe-cloud)] transition">
-                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
-                            </svg>
-                        </button>
+                    <div class="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 border-y border-[#dbe2d9] py-5">
+                        <p class="font-heading text-3xl font-bold tracking-tight tabular-nums">Rs. {{ number_format($product->price, 2) }}</p>
+                        @if ($stock > 10)
+                            <span class="rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-950">In stock</span>
+                        @elseif ($stock > 0)
+                            <span class="rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-900">Only {{ $stock }} left</span>
+                        @else
+                            <span class="rounded-full bg-rose-50 px-3 py-1 text-xs font-semibold text-rose-900">Sold out</span>
+                        @endif
                     </div>
 
-                    <button type="submit" @if ($product->stock <= 0) disabled @endif
-                        class="flex-1 h-12 flex items-center justify-center gap-2 rounded-xl font-heading text-sm font-semibold transition
-                               {{ $product->stock <= 0 ? 'bg-[var(--fe-cloud)] text-[var(--fe-ink)]/30 cursor-not-allowed' : 'bg-[var(--fe-emerald)] text-white hover:bg-[var(--fe-emerald-dk)]' }}">
-                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
-                        </svg>
-                        Add to Cart
-                    </button>
-                </form>
+                    @if ($product->description)
+                        <p class="mt-5 whitespace-pre-line break-words text-sm leading-7 text-[#425248] sm:text-base">{{ $product->description }}</p>
+                    @endif
 
-                {{-- Wishlist heart --}}
-                <form action="{{ route('wishlist.store', $product) }}" method="POST">
-                    @csrf
-                    <button type="submit"
-                        class="w-12 h-12 mb-2 shrink-0 rounded-xl border border-[var(--fe-line)] flex items-center justify-center hover:bg-[var(--fe-cloud)] transition">
-                        <svg class="w-5 h-5 text-[var(--fe-ink)]/50" fill="none" viewBox="0 0 24 24"
-                            stroke="currentColor" stroke-width="1.8">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M4.318 6.318a4.5 4.5 0 010-6.364m0 6.364L12 14l7.682-7.682a4.5 4.5 0 10-6.364-6.364L12 1.272l-1.318-1.318a4.5 4.5 0 00-6.364 6.364z" />
-                        </svg>
-                    </button>
-                </form>
+                    <div class="mt-6 grid gap-2 sm:grid-cols-[minmax(0,1fr)_auto]">
+                        @if ($stock > 0)
+                            <form action="{{ route('cart.add', $product) }}" method="POST">
+                                @csrf
+                                <button type="submit" class="flex min-h-[48px] w-full items-center justify-center gap-3 rounded-lg bg-[#173c2b] px-4 text-sm font-bold text-white transition-colors hover:bg-[#25523a] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 motion-safe:active:scale-[0.99]">
+                                    Add to cart <span aria-hidden="true">↗</span>
+                                </button>
+                            </form>
+                        @else
+                            <button type="button" disabled class="min-h-[48px] cursor-not-allowed rounded-lg bg-[#edf2eb] px-4 text-sm font-semibold text-[#56645b]">Sold out</button>
+                        @endif
 
-               <p class="text-xs text-[var(--fe-ink)]/40 mb-3">Free shipping on orders over Rs. 5,000.</p>
+                        <form action="{{ route('wishlist.store', $product) }}" method="POST">
+                            @csrf
+                            <button type="submit" class="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-lg border border-[#c4cfc7] px-4 text-sm font-semibold text-emerald-900 transition-colors hover:bg-emerald-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700">
+                                <svg aria-hidden="true" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" />
+                                </svg>
+                                Save to wishlist
+                            </button>
+                        </form>
+                    </div>
+                    <p class="mt-3 text-sm text-[#56645b]">Free shipping on orders over Rs. 5,000.</p>
 
-                {{-- Specifications --}}
-                <div class="border-t border-[var(--fe-line)] mb-1 pt-6">
-                    <dl class="space-y-3 text-sm">
-                        <div class="flex justify-between">
-                            <dt class="text-[var(--fe-ink)]/50">Category</dt>
-                            <dd class="font-medium">{{ $product->category->name ?? 'Uncategorized' }}</dd>
-                        </div>
-                        <div class="flex justify-between">
-                            <dt class="text-[var(--fe-ink)]/50">SKU</dt>
-                            <dd class="font-medium">FE-{{ str_pad($product->id, 5, '0', STR_PAD_LEFT) }}</dd>
-                        </div>
-                        <div class="flex justify-between">
-                            <dt class="text-[var(--fe-ink)]/50">Availability</dt>
-                            <dd class="font-medium">{{ $product->stock }} units</dd>
-                        </div>
+                    <dl class="mt-6 space-y-2 border-t border-[#dbe2d9] pt-5 text-sm">
+                        <div class="flex justify-between gap-4"><dt class="text-[#56645b]">SKU</dt><dd class="font-semibold tabular-nums">FE-{{ str_pad($product->id, 5, '0', STR_PAD_LEFT) }}</dd></div>
+                        <div class="flex justify-between gap-4"><dt class="text-[#56645b]">Availability</dt><dd class="font-semibold">{{ max(0, $stock) }} {{ Str::plural('unit', max(0, $stock)) }}</dd></div>
                     </dl>
                 </div>
-                <hr>
-            </div>
-        </div>
+            </section>
 
-
-        {{-- ================= REVIEWS ================= --}}
-        <div x-data="{ showReviewForm: false }">
-
-            <section class="mb-16">
-
-                <div class="flex items-center justify-between mb-6">
-
-                    <div>
-                        <h2 class="font-heading text-xl font-semibold">
-                            Customer Reviews
-                        </h2>
-
-
-                        @php
-                            $reviewCount = $product->reviews->count();
-                            $averageRating = $reviewCount > 0 ? $product->reviews->avg('rating') : 0;
-                        @endphp
-
-                        <div class="flex items-center gap-2 mt-1">
-                            <div class="text-yellow-500 text-lg">
-                                @for ($i = 1; $i <= 5; $i++)
-                                    {{ $i <= round($averageRating) ? '★' : '☆' }}
-                                @endfor
-                            </div>
-
-                            <span class="text-sm text-gray-500">
-                                {{ number_format($averageRating, 1) }}/5
-                                ({{ $reviewCount }} {{ \Illuminate\Support\Str::plural('review', $reviewCount) }})
-                            </span>
-                        </div>
-
-                    </div>
-
-                    @auth
-                        <button type="button" @click="showReviewForm = !showReviewForm"
-                            class="px-4 h-10 inline-flex items-center rounded-xl border border-[var(--fe-line)] font-heading text-sm hover:bg-[var(--fe-cloud)] transition">
-
-                            <span x-text="showReviewForm ? 'Cancel' : 'Write a Review'"></span>
-
-                        </button>
-                    @endauth
-
+            <section id="reviews" aria-labelledby="reviews-title" class="mt-10 scroll-mt-24 border-t border-[#dbe2d9] pt-8 lg:mt-14">
+                <div class="mb-5 flex flex-wrap items-end justify-between gap-3">
+                    <h2 id="reviews-title" class="font-heading text-3xl font-bold tracking-tighter sm:text-4xl">Customer reviews</h2>
+                    @if ($reviewCount)
+                        <p class="text-sm text-[#56645b]">{{ number_format($averageRating, 1) }} / 5 from {{ $reviewCount }} {{ Str::plural('review', $reviewCount) }}</p>
+                    @endif
                 </div>
 
-                @php
-                    $analyzedReviews = $product->reviews->whereNotNull('sentiment');
-                    $sentimentCounts = $analyzedReviews->countBy('sentiment');
-                    $analyzedCount = $analyzedReviews->count();
-                @endphp
-
-                @if ($analyzedCount > 0)
-                    <div class="bg-white rounded-2xl border border-[var(--fe-line)] p-6 mb-6">
-                        <h3 class="font-heading text-lg font-semibold mb-2">
-                            AI Review Sentiment Summary
-                        </h3>
-
-                        <p class="text-sm text-gray-500 mb-4">
-                            Based on {{ $analyzedCount }} analyzed review{{ $analyzedCount === 1 ? '' : 's' }}.
-                        </p>
-
-                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                            @foreach ([
-            'positive' => ['Positive', 'text-green-700', 'bg-green-50'],
-            'mixed' => ['Mixed', 'text-amber-700', 'bg-amber-50'],
-            'negative' => ['Negative', 'text-red-700', 'bg-red-50'],
-            'neutral' => ['Neutral', 'text-gray-700', 'bg-gray-100'],
-        ] as $key => $details)
-                                <div class="rounded-xl p-4 {{ $details[2] }}">
-                                    <p class="text-sm {{ $details[1] }}">{{ $details[0] }}</p>
-                                    <p class="text-2xl font-semibold {{ $details[1] }}">
-                                        {{ $sentimentCounts->get($key, 0) }}
-                                    </p>
-                                    <p class="text-xs text-gray-500">
-                                        {{ number_format(($sentimentCounts->get($key, 0) / $analyzedCount) * 100, 1) }}%
-                                    </p>
+                @if ($analyzedCount)
+                    <div class="mb-5 rounded-2xl border border-[#dbe2d9] bg-[#edf2eb] p-5">
+                        <h3 class="font-heading text-lg font-bold">AI review sentiment</h3>
+                        <p class="mt-1 text-sm text-[#56645b]">Based on {{ $analyzedCount }} analyzed {{ Str::plural('review', $analyzedCount) }}.</p>
+                        <dl class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
+                            @foreach (['positive', 'mixed', 'negative', 'neutral'] as $sentiment)
+                                @php($sentimentCount = $sentimentCounts->get($sentiment, 0))
+                                <div class="rounded-xl bg-white p-3 sm:p-4">
+                                    <dt class="text-sm font-medium capitalize text-[#56645b]">{{ $sentiment }}</dt>
+                                    <dd class="mt-1 flex flex-wrap items-baseline gap-2">
+                                        <span class="font-heading text-xl font-bold">{{ $sentimentCount }}</span>
+                                        <span class="text-xs text-[#56645b]">{{ number_format($sentimentCount / $analyzedCount * 100, 1) }}%</span>
+                                    </dd>
                                 </div>
                             @endforeach
-                        </div>
+                        </dl>
                     </div>
                 @endif
 
-                @forelse($product->reviews as $review)
-
-                    <div class="bg-white rounded-2xl border border-[var(--fe-line)] p-6 mb-5">
-
-                        <div class="flex justify-between items-start">
-
+                @auth
+                    <details class="mb-5 rounded-2xl border border-[#dbe2d9] bg-white p-5" @if ($errors->hasAny(['rating', 'review'])) open @endif>
+                        <summary class="w-fit cursor-pointer font-heading font-bold text-emerald-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-700">Write a review</summary>
+                        <form action="{{ route('reviews.store', $product) }}" method="POST" class="mt-5 max-w-2xl space-y-4">
+                            @csrf
                             <div>
-
-                                <h4 class="font-heading font-semibold">
-                                    {{ $review->user->name }}
-                                </h4>
-
-                                <p class="text-xs text-gray-500">
-                                    {{ $review->created_at->diffForHumans() }}
-                                </p>
-
-                            </div>
-
-                            <div class="flex items-center gap-4">
-
-                                <div class="text-yellow-500 text-lg">
-                                    @for ($i = 1; $i <= 5; $i++)
-                                        @if ($i <= $review->rating)
-                                            ★
-                                        @else
-                                            ☆
-                                        @endif
+                                <label for="rating" class="mb-2 block text-sm font-semibold">Rating</label>
+                                <select id="rating" name="rating" required @error('rating') aria-invalid="true" aria-describedby="rating-error" @enderror
+                                    class="min-h-[44px] w-full rounded-lg border border-[#c4cfc7] bg-[#f6f7f3] px-3 text-base focus:outline-none focus:ring-2 focus:ring-emerald-700">
+                                    @for ($stars = 5; $stars >= 1; $stars--)
+                                        <option value="{{ $stars }}" @selected((string) old('rating', 5) === (string) $stars)>{{ $stars }} {{ Str::plural('star', $stars) }}</option>
                                     @endfor
-                                </div>
-
-                                @auth
-                                    @if (auth()->id() == $review->user_id)
-                                        <form action="{{ route('reviews.destroy', $review) }}" method="POST"
-                                            onsubmit="return confirm('Delete this review?')">
-
-                                            @csrf
-                                            @method('DELETE')
-
-                                            <button type="submit" class="text-red-600 hover:text-red-700">
-
-                                                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none"
-                                                    viewBox="0 0 24 24" stroke="currentColor">
-
-                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                        d="M19 7H5M10 11v6M14 11v6M6 7l1 13a2 2 0 002 2h6a2 2 0 002-2l1-13M9 7V4a1 1 0 011-1h4a1 1 0 011 1v3" />
-
-                                                </svg>
-
-                                            </button>
-
-                                        </form>
-                                    @endif
-                                @endauth
-
+                                </select>
+                                @error('rating')
+                                    <p id="rating-error" class="mt-2 text-sm text-rose-700">{{ $message }}</p>
+                                @enderror
                             </div>
+                            <div>
+                                <label for="review" class="mb-2 block text-sm font-semibold">Your review</label>
+                                <textarea id="review" name="review" rows="4" maxlength="500" required @error('review') aria-invalid="true" aria-describedby="review-error" @enderror
+                                    class="w-full rounded-lg border border-[#c4cfc7] bg-[#f6f7f3] p-3 text-base focus:outline-none focus:ring-2 focus:ring-emerald-700">{{ old('review') }}</textarea>
+                                @error('review')
+                                    <p id="review-error" class="mt-2 text-sm text-rose-700">{{ $message }}</p>
+                                @enderror
+                            </div>
+                            <button type="submit" class="min-h-[44px] rounded-lg bg-[#173c2b] px-4 text-sm font-bold text-white transition-colors hover:bg-[#25523a] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700">Submit review</button>
+                        </form>
+                    </details>
+                @endauth
 
+                <div class="grid gap-3 sm:grid-cols-2">
+                    @forelse ($reviews as $review)
+                        <article class="min-w-0 rounded-2xl border border-[#dbe2d9] bg-white p-5">
+                            <div class="flex flex-wrap items-start justify-between gap-3">
+                                <div class="min-w-0">
+                                    <h3 class="break-words font-heading font-bold">{{ $review->user->name ?? 'FitElite customer' }}</h3>
+                                    @if ($review->created_at)
+                                        <time datetime="{{ $review->created_at->toDateString() }}" class="text-xs text-[#56645b]">{{ $review->created_at->diffForHumans() }}</time>
+                                    @endif
+                                </div>
+                                <p class="rounded-full bg-amber-50 px-2.5 py-1 text-sm font-semibold text-amber-900"><span aria-hidden="true">★ </span>{{ $review->rating }} / 5</p>
+                            </div>
+                            <p class="mt-3 whitespace-pre-line break-words text-sm leading-6 text-[#425248]">{{ $review->review }}</p>
+
+                            @auth
+                                @if (auth()->id() == $review->user_id)
+                                    <form action="{{ route('reviews.destroy', $review) }}" method="POST" onsubmit="return confirm('Delete this review?')" class="mt-3">
+                                        @csrf
+                                        @method('DELETE')
+                                        <button type="submit" class="rounded px-1 py-2 text-sm font-semibold text-rose-700 underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-700">Delete review</button>
+                                    </form>
+                                @endif
+                            @endauth
+                        </article>
+                    @empty
+                        <div class="rounded-2xl border border-[#dbe2d9] bg-white p-5 sm:col-span-2">
+                            <p class="text-sm text-[#56645b]">No reviews yet. Be the first to share your experience.</p>
                         </div>
-
-                        <p class="mt-4 text-gray-600 leading-relaxed">
-                            {{ $review->review }}
-                        </p>
-
-                    </div>
-
-                @empty
-
-                    <div class="bg-white rounded-2xl border border-[var(--fe-line)] p-8 text-center">
-
-                        <div class="text-5xl mb-3">
-                            ⭐⭐⭐⭐⭐
-                        </div>
-
-                        <p class="text-gray-500">
-                            No reviews yet — be the first to review this product.
-                        </p>
-
-                    </div>
-
-                @endforelse
-
+                    @endforelse
+                </div>
             </section>
 
-            @auth
-
-                <section id="review-form" x-show="showReviewForm" x-transition style="display:none;" class="mb-16">
-
-                    <div class="bg-white rounded-2xl border border-[var(--fe-line)] p-8">
-
-                        <h2 class="font-heading text-xl font-semibold mb-6">
-                            Write a Review
-                        </h2>
-
-                        <form action="{{ route('reviews.store', $product) }}" method="POST">
-
-                            @csrf
-
-                            <div class="mb-5">
-
-                                <label class="block mb-2 font-medium">
-                                    Rating
-                                </label>
-
-                                <select name="rating" class="w-full rounded-xl border border-gray-300 px-4 py-3">
-
-                                    @for ($i = 5; $i >= 1; $i--)
-                                        <option value="{{ $i }}">
-                                            {{ $i }} Star{{ $i > 1 ? 's' : '' }}
-                                        </option>
-                                    @endfor
-
-                                </select>
-
-                            </div>
-
-                            <div class="mb-5">
-
-                                <label class="block mb-2 font-medium">
-                                    Review
-                                </label>
-
-                                <textarea name="review" rows="5" class="w-full rounded-xl border border-gray-300 px-4 py-3"
-                                    placeholder="Tell us about your experience..." required></textarea>
-
-                            </div>
-
-                            <button type="submit"
-                                class="px-6 py-3 rounded-xl bg-[var(--fe-emerald)] text-white hover:bg-[var(--fe-emerald-dk)] transition">
-
-                                Submit Review
-
-                            </button>
-
-                        </form>
-
-                    </div>
-
-                </section>
-
-            @endauth
-
-        </div>
-
-
-        {{-- ================= ML PRODUCT RECOMMENDATIONS ================= --}}
-        <div class="mt-10 w-full min-w-0">
             <x-product-recommendations :recommended-products="$recommendedProducts ?? collect()" />
         </div>
     </div>

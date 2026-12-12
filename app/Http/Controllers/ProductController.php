@@ -15,19 +15,36 @@ use App\Services\RecommendationService;
 class ProductController extends Controller
 {
    public function index(Request $request)
-{
-    $categories = Category::orderBy('name')->get();
+    {
+        $categories = Category::orderBy('name')->get();
+        $query = Product::with(['category', 'reviews']);
+        $category = $request->integer('category');
+        $search = $request->query('search');
+        $sort = $request->query('sort');
 
-    $query = Product::with(['category', 'reviews']);
+        if ($category > 0) {
+            $query->where('category_id', $category);
+        }
 
-    if ($request->filled('category')) {
-        $query->where('category_id', $request->category);
+        if (is_string($search) && trim($search) !== '') {
+            $term = '%' . trim($search) . '%';
+
+            $query->where(function ($products) use ($term) {
+                $products->whereLike('name', $term)->orWhereLike('description', $term);
+            });
+        }
+
+        match ($sort) {
+            'price_asc' => $query->orderBy('price'),
+            'price_desc' => $query->orderByDesc('price'),
+            'name_asc' => $query->orderBy('name'),
+            default => $query->latest(),
+        };
+
+        $products = $query->orderByDesc('id')->paginate(10)->withQueryString();
+
+        return view('products.index', compact('products', 'categories'));
     }
-
-    $products = $query->latest()->paginate(10)->withQueryString();
-
-    return view('products.index', compact('products', 'categories'));
-}
 
     public function create()
     {

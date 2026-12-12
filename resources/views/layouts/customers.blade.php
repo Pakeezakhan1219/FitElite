@@ -186,7 +186,7 @@
                             <span
                                 class="absolute -top-0.5 -right-0.5 w-5 h-5 flex items-center justify-center text-[10px] font-bold rounded-full bg-[var(--fe-emerald)] text-white">
                                 {{ Cart::getContent()->count() }}
-                                0
+                                
                             </span>
                         @endif
                     </a>
